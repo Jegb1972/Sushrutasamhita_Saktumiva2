@@ -1,0 +1,64 @@
+# Settings for traces.py: the Suśrutasaṃhitā, Nepalese version → vulgate.
+# This file reproduces https://sushrutaproject2.github.io/traces/
+# Copy it, rename it (e.g. my-text.toml) and change what you need.
+# Paths are relative to this file. * and ? work as in the shell.
+
+title = "Traces of the Suśrutasaṃhitā"
+text = "Suśrutasaṃhitā"            # name of the work, shown in italics
+book_word = "sthāna"               # the top division
+chapter_word = "adhyāya"           # the division compared one by one
+chapters_word = "adhyāyas"         # plural, for "186 adhyāyas compared"
+output = "traces-out"              # folder for index.html, traces.json, report.txt
+embed_data = true                  # true: index.html works on its own (double-click)
+unit_id_strip = '^SS\.'            # cut this from unit ids shown in the reader
+# back_link = { text = "The Compendium of Suśruta in Time and Space", url = "/" }
+
+source_note = "Both texts were read from the Saktumiva 2 repository (provisional-edition_*_new.xml and 0?-*-vulgate-1938*.xml)."
+caveats = ["The Nepalese edition is provisional. Where it rests on one damaged manuscript, a lacuna shows as text added in the vulgate."]
+
+# ---- the earlier version (drawn in black)
+[a]
+name = "Nepalese version"
+short = "Nepalese"                 # used in sentences: "the Nepalese text"
+abbr = "Nep."                      # table heading
+note = "MSS from 878 CE"           # small line under the name on the slider
+description = "the Nepalese version as edited by the Suśruta Project"
+files = ["../../0*/provisional-edition_*_new.xml"]
+
+# ---- the later version (additions drawn in vermilion)
+[b]
+name = "Vulgate"
+short = "vulgate"
+abbr = "Vulg."
+note = "ed. Ācārya 1938"
+description = "the vulgate as printed by Y. T. Ācārya in 1938"
+files = ["../../0*/0*-vulgate-1938*.xml"]
+
+# ---- how to find the units of text and the chapters they belong to
+[structure]
+mode = "id"                        # "id": chapter from the xml:id; "div": from nested <div n="...">
+id_pattern = '^SS\.(\d+)\.(\d+)'   # groups: (book)(chapter). SS.2.1.14 -> book 2, chapter 1
+# div_levels = 2                   # for mode = "div": how many div levels make a chapter key
+# unit_elements = ["l", "lg", "p", "trailer", "ab", "seg"]
+# skip_elements = ["note", "label", "head", "standOff", "rdg", "sic", "pb"]   # text inside is ignored
+
+[normalise]
+sanskrit = true                    # fold IAST spelling and sandhi variants before comparing
+# regular expressions removed from both texts before comparing:
+drop_patterns = ['\[[^\[\]]*\d[^\[\]]*\]', '\[[^\[\]]*(?:colophon|cf\.|ed\.)[^\[\]]*\]']
+# removed from the later version only (short bracketed alternatives in the 1938 print):
+drop_patterns_b = ['\([^()]{1,15}\)']
+
+# ---- names of the top divisions (keys as in the xml:id)
+[books]
+1 = { name = "Sūtrasthāna", abbr = "Sū." }
+2 = { name = "Nidānasthāna", abbr = "Ni." }
+3 = { name = "Śārīrasthāna", abbr = "Śā." }
+4 = { name = "Cikitsāsthāna", abbr = "Ci." }
+5 = { name = "Kalpasthāna", abbr = "Ka." }
+6 = { name = "Uttaratantra", abbr = "Utt." }
+
+# ---- chapter names: found automatically in colophons ("... nāma ...") or in
+#      "athāto ... vyākhyāsyāmaḥ"; correct or add any here, key "book.chapter"
+[titles]
+# "1.1" = "vedotpatti"
