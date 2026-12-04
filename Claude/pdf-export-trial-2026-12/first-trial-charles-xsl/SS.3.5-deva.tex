@@ -1,0 +1,642 @@
+\documentclass[12pt]{extarticle}
+\usepackage{fontspec,xunicode}
+\usepackage[normalem]{ulem}
+\usepackage[noend,noeledsec,noledgroup]{reledmac}
+\usepackage{reledpar}
+\usepackage[top=1in, bottom=1.5in,right=1in,left=1in]{geometry}
+\usepackage{setspace}
+\usepackage{xcolor}
+\usepackage[colorlinks,linkcolor=olive]{hyperref}
+
+\usepackage{fancyhdr}
+\makeatletter
+\@twosidetrue{}
+\makeatother
+\pagestyle{fancy}
+\fancyhf{} % clear all headers/footers
+\fancyhead[LO,RE]{\thepage} % page numbers top left odd right even
+\renewcommand{\headrulewidth}{0pt}
+
+\arrangementX[A]{paragraph}
+\renewcommand*{\thefootnoteA}{\foreignlanguage{english}{\arabic{footnoteA}}}
+\arrangementX[B]{paragraph}
+\renewcommand*{\thefootnoteB}{\foreignlanguage{english}{\Roman{footnoteB}}}
+\arrangementX[C]{paragraph}
+\renewcommand*{\thefootnoteC}{\foreignlanguage{english}{\alph{footnoteC}}}
+\arrangementX[D]{paragraph}
+\renewcommand*{\thefootnoteD}{\foreignlanguage{english}{\roman{footnoteD}}}
+
+\Xarrangement[A]{paragraph}
+\Xnotenumfont[A]{\bfseries}
+\Xlemmafont[A]{\bfseries}
+
+\usepackage[provide=*, sanskrit]{babel}
+\setmainfont{Brill}
+    
+% Download Pedantic Devangari here: https://github.com/chchch/PedanticIndic/tree/master/PedanticDevanagari
+\babelfont[sanskrit]{rm}[Script=Devanagari,BoldFont={PedanticDevanagariBold.otf}]{PedanticDevanagariLight.otf}
+\newICUfeature{AllAlternates}{1}{+aalt}
+\newcommand{\siglum}[1]{\textsc{#1}}
+\newcommand{\vowelsign}[1]{\foreignlanguage{sanskrit}{\addfontfeature{AllAlternates=1}#1}}
+        
+\setlength{\parskip}{12pt}
+
+\setstanzaindents{1,0,0}
+\setcounter{stanzaindentsrepetition}{2}
+
+\fnpos{%
+    {A}{familiar},
+    {A}{critical},%
+    {B}{critical},%
+    {C}{critical},%
+    {D}{critical},%
+    {E}{critical},%
+    {B}{familiar},%
+    {C}{familiar},%
+    {D}{familiar},%
+    {E}{familiar}%
+}
+
+\begin{document}
+
+\onehalfspacing
+\lineation{page}
+    
+\beginnumbering
+    
+
+        
+
+            
+
+                [Śārīrasthāna]
+
+                
+
+                    [Adhyāya 5]
+
+                    \foreignlanguage{english}{The text of this adhyāya is a lightly edited transcript of
+                        NAK 5-333, waiting for full critical attention. }
+
+                    
+\stanza[\smallskip]
+
+अथातः \edlabel{SS.3.5.1-a1}\uwave{शरीरव्याकरणं}\edtext{}{\linenum{|\xlineref{SS.3.5.1-a1}}\lemma{शरीरव्याकरणं}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{शरीरसंख्याव्याकरणं \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.1-a0}\uwave{शारीरम्}\edtext{}{\linenum{|\xlineref{SS.3.5.1-a0}}\lemma{शारीरम्}\Afootnote{\foreignlanguage{english}{\siglum{A};} \foreignlanguage{sanskrit}{शारीतम् \foreignlanguage{english}{\siglum{H}}.}}} व्याख्यास्यामः ॥\&
+[cf. 1938 ed. 3.5.1]
+
+
+
+                    
+\stanza[\smallskip]
+
+\&
+
+
+
+
+                    
+\stanza[\smallskip]
+
+शुक्रशोणितङ् \edlabel{SS.3.5.3-a9}\uwave{गर्भाशयस्थम्}\edtext{}{\linenum{|\xlineref{SS.3.5.3-a9}}\lemma{गर्भाशयस्थम्}\Afootnote{\foreignlanguage{english}{\siglum{A} \siglum{Hpc};} \foreignlanguage{sanskrit}{गर्भासस्थम् \foreignlanguage{english}{\siglum{Hac}}.}}} \edlabel{SS.3.5.3-a8}\uwave{आत्मप्रकृतिविकारसम्मूर्च्छितं}\edtext{}{\linenum{|\xlineref{SS.3.5.3-a8}}\lemma{आत्मप्रकृतिविकारसम्मूर्च्छितं}\Afootnote{\foreignlanguage{english}{\siglum{A};} \foreignlanguage{sanskrit}{आत्मप्रकृतिविकारसम्मूर्च्छितो \foreignlanguage{english}{\siglum{H}}.}}} गर्भ इत्य्
+                            \edlabel{SS.3.5.3-a7}\uwave{उच्यते । तम्}\edtext{}{\linenum{|\xlineref{SS.3.5.3-a7}}\lemma{उच्यते । तम्}\Afootnote{\foreignlanguage{english}{\siglum{A};} \foreignlanguage{sanskrit}{उच्यते ॥ त \foreignlanguage{english}{\siglum{H}}.}}} \edlabel{SS.3.5.3-a6}\uwave{अचेतनावस्थितम्}\edtext{}{\linenum{|\xlineref{SS.3.5.3-a6}}\lemma{अचेतनावस्थितम्}\Afootnote{\foreignlanguage{english}{\textsc{em.};} \foreignlanguage{sanskrit}{चेतनावस्थितं \foreignlanguage{english}{\siglum{A}}; दचेतनाव\uwave{}स्थितम् \foreignlanguage{english}{\siglum{H}}.}}} वायुर् \edlabel{SS.3.5.3-a5}\uwave{व्विभजते}\edtext{}{\linenum{|\xlineref{SS.3.5.3-a5}}\lemma{व्विभजते}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{विभजति \foreignlanguage{english}{\siglum{A}}.}}} । तेज एनम्पचति । आपः
+                            \edlabel{SS.3.5.3-a4}\uwave{क्लेदयन्ति}\edtext{}{\linenum{|\xlineref{SS.3.5.3-a4}}\lemma{क्लेदयन्ति}\Afootnote{\foreignlanguage{english}{\siglum{A};} \foreignlanguage{sanskrit}{क्लेदयति \foreignlanguage{english}{\siglum{H}}.}}} । पृथिवी संहन्ति । आकाशम्विवर्द्धयति । एवम्विवर्द्धितः
+                            स यदा \edlabel{SS.3.5.3-a3}\uwave{हस्तपादजिह्वाघ्राणवदनकर्ण्णादिभिर्}\edtext{}{\linenum{|\xlineref{SS.3.5.3-a3}}\lemma{हस्तपादजिह्वाघ्राणवदनकर्ण्णादिभिर्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{हस्तपादजिह्वाघ्राणकर्णनितम्बादिभिर् \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.3-a2}\uwave{उपेतस्}\edtext{}{\linenum{|\xlineref{SS.3.5.3-a2}}\lemma{उपेतस्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{अङ्गैरुपेतस् \foreignlanguage{english}{\siglum{A}}.}}} तदा शरीरमिति
+                            संज्ञां लभते । तच्च षडङ्गं शाखाश् \edlabel{SS.3.5.3-a1}\uwave{चत्वारः}\edtext{}{\linenum{|\xlineref{SS.3.5.3-a1}}\lemma{चत्वारः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{चतस्रो \foreignlanguage{english}{\siglum{A}}.}}} । मध्यं \edlabel{SS.3.5.3-a0}\uwave{पञ्चमं}\edtext{}{\linenum{|\xlineref{SS.3.5.3-a0}}\lemma{पञ्चमं}\Afootnote{\foreignlanguage{english}{\siglum{A};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{H}}.}}}
+                            षष्ठं
+                            शिर इति ॥\&
+[cf. 1938 ed. 3.5.3]
+
+
+
+                    
+\stanza[\smallskip]
+
+\edlabel{SS.3.5.4-a12}\uwave{अतः}\edtext{}{\linenum{|\xlineref{SS.3.5.4-a12}}\lemma{ अतः}\Afootnote{\foreignlanguage{english}{\siglum{A} \siglum{Hpc};} \foreignlanguage{sanskrit}{अत्रः \foreignlanguage{english}{\siglum{Hac}}.}}} परम्प्रत्यङ्गानि वक्ष्यन्ते ।
+                            मस्तकोदरपृष्ठनाभिललाटनासा\edlabel{SS.3.5.4-a11}\uwave{चिवुक}\edtext{}{\linenum{|\xlineref{SS.3.5.4-a11}}\lemma{चिवुक}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{चिबुकबस्ति \foreignlanguage{english}{\siglum{A}}.}}}ग्रीवा इत्य् \edlabel{SS.3.5.4-a10}\uwave{एते}\edtext{}{\linenum{|\xlineref{SS.3.5.4-a10}}\lemma{एते}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{एता \foreignlanguage{english}{\siglum{A}}.}}} एकैकाः ॥
+                            कर्ण्णनेत्रभ्रू\edlabel{SS.3.5.4-a9}\uwave{शङ्खांस}\edtext{}{\linenum{|\xlineref{SS.3.5.4-a9}}\lemma{शङ्खांस}\Afootnote{\foreignlanguage{english}{\siglum{A};} \foreignlanguage{sanskrit}{वांचस \foreignlanguage{english}{\siglum{H}}.}}}गण्डकक्षस्तनवंक्षणवृषणपार्श्व\edlabel{SS.3.5.4-a8}\uwave{स्फिक्जानु}\edtext{}{\linenum{|\xlineref{SS.3.5.4-a8}}\lemma{स्फिक्जानु}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{स्फिग्जानु \foreignlanguage{english}{\siglum{A}}.}}}\edlabel{SS.3.5.4-a7}\uwave{कूर्प्पर}\edtext{}{\linenum{|\xlineref{SS.3.5.4-a7}}\lemma{कूर्प्पर}\Afootnote{\foreignlanguage{english}{\siglum{A};} \foreignlanguage{sanskrit}{कुर्प्पर \foreignlanguage{english}{\siglum{H}}.}}}\edlabel{SS.3.5.4-a6}\uwave{वाहु}\edtext{}{\linenum{|\xlineref{SS.3.5.4-a6}}\lemma{वाहु}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{बाहूरु \foreignlanguage{english}{\siglum{A}}.}}}प्रभृतयो
+                            द्वे द्वे । विंशतिर् \edlabel{SS.3.5.4-a5}\uwave{अङ्गुल्यः}\edtext{}{\linenum{|\xlineref{SS.3.5.4-a5}}\lemma{अङ्गुल्यः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{अङ्गुलयः \foreignlanguage{english}{\siglum{A}}.}}} स्रोतान्सि \edlabel{SS.3.5.4-a4}\uwave{वक्ष्यन्ते}\edtext{}{\linenum{|\xlineref{SS.3.5.4-a4}}\lemma{वक्ष्यन्ते}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{वक्ष्यमा \foreignlanguage{english}{\siglum{A}}.}}} ॥\footnoteB{\foreignlanguage{english}{We emend witness H's \emph{
+            vāṃcasa} to the vulgate's reading, in the absence of a good idea about what H's
+            reading could be. }}
+                            &
+ \edlabel{SS.3.5.4-a3}\uwave{इत्य्}\edtext{}{\linenum{|\xlineref{SS.3.5.4-a3}}\lemma{इत्य्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{णानि \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.4-a2}\uwave{एतत्}\edtext{}{\linenum{|\xlineref{SS.3.5.4-a2}}\lemma{एतत्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{एष \foreignlanguage{english}{\siglum{A}}.}}} प्रत्यङ्ग\edlabel{SS.3.5.4-a1}\uwave{विभागम्}\edtext{}{\linenum{|\xlineref{SS.3.5.4-a1}}\lemma{विभागम्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{विभाग \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.4-a0}\uwave{उक्तं}\edtext{}{\linenum{|\xlineref{SS.3.5.4-a0}}\lemma{उक्तं}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{उक्तः \foreignlanguage{english}{\siglum{A}}.}}}
+                            ।\footnoteA{\foreignlanguage{english}{One would expect masculine \emph{
+            vibhāgaḥ} rather than the neuter. }}\&
+[cf. 1938 ed. 3.5.4]
+
+
+
+                    
+\stanza[\smallskip]
+
+\&
+
+
+
+
+                    
+\stanza[\smallskip]
+
+\&
+
+
+
+
+                    
+\stanza[\smallskip]
+
+\edlabel{SS.3.5.7-a1}\uwave{त्वचोऽभिहिताः}\edtext{}{\linenum{|\xlineref{SS.3.5.7-a1}}\lemma{ त्वचोऽभिहिताः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{विस्तारोऽत ऊर्ध्वं --- त्वचोऽभिहिताः \foreignlanguage{english}{\siglum{A}}.}}} कला धातवो \edlabel{SS.3.5.7-a0}\uwave{मलधराश्
+                            च}\edtext{}{\linenum{|\xlineref{SS.3.5.7-a0}}\lemma{मलधराश्च}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{मला दोषा यकृत्प्लीहानौ फुप्फुस उण्डुको हृदयं वृक्कौ च \foreignlanguage{english}{\siglum{A}}.}}} ॥\&
+[cf. 1938 ed. 3.5.7]
+
+
+
+                    
+\stanza[\smallskip]
+
+आशयास्तु \edlabel{SS.3.5.8-a5}\uwave{वात}\edtext{}{\linenum{|\xlineref{SS.3.5.8-a5}}\lemma{वात}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{वाताशयः \foreignlanguage{english}{\siglum{A}}.}}}\edlabel{SS.3.5.8-a4}\uwave{पित्त}\edtext{}{\linenum{|\xlineref{SS.3.5.8-a4}}\lemma{पित्त}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{पित्ताशयः \foreignlanguage{english}{\siglum{A}}.}}}\edlabel{SS.3.5.8-a3}\uwave{श्लेष्माम}\edtext{}{\linenum{|\xlineref{SS.3.5.8-a3}}\lemma{श्लेष्माम}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{श्लेष्माशयो, रक्ताशय, आमाशयः \foreignlanguage{english}{\siglum{A}}.}}}\edlabel{SS.3.5.8-a2}\uwave{पक्वाग्नि}\edtext{}{\linenum{|\xlineref{SS.3.5.8-a2}}\lemma{पक्वाग्नि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{पक्वाशयो \foreignlanguage{english}{\siglum{A}}.}}}\edlabel{SS.3.5.8-a1}\uwave{मूत्राणां}\edtext{}{\linenum{|\xlineref{SS.3.5.8-a1}}\lemma{मूत्राणां}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{मूत्राशयः \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.8-a0}\uwave{सप्त}\edtext{}{\linenum{|\xlineref{SS.3.5.8-a0}}\lemma{सप्त}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} । स्त्रीणां गर्भाशयो
+                            ऽष्टम इति ।\&
+[cf. 1938 ed. 3.5.8]
+
+
+
+                    
+\stanza[\smallskip]
+
+सार्द्धत्रि\edlabel{SS.3.5.9-a2}\uwave{व्यायामान्य्}\edtext{}{\linenum{|\xlineref{SS.3.5.9-a2}}\lemma{व्यायामान्य्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{व्यामान्य् \foreignlanguage{english}{\siglum{A}}.}}} अन्त्राणि \edlabel{SS.3.5.9-a1}\uwave{पुंषां}\edtext{}{\linenum{|\xlineref{SS.3.5.9-a1}}\lemma{पुंषां}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{पुंसां \foreignlanguage{english}{\siglum{A}}.}}} स्त्रीणामर्द्ध\edlabel{SS.3.5.9-a0}\uwave{व्यायाम}\edtext{}{\linenum{|\xlineref{SS.3.5.9-a0}}\lemma{व्यायाम}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{व्याम \foreignlanguage{english}{\siglum{A}}.}}}हीनानि ।\footnoteB{\foreignlanguage{english}{Witness H's \emph{vyāyāma}
+            is accepted, since dictionaries commonly include the sense ``fathom.'' The vulgate's \emph{vyāma} is historically and etymologically the more
+            correct term. }}\&
+[cf. 1938 ed. 3.5.9]
+
+
+
+                    
+\stanza[\smallskip]
+
+श्रवणनयनवदनघ्राणगुदमेढ्राणि नव स्रोतान्सि नराणाम्
+                            बहिर्म्मुखानि । \edlabel{SS.3.5.10-a2}\uwave{तान्य्}\edtext{}{\linenum{|\xlineref{SS.3.5.10-a2}}\lemma{तान्य्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{एतान्य् \foreignlanguage{english}{\siglum{A}}.}}} एव स्त्रीणामपराणि च त्रीणि । द्वे स्तनयोर् \edlabel{SS.3.5.10-a1}\uwave{अपरम्}\edtext{}{\linenum{|\xlineref{SS.3.5.10-a1}}\lemma{अपरम्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}}
+                            \edlabel{SS.3.5.10-a0}\uwave{अधस्ताद्रक्तवाहि}\edtext{}{\linenum{|\xlineref{SS.3.5.10-a0}}\lemma{अधस्ताद्रक्तवाहि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{अधस्ताद्रक्तवहं \foreignlanguage{english}{\siglum{A}}.}}} च ।\&
+[cf. 1938 ed. 3.5.10]
+
+
+
+                    
+\stanza[\smallskip]
+
+षोडश कण्डरास्तासाञ्चतस्रः पादयोस् \edlabel{SS.3.5.11-a12}\uwave{तावन्त}\edtext{}{\linenum{|\xlineref{SS.3.5.11-a12}}\lemma{तावन्त}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{तावत् \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.11-a11}\uwave{एव}\edtext{}{\linenum{|\xlineref{SS.3.5.11-a11}}\lemma{एव}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{यो \foreignlanguage{english}{\siglum{A}}.}}} हस्तग्रीवापृष्ठेषु ।
+                            तत्र हस्तपादगतानाङ् कण्डराणां \edlabel{SS.3.5.11-a10}\uwave{नखा}\edtext{}{\linenum{|\xlineref{SS.3.5.11-a10}}\lemma{नखा}\Afootnote{\foreignlanguage{english}{\siglum{A};} \foreignlanguage{sanskrit}{ \foreignlanguage{english}{\color{gray}¿}नव \foreignlanguage{english}{\color{gray}?}  \foreignlanguage{english}{\siglum{H}}.}}} \edlabel{SS.3.5.11-a9}\uwave{अग्रप्ररोहा}\edtext{}{\linenum{|\xlineref{SS.3.5.11-a9}}\lemma{अग्रप्ररोहा}\Afootnote{\foreignlanguage{english}{\siglum{A};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\color{gray}¿}नव\foreignlanguage{english}{\color{gray}?} प्ररोहा \foreignlanguage{english}{\siglum{H}}.}}}\footnoteB{\foreignlanguage{english}{We emend witness H's \emph{nava
+            nava} to the vulgate's \emph{nakhā agra-} for sense. }} ग्रीवाहृदय\edlabel{SS.3.5.11-a8}\uwave{निबन्धनीनाम्}\edtext{}{\linenum{|\xlineref{SS.3.5.11-a8}}\lemma{निबन्धनीनाम्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{निबन्धिनीनाम् \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.11-a7}\uwave{अधोमुखानां}\edtext{}{\linenum{|\xlineref{SS.3.5.11-a7}}\lemma{अधोमुखानां}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{अधोभागगतानां \foreignlanguage{english}{\siglum{A}}.}}}
+                            \edlabel{SS.3.5.11-a6}\uwave{मेढ्रं}\edtext{}{\linenum{|\xlineref{SS.3.5.11-a6}}\lemma{मेढ्रं}\Afootnote{\foreignlanguage{english}{\siglum{A};} \foreignlanguage{sanskrit}{मेढ्र \foreignlanguage{english}{\siglum{H}}.}}}\footnoteB{\foreignlanguage{english}{We emend witness H's \emph{
+            meḍhra} to the vulgate's \emph{meḍhraṃ} for sense. }} \edlabel{SS.3.5.11-a5}\uwave{श्रोणीपृष्ठ}\edtext{}{\linenum{|\xlineref{SS.3.5.11-a5}}\lemma{श्रोणीपृष्ठ}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{श्रोणिपृष्ठ \foreignlanguage{english}{\siglum{A}}.}}}\edlabel{SS.3.5.11-a4}\uwave{निबन्धनीनाम्}\edtext{}{\linenum{|\xlineref{SS.3.5.11-a4}}\lemma{निबन्धनीनाम्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{निबन्धिनीनाम् \foreignlanguage{english}{\siglum{A}}.}}}
+                            \edlabel{SS.3.5.11-a3}\uwave{अधोगतानाम्}\edtext{}{\linenum{|\xlineref{SS.3.5.11-a3}}\lemma{अधोगतानाम्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{अधोभागगतानां \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.11-a2}\uwave{नितम्बम्}\edtext{}{\linenum{|\xlineref{SS.3.5.11-a2}}\lemma{नितम्बम्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{बिम्बं \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.11-a1}\uwave{ऊरुवक्षोऽक्ष}\edtext{}{\linenum{|\xlineref{SS.3.5.11-a1}}\lemma{ऊरुवक्षोऽक्ष}\Afootnote{\foreignlanguage{english}{\textsc{em.};} \foreignlanguage{sanskrit}{मूर्धोरुवक्षोऽऽ‍ंस \foreignlanguage{english}{\siglum{A}}; ऊरुव\foreignlanguage{english}{\color{gray}(}न्धो\foreignlanguage{english}{\color{gray})}त्क \foreignlanguage{english}{\siglum{H}}.}}}\edlabel{SS.3.5.11-a0}\uwave{पिण्ड्यादीनाञ्}\edtext{}{\linenum{|\xlineref{SS.3.5.11-a0}}\lemma{पिण्ड्यादीनाञ्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{पिण्डादीनां \foreignlanguage{english}{\siglum{A}}.}}}\footnoteB{\foreignlanguage{english}{Y. T. Ācārya wrote several footnotes pointing to
+            variant readings with \emph{-akṣapiṇḍa-} in the manuscripts he used for the
+            text and Ḍalhaṇa's commentary (1938: 364--365); in each case he removed that reading. We
+            emend back to the reading for \emph{-vakṣākṣa-} following
+            Ācārya's manuscript readings as well as Gayadāsa's reading \emph{ūruvakṣokṣapiṃḍa-}
+            ``thighs, back and eyeballs" (MS Jaipur RORI 6838, f. 322v). }} च ॥\&
+[cf. 1938 ed. 3.5.11]
+
+
+
+                    
+\stanza[\smallskip]
+
+मांससिरास्नाय्वस्थि\edlabel{SS.3.5.12-a3}\uwave{धमनीजालानि}\edtext{}{\linenum{|\xlineref{SS.3.5.12-a3}}\lemma{धमनीजालानि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{जालानि \foreignlanguage{english}{\siglum{A}}.}}} प्रत्येकं \edlabel{SS.3.5.12-a2}\uwave{चत्वारि}\edtext{}{\linenum{|\xlineref{SS.3.5.12-a2}}\lemma{चत्वारि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} । चत्वारि तानि
+                            \edlabel{SS.3.5.12-a1}\uwave{मणिबन्धन}\edtext{}{\linenum{|\xlineref{SS.3.5.12-a1}}\lemma{मणिबन्धन}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{मणिबन्ध \foreignlanguage{english}{\siglum{A}}.}}}\edlabel{SS.3.5.12-a0}\uwave{गुल्फसंश्रितानि}\edtext{}{\linenum{|\xlineref{SS.3.5.12-a0}}\lemma{गुल्फसंश्रितानि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{गुल्फसंश्रितानि परस्परनिबद्धानि परस्परगवाक्षितानि चेति \foreignlanguage{english}{\siglum{A}}.}}} यैर्गवाक्षितमिदं शरीरम् ।\&
+[cf. 1938 ed. 3.5.12]
+
+
+
+                    
+\stanza[\smallskip]
+
+षट् कूर्च्चास्ते \edlabel{SS.3.5.13-a0}\uwave{हस्तपादग्रीवामेढ्रेषु}\edtext{}{\linenum{|\xlineref{SS.3.5.13-a0}}\lemma{हस्तपादग्रीवामेढ्रेषु}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{हस्तपादग्रीवामेढ्रेषु; हस्तयोर्द्वौ, पादयोर्द्वौ, ग्रीवामेढ्रयोरेकैकः \foreignlanguage{english}{\siglum{A}}.}}} । \footnoteA{\foreignlanguage{english}{The added passage in the vulgate looks very much
+            like a commentarial insertion. }}\&
+[cf. 1938 ed. 3.5.13]
+
+
+
+                    
+\stanza[\smallskip]
+
+महत्यो मांस\edlabel{SS.3.5.14-a3}\uwave{रज्जवश्}\edtext{}{\linenum{|\xlineref{SS.3.5.14-a3}}\lemma{रज्जवश्}\Afootnote{\foreignlanguage{english}{\siglum{A};} \foreignlanguage{sanskrit}{रज्जवल्स् \foreignlanguage{english}{\siglum{H}}.}}} चतस्रः \edlabel{SS.3.5.14-a2}\uwave{पेशीनिबन्धनार्थम्}\edtext{}{\linenum{|\xlineref{SS.3.5.14-a2}}\lemma{पेशीनिबन्धनार्थम्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} पृष्ठवंशम् \edlabel{SS.3.5.14-a1}\uwave{उभयतो}\edtext{}{\linenum{|\xlineref{SS.3.5.14-a1}}\lemma{उभयतो}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{उभयतः पेशीनिबन्धनार्थं \foreignlanguage{english}{\siglum{A}}.}}}
+                            द्वे बाह्ये \edlabel{SS.3.5.14-a0}\uwave{अभ्यन्तरे}\edtext{}{\linenum{|\xlineref{SS.3.5.14-a0}}\lemma{अभ्यन्तरे}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{आभ्यन्तरे \foreignlanguage{english}{\siglum{A}}.}}} च द्वे ।\&
+[cf. 1938 ed. 3.5.14]
+
+
+
+                    
+\stanza[\smallskip]
+
+सप्त \edlabel{SS.3.5.15-a4}\uwave{सेवन्यः}\edtext{}{\linenum{|\xlineref{SS.3.5.15-a4}}\lemma{सेवन्यः}\Afootnote{\foreignlanguage{english}{\siglum{A};} \foreignlanguage{sanskrit}{सीमन्यस् \foreignlanguage{english}{\siglum{H}}.}}}\footnoteB{\foreignlanguage{english}{We emend to the vulgate reading, since \emph{sīmanyas} is not a correct grammatical form.  Parallel passages in other Āyurvedic texts support this emendation. }} \edlabel{SS.3.5.15-a3}\uwave{तत्र}\edtext{}{\linenum{|\xlineref{SS.3.5.15-a3}}\lemma{तत्र}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{सिरसि \foreignlanguage{english}{\siglum{A}}.}}} विभक्ताः \edlabel{SS.3.5.15-a2}\uwave{शिरसि}\edtext{}{\linenum{|\xlineref{SS.3.5.15-a2}}\lemma{शिरसि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} पञ्च जिह्वा\edlabel{SS.3.5.15-a1}\uwave{शेपसोर्}\edtext{}{\linenum{|\xlineref{SS.3.5.15-a1}}\lemma{शेपसोर्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{शेफसोर् \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.15-a0}\uwave{एकैकास्ताः}\edtext{}{\linenum{|\xlineref{SS.3.5.15-a0}}\lemma{एकैकास्ताः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{एकैका; ताः \foreignlanguage{english}{\siglum{A}}.}}}
+                            परिहर्तव्याः शस्त्रेण ।\&
+[cf. 1938 ed. 3.5.15]
+
+
+
+                    
+\stanza[\smallskip]
+
+चतुर्द्दशास्थ्नां \edlabel{SS.3.5.16-a0}\uwave{संहतास्}\edtext{}{\linenum{|\xlineref{SS.3.5.16-a0}}\lemma{संहतास्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{संघाताः \foreignlanguage{english}{\siglum{A}}.}}} तेषां त्रयो गुल्फजानुवंक्षणेषु । एतेनेतरसक्थि
+                            बाहू च व्याख्यातौ । त्रिकशिरसोरेकैकः ।\&
+[cf. 1938 ed. 3.5.16]
+
+
+
+                    
+\stanza[\smallskip]
+
+चतुर्द्दशैव \edlabel{SS.3.5.17-a4}\uwave{सीमन्ताः}\edtext{}{\linenum{|\xlineref{SS.3.5.17-a4}}\lemma{सीमन्ताः}\Afootnote{\foreignlanguage{english}{\textsc{em.};} \foreignlanguage{sanskrit}{सीमन्ताः; ते चास्थिसङ्घातवद्गणनीयाः \foreignlanguage{english}{\siglum{A}}; सीमन् \foreignlanguage{english}{\siglum{H}}.}}} । \edlabel{SS.3.5.17-a3}\uwave{यैर्}\edtext{}{\linenum{|\xlineref{SS.3.5.17-a3}}\lemma{यैर्}\Afootnote{\foreignlanguage{english}{\textsc{em.};} \foreignlanguage{sanskrit}{यतस्तैर् \foreignlanguage{english}{\siglum{A}}; ताः । यैर् \foreignlanguage{english}{\siglum{H}}.}}} \edlabel{SS.3.5.17-a2}\uwave{युक्ताः}\edtext{}{\linenum{|\xlineref{SS.3.5.17-a2}}\lemma{युक्ताः}\Afootnote{\foreignlanguage{english}{\textsc{em.};} \foreignlanguage{sanskrit}{युक्ता अस्थिसंघाताः; ये ह्युक्ताः \foreignlanguage{english}{\siglum{A}}; म्मुक्तः \foreignlanguage{english}{\siglum{H}}.}}} \edlabel{SS.3.5.17-a1}\uwave{संहाताः}\edtext{}{\linenum{|\xlineref{SS.3.5.17-a1}}\lemma{संहाताः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{संघातास् \foreignlanguage{english}{\siglum{A}}.}}} । ते \edlabel{SS.3.5.17-a0}\uwave{खल्वेकादशैकेषां}\edtext{}{\linenum{|\xlineref{SS.3.5.17-a0}}\lemma{खल्वेकादशैकेषां}\Afootnote{\foreignlanguage{english}{\textsc{em.};} \foreignlanguage{sanskrit}{खल्वष्टादशैकेषाम् \foreignlanguage{english}{\siglum{A}}; खल्वेकदशैकेषां \foreignlanguage{english}{\siglum{H}}.}}} । \footnoteC{\foreignlanguage{english}{MW (1899: 1122) notes that \emph{saṃhāta} is a common (mis)reading of \emph{saṃghāta}. }}\footnoteB{\foreignlanguage{english}{We emend to \emph{(y)yuktāḥ} for sense; this sentence is expanded into two clauses in the vulgate. We insert punctuation. }}\&
+[cf. 1938 ed. 3.5.17]
+
+
+
+                    
+\stanza[\smallskip]
+
+\edlabel{SS.3.5.18-a13}\uwave{त्रीणि}\edtext{}{\linenum{|\xlineref{SS.3.5.18-a13}}\lemma{ त्रीणि}\Afootnote{\foreignlanguage{english}{\siglum{A};} \foreignlanguage{sanskrit}{त्रिणि \foreignlanguage{english}{\siglum{H}}.}}} \edlabel{SS.3.5.18-a12}\uwave{षष्ट्या}\edtext{}{\linenum{|\xlineref{SS.3.5.18-a12}}\lemma{षष्ट्या}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{सषष् \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.18-a11}\uwave{शतान्य्}\edtext{}{\linenum{|\xlineref{SS.3.5.18-a11}}\lemma{शतान्य्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{टान्य् \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.18-a10}\uwave{अस्थाम्}\edtext{}{\linenum{|\xlineref{SS.3.5.18-a10}}\lemma{अस्थाम्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{अस्थि \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.18-a9}\uwave{इति}\edtext{}{\linenum{|\xlineref{SS.3.5.18-a9}}\lemma{इति}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{शतानि \foreignlanguage{english}{\siglum{A}}.}}} वेदवादिनोऽ\edlabel{SS.3.5.18-a8}\uwave{पभाषन्ते}\edtext{}{\linenum{|\xlineref{SS.3.5.18-a8}}\lemma{पभाषन्ते}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{भाषन्ते \foreignlanguage{english}{\siglum{A}}.}}} । \edlabel{SS.3.5.18-a7}\uwave{शल्यतन्त्रेषु}\edtext{}{\linenum{|\xlineref{SS.3.5.18-a7}}\lemma{शल्यतन्त्रेषु}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{शल्यतन्त्रेषु तु \foreignlanguage{english}{\siglum{A}}.}}}
+                            त्रीण्य् \edlabel{SS.3.5.18-a6}\uwave{एव}\edtext{}{\linenum{|\xlineref{SS.3.5.18-a6}}\lemma{एव}\Afootnote{\foreignlanguage{english}{\siglum{A};} \foreignlanguage{sanskrit}{अव \foreignlanguage{english}{\siglum{H}}.}}} शतानि । तेषां \edlabel{SS.3.5.18-a5}\uwave{सविंशत्य्}\edtext{}{\linenum{|\xlineref{SS.3.5.18-a5}}\lemma{सविंशत्य्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{सविंशम् \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.18-a4}\uwave{अस्थिशतं}\edtext{}{\linenum{|\xlineref{SS.3.5.18-a4}}\lemma{अस्थिशतं}\Afootnote{\foreignlanguage{english}{\siglum{A};} \foreignlanguage{sanskrit}{स्थिशतं \foreignlanguage{english}{\siglum{H}}.}}} शाखासु । सप्तदशोत्तरं
+                            शतं \edlabel{SS.3.5.18-a3}\uwave{श्रोणीपार्श्व}\edtext{}{\linenum{|\xlineref{SS.3.5.18-a3}}\lemma{श्रोणीपार्श्व}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{श्रोणिपार्श्व \foreignlanguage{english}{\siglum{A}}.}}}पृष्ठोरस्सु \edlabel{SS.3.5.18-a2}\uwave{ग्रीवायां}\edtext{}{\linenum{|\xlineref{SS.3.5.18-a2}}\lemma{ग्रीवायां}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{ग्रीवां \foreignlanguage{english}{\siglum{A}}.}}} प्रत्य् \edlabel{SS.3.5.18-a1}\uwave{ऊर्द्ध्वन्}\edtext{}{\linenum{|\xlineref{SS.3.5.18-a1}}\lemma{ऊर्द्ध्वन्}\Afootnote{\foreignlanguage{english}{\siglum{A};} \foreignlanguage{sanskrit}{ऊर्द्द्वन् \foreignlanguage{english}{\siglum{H}}.}}} \edlabel{SS.3.5.18-a0}\uwave{त्रिषष्ठिर्}\edtext{}{\linenum{|\xlineref{SS.3.5.18-a0}}\lemma{त्रिषष्ठिर्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{त्रिषष्टिः, एवमस्थ्नां त्रीणि शतानि पूर्यन्ते \foreignlanguage{english}{\siglum{A}}.}}} ।\footnoteC{\foreignlanguage{english}{See Hoernle's edition and discussion of this
+            passage (Hoernle 1907: 218--219). }}\&
+[cf. 1938 ed. 3.5.18]
+
+
+
+
+                    
+\stanza[\smallskip]
+
+\edlabel{SS.3.5.19-a19}\uwave{एकैकस्यां}\edtext{}{\linenum{|\xlineref{SS.3.5.19-a19}}\lemma{ एकैकस्यां}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{एकैकस्यां तु \foreignlanguage{english}{\siglum{A}}.}}} पादाङ्गुल्यां त्रीणि \edlabel{SS.3.5.19-a18}\uwave{त्रिणि}\edtext{}{\linenum{|\xlineref{SS.3.5.19-a18}}\lemma{त्रिणि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{त्रीणि \foreignlanguage{english}{\siglum{A}}.}}} तानि पञ्चदश
+                            तलकूर्च्चगुल्फसंश्रितानि । दश पार्ष्ण्यामेकं जङ्घायां द्वे जानुन्येकमेकम् \edlabel{SS.3.5.19-a17}\uwave{ऊरूभ्यां}\edtext{}{\linenum{|\xlineref{SS.3.5.19-a17}}\lemma{ऊरूभ्यां}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{ऊराविति \foreignlanguage{english}{\siglum{A}}.}}} । त्रिंशदेवम् \edlabel{SS.3.5.19-a16}\uwave{एकस्मिन्सक्थिनि}\edtext{}{\linenum{|\xlineref{SS.3.5.19-a16}}\lemma{एकस्मिन्सक्थिनि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{एकस्मिन्सक्थ्नि \foreignlanguage{english}{\siglum{A}}.}}} भवन्ति । \edlabel{SS.3.5.19-a15}\uwave{एतेन}\edtext{}{\linenum{|\xlineref{SS.3.5.19-a15}}\lemma{एतेन}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{एतेने \foreignlanguage{english}{\siglum{A}}.}}}
+                            \edlabel{SS.3.5.19-a14}\uwave{इतरसक्थि}\edtext{}{\linenum{|\xlineref{SS.3.5.19-a14}}\lemma{इतरसक्थि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{तरसक्थि \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.19-a13}\uwave{वाहु}\edtext{}{\linenum{|\xlineref{SS.3.5.19-a13}}\lemma{वाहु}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{बाहू च \foreignlanguage{english}{\siglum{A}}.}}} व्याख्यातौ ॥ श्रोण्याम्पञ्च । तेषां गुदभगनितम्वेषु
+                            चत्वारि त्रिकसंश्रितमेकं पार्श्वे षट्त्रिंशदेकस्मिन् \edlabel{SS.3.5.19-a12}\uwave{तावन्त्य्}\edtext{}{\linenum{|\xlineref{SS.3.5.19-a12}}\lemma{तावन्त्य्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.19-a11}\uwave{एव}\edtext{}{\linenum{|\xlineref{SS.3.5.19-a11}}\lemma{एव}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.19-a10}\uwave{द्वितीये}\edtext{}{\linenum{|\xlineref{SS.3.5.19-a10}}\lemma{द्वितीये}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{द्वितीयेऽप्य् \foreignlanguage{english}{\siglum{A}}.}}}
+                            । \edlabel{SS.3.5.19-a9}\uwave{पृष्ठे}\edtext{}{\linenum{|\xlineref{SS.3.5.19-a9}}\lemma{पृष्ठे}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{एवं, पृष्ठे \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.19-a8}\uwave{द्वा}\uwave{}\uwave{त्रिंशदेवाष्ठाव्}\edtext{}{\linenum{|\xlineref{SS.3.5.19-a8}}\lemma{द्वात्रिंशदेवाष्ठाव्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{त्रिंशत्, अष्टाव् \foreignlanguage{english}{\siglum{A}}.}}} उरसि । द्वे \edlabel{SS.3.5.19-a7}\uwave{अक्षकसंज्ञे}\edtext{}{\linenum{|\xlineref{SS.3.5.19-a7}}\lemma{अक्षकसंज्ञे}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{अंसफलके \foreignlanguage{english}{\siglum{A}}.}}} ग्रीवायां नव
+                            \edlabel{SS.3.5.19-a6}\uwave{कण्टनाड्यां}\edtext{}{\linenum{|\xlineref{SS.3.5.19-a6}}\lemma{कण्टनाड्यां}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{कण्ठनाड्यां \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.19-a5}\uwave{चत्वाति । द्वे}\edtext{}{\linenum{|\xlineref{SS.3.5.19-a5}}\lemma{चत्वाति । द्वे}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{चत्वारि, द्वे \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.19-a4}\uwave{हनुसंज्ञे}\edtext{}{\linenum{|\xlineref{SS.3.5.19-a4}}\lemma{हनुसंज्ञे}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{हन्वोः \foreignlanguage{english}{\siglum{A}}.}}} दन्ता \edlabel{SS.3.5.19-a3}\uwave{त्रिंशन्}\edtext{}{\linenum{|\xlineref{SS.3.5.19-a3}}\lemma{त्रिंशन्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{द्वात्रिंश \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.19-a2}\uwave{नासायान्}\edtext{}{\linenum{|\xlineref{SS.3.5.19-a2}}\lemma{नासायान्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{त्, नासायां \foreignlanguage{english}{\siglum{A}}.}}} त्रीण्य्
+                            \edlabel{SS.3.5.19-a1}\uwave{एकतालुनि}\edtext{}{\linenum{|\xlineref{SS.3.5.19-a1}}\lemma{एकतालुनि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{एकं तालुनि \foreignlanguage{english}{\siglum{A}}.}}} गण्डकर्ण्णशंखेष्वेकैकं \edlabel{SS.3.5.19-a0}\uwave{षट् छिरसीति}\edtext{}{\linenum{|\xlineref{SS.3.5.19-a0}}\lemma{षट् छिरसीति}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{षट् शिरसीति \foreignlanguage{english}{\siglum{A}}.}}} ।\&
+[cf. 1938 ed. 3.5.19]
+
+
+
+                    
+\stanza[\smallskip]
+
+\edlabel{SS.3.5.20-a12}\uwave{तानेतानस्थीनि}\edtext{}{\linenum{|\xlineref{SS.3.5.20-a12}}\lemma{ तानेतानस्थीनि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{एतानि \foreignlanguage{english}{\siglum{A}}.}}} पंचविधानि भवन्ति ॥ तद्यथा ॥
+                            कपाल\edlabel{SS.3.5.20-a11}\uwave{रूचक}\edtext{}{\linenum{|\xlineref{SS.3.5.20-a11}}\lemma{रूचक}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{रुचक \foreignlanguage{english}{\siglum{A}}.}}}तरुणवलयनलकसंज्ञानि \edlabel{SS.3.5.20-a10}\uwave{भवन्ति}\edtext{}{\linenum{|\xlineref{SS.3.5.20-a10}}\lemma{भवन्ति}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} । तेषां
+                            \edlabel{SS.3.5.20-a9}\uwave{जानुर्प्पर}\edtext{}{\linenum{|\xlineref{SS.3.5.20-a9}}\lemma{जानुर्प्पर}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{जानु \foreignlanguage{english}{\siglum{A}}.}}}\edlabel{SS.3.5.20-a8}\uwave{नितम्वाः}\edtext{}{\linenum{|\xlineref{SS.3.5.20-a8}}\lemma{नितम्वाः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{नितम्बां \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.20-a7}\uwave{सगण्ड}\edtext{}{\linenum{|\xlineref{SS.3.5.20-a7}}\lemma{सगण्ड}\Afootnote{\foreignlanguage{english}{\siglum{A};} \foreignlanguage{sanskrit}{सगण्डु \foreignlanguage{english}{\siglum{H}}.}}}\edlabel{SS.3.5.20-a6}\uwave{तालुशङ्खशिरःसु}\edtext{}{\linenum{|\xlineref{SS.3.5.20-a6}}\lemma{तालुशङ्खशिरःसु}\Afootnote{\foreignlanguage{english}{\siglum{A};} \foreignlanguage{sanskrit}{तालुमध्यशिरःसु \foreignlanguage{english}{\siglum{H}}.}}} कपालानि । दशनास्तु
+                            \edlabel{SS.3.5.20-a5}\uwave{रुचकाः}\edtext{}{\linenum{|\xlineref{SS.3.5.20-a5}}\lemma{रुचकाः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{रुचकानि \foreignlanguage{english}{\siglum{A}}.}}} । घ्राण\edlabel{SS.3.5.20-a4}\uwave{कण्ठ}\edtext{}{\linenum{|\xlineref{SS.3.5.20-a4}}\lemma{कण्ठ}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{कर्ण \foreignlanguage{english}{\siglum{A}}.}}}\edlabel{SS.3.5.20-a3}\uwave{कर्ण्णाक्षि}\edtext{}{\linenum{|\xlineref{SS.3.5.20-a3}}\lemma{कर्ण्णाक्षि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{ग्रीवाक्षि \foreignlanguage{english}{\siglum{A}}.}}}\edlabel{SS.3.5.20-a2}\uwave{कूटेषु}\edtext{}{\linenum{|\xlineref{SS.3.5.20-a2}}\lemma{कूटेषु}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{कोषेषु \foreignlanguage{english}{\siglum{A}}.}}} तरुणानि । \edlabel{SS.3.5.20-a1}\uwave{पादहस्तग्रीवापृष्ठेषु}\edtext{}{\linenum{|\xlineref{SS.3.5.20-a1}}\lemma{पादहस्तग्रीवापृष्ठेषु}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{पार्श्वपृष्ठोरःसु \foreignlanguage{english}{\siglum{A}}.}}}
+                            \edlabel{SS.3.5.20-a0}\uwave{वलयानि}\edtext{}{\linenum{|\xlineref{SS.3.5.20-a0}}\lemma{वलयानि}\Afootnote{\foreignlanguage{english}{\textsc{em.};} \foreignlanguage{sanskrit}{वलयानि , शेषाणि नलकसंज्ञानि \foreignlanguage{english}{\siglum{A}}; वलयानि । भवति चात्र \foreignlanguage{english}{\siglum{H}}.}}} ।\&
+[cf. 1938 ed. 3.5.20]
+
+
+
+                    
+\stanza[\smallskip]
+
+\edlabel{SS.3.5.21-a11}\uwave{भवति}\edtext{}{\linenum{|\xlineref{SS.3.5.21-a11}}\lemma{ भवति}\Afootnote{\foreignlanguage{english}{\textsc{em.};} \foreignlanguage{sanskrit}{भवन्ति \foreignlanguage{english}{\siglum{A}}; \foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{H}}.}}} \edlabel{SS.3.5.21-a10}\uwave{चात्र}\edtext{}{\linenum{|\xlineref{SS.3.5.21-a10}}\lemma{चात्र}\Afootnote{\foreignlanguage{english}{\siglum{A};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{H}}.}}} ॥ &
+ \edlabel{SS.3.5.21-a9}\uwave{यथा हि}\edtext{}{\linenum{|\xlineref{SS.3.5.21-a9}}\lemma{यथा हि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.21-a8}\uwave{सारो}\edtext{}{\linenum{|\xlineref{SS.3.5.21-a8}}\lemma{सारो}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.21-a7}\uwave{वृक्षस्य}\edtext{}{\linenum{|\xlineref{SS.3.5.21-a7}}\lemma{वृक्षस्य}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.21-a6}\uwave{तिष्ठत्य्}\edtext{}{\linenum{|\xlineref{SS.3.5.21-a6}}\lemma{तिष्ठत्य्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}}
+                            \edlabel{SS.3.5.21-a5}\uwave{अभ्यन्तराश्रितः}\edtext{}{\linenum{|\xlineref{SS.3.5.21-a5}}\lemma{अभ्यन्तराश्रितः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{ अभ्यन्त \foreignlanguage{english}{\siglum{A}}.}}} । &
+ \edlabel{SS.3.5.21-a4}\uwave{एवम्}\edtext{}{\linenum{|\xlineref{SS.3.5.21-a4}}\lemma{एवम्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.21-a3}\uwave{अस्थीनि}\edtext{}{\linenum{|\xlineref{SS.3.5.21-a3}}\lemma{अस्थीनि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.21-a2}\uwave{जन्तूनां}\edtext{}{\linenum{|\xlineref{SS.3.5.21-a2}}\lemma{जन्तूनां}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.21-a1}\uwave{शरीरन्}\edtext{}{\linenum{|\xlineref{SS.3.5.21-a1}}\lemma{शरीरन्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.21-a0}\uwave{ध्रियते तु
+                            तैः}\edtext{}{\linenum{|\xlineref{SS.3.5.21-a0}}\lemma{ध्रियते तु तैः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{रगतैः सारैर्यथा तिष्ठन्ति भूरुहाः । अस्थिसारैस्तथा देहा ध्रियन्ते देहिनां ध्रुवम् \foreignlanguage{english}{\siglum{A}}.}}} ॥\&
+[cf. 1938 ed. 3.5.21]
+
+
+
+                    
+\stanza[\smallskip]
+
+तस्माच्चिर\edlabel{SS.3.5.22-a4}\uwave{विनष्टेऽपि}\edtext{}{\linenum{|\xlineref{SS.3.5.22-a4}}\lemma{विनष्टेऽपि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{विनष्टेषु \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.22-a3}\uwave{त्वग्मांसे तु}\edtext{}{\linenum{|\xlineref{SS.3.5.22-a3}}\lemma{त्वग्मांसे तु}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{त्वङ्मांसेषु \foreignlanguage{english}{\siglum{A}}.}}} शरीरिणां । &
+ अस्थीनि न
+                            \edlabel{SS.3.5.22-a2}\uwave{विश्यन्ति}\edtext{}{\linenum{|\xlineref{SS.3.5.22-a2}}\lemma{विश्यन्ति}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{विनश्यन्ति \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.22-a1}\uwave{सारोष}\edtext{}{\linenum{|\xlineref{SS.3.5.22-a1}}\lemma{सारोष}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{सारा \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.22-a0}\uwave{विधीयते}\edtext{}{\linenum{|\xlineref{SS.3.5.22-a0}}\lemma{विधीयते}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{ण्येतानि देहिनाम् \foreignlanguage{english}{\siglum{A}}.}}} ॥\&
+[cf. 1938 ed. 3.5.22]
+
+
+
+                    
+\stanza[\smallskip]
+
+मांसान्यत्र निबद्धानि सिराभिः स्नायुभिस्तथा । &
+ अस्थीन्यालम्बनं कृत्वा न \edlabel{SS.3.5.23-a0}\uwave{शीर्यन्ति}\edtext{}{\linenum{|\xlineref{SS.3.5.23-a0}}\lemma{शीर्यन्ति}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{शीर्यन्ते \foreignlanguage{english}{\siglum{A}}.}}} पतन्ति वा ॥\&
+[cf. 1938 ed. 3.5.23]
+
+
+
+                    
+\stanza[\smallskip]
+
+\edlabel{SS.3.5.24-a0}\uwave{सन्धयो}\edtext{}{\linenum{|\xlineref{SS.3.5.24-a0}}\lemma{ सन्धयो}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{सन्धयस्तु \foreignlanguage{english}{\siglum{A}}.}}} द्विविधाश्चेष्टावन्तः स्थिराश्च ।\&
+[cf. 1938 ed. 3.5.24]
+
+
+
+                    
+\stanza[\smallskip]
+
+\&
+
+
+
+
+                    
+\stanza[\smallskip]
+
+\edlabel{SS.3.5.26-a30}\uwave{संख्यातास्तु द्वे}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a30}}\lemma{ संख्यातास्तु द्वे}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{सङ्ख्यातस्तु \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.26-a29}\uwave{शते}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a29}}\lemma{शते}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.26-a28}\uwave{दशोत्तरे}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a28}}\lemma{दशोत्तरे}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{दशोत्तरे द्वे \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.26-a27}\uwave{तेषां}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a27}}\lemma{तेषां}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{शते । तेषां \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.26-a26}\uwave{शाखा}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a26}}\lemma{शाखा}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{शाखास्व् \foreignlanguage{english}{\siglum{A}}.}}} अष्टषष्टिरेकोनषष्टिः
+                            कोष्ठे \edlabel{SS.3.5.26-a25}\uwave{ग्रीवा}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a25}}\lemma{ग्रीवा}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{ग्रीवां \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.26-a24}\uwave{यांत्य्}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a24}}\lemma{यांत्य्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{प्रत्य् \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.26-a23}\uwave{उर्द्धन्}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a23}}\lemma{उर्द्धन्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{ऊर्ध्वं \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.26-a22}\uwave{त्र्याशीतिः}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a22}}\lemma{त्र्याशीतिः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{त्र्यशीतिः \foreignlanguage{english}{\siglum{A}}.}}} । \edlabel{SS.3.5.26-a21}\uwave{एकैकस्यान्तु}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a21}}\lemma{एकैकस्यान्तु}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{एकैकस्यां \foreignlanguage{english}{\siglum{A}}.}}} पादाङ्गुल्यां त्रयस्
+                            त्रयः । द्वावङ्गुष्ठे ते चतुर्द्दश \edlabel{SS.3.5.26-a20}\uwave{गुल्फजानुवंक्ष्यणेष्ठेकैकः}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a20}}\lemma{गुल्फजानुवंक्ष्यणेष्ठेकैकः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{जानुगुल्फवङ्क्षणेष्वेकैकः, एवं \foreignlanguage{english}{\siglum{A}}.}}}
+                            \edlabel{SS.3.5.26-a19}\uwave{सप्तदशैकस्मिन्सक्थिनि}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a19}}\lemma{सप्तदशैकस्मिन्सक्थिनि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{सप्तदशैकस्मिन्सक्थ्नि \foreignlanguage{english}{\siglum{A}}.}}} भवन्ति । \edlabel{SS.3.5.26-a18}\uwave{एतेन}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a18}}\lemma{एतेन}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{एतेने \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.26-a17}\uwave{इतरसक्थि}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a17}}\lemma{इतरसक्थि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{तरसक्थि \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.26-a16}\uwave{वाहु च}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a16}}\lemma{वाहु च}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{बाहू च \foreignlanguage{english}{\siglum{A}}.}}}
+                            व्याख्यातौ ॥ त्रयः कटीकपालेषु चतुर्व्विंशतिः पृष्ठवंशे । \edlabel{SS.3.5.26-a15}\uwave{तावन्त्य}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a15}}\lemma{तावन्त्य}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{तावन्त \foreignlanguage{english}{\siglum{A}}.}}}
+                            एव पार्श्वयोः । \edlabel{SS.3.5.26-a14}\uwave{अष्टावूरसि}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a14}}\lemma{अष्टावूरसि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{उरस्य् \foreignlanguage{english}{\siglum{A}}.}}} । \edlabel{SS.3.5.26-a13}\uwave{तावन्त्य}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a13}}\lemma{तावन्त्य}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{अष्टौ; तावन्त \foreignlanguage{english}{\siglum{A}}.}}} एव \edlabel{SS.3.5.26-a12}\uwave{ग्रीवायान्तु यः}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a12}}\lemma{ग्रीवायान्तु यः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{ग्रीवायां, त्रयः \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.26-a11}\uwave{कण्ठनाण्ड्यां}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a11}}\lemma{कण्ठनाण्ड्यां}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{कण्ठे, नाडीषु \foreignlanguage{english}{\siglum{A}}.}}}
+                            \edlabel{SS.3.5.26-a10}\uwave{हृदयक्लोमास}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a10}}\lemma{हृदयक्लोमास}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{हृदयक्लोमनि \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.26-a9}\uwave{नाडीष्व्}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a9}}\lemma{नाडीष्व्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{बद्धास्व् \foreignlanguage{english}{\siglum{A}}.}}} अष्टादश \edlabel{SS.3.5.26-a8}\uwave{तास्व्}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a8}}\lemma{तास्व्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.26-a7}\uwave{एव}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a7}}\lemma{एव}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.26-a6}\uwave{निबद्धा}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a6}}\lemma{निबद्धा}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} । दन्तपरिमाणा दन्तमूलेष्व्
+                            \edlabel{SS.3.5.26-a5}\uwave{एकैकः}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a5}}\lemma{एकैकः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{एकः \foreignlanguage{english}{\siglum{A}}.}}} । काकलके नासायाञ् \edlabel{SS.3.5.26-a4}\uwave{चैक्केकः । द्वौ द्वौ}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a4}}\lemma{चैक्केकः । द्वौ द्वौ}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{च, द्वौ \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.26-a3}\uwave{वर्त्म्ममण्डलयोर्}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a3}}\lemma{वर्त्म्ममण्डलयोर्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{वर्त्ममण्डलयोर् \foreignlanguage{english}{\siglum{A}}.}}}
+                            \edlabel{SS.3.5.26-a2}\uwave{न्नेत्राश्रितौ}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a2}}\lemma{न्नेत्राश्रितौ}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{नेत्राश्रयौ \foreignlanguage{english}{\siglum{A}}.}}} । गण्डकर्ण्णशंखेष्वेकैकः । द्वौ हनुसंधी
+                            द्वाव् \edlabel{SS.3.5.26-a1}\uwave{उपरिष्टाद्भुवौ}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a1}}\lemma{उपरिष्टाद्भुवौ}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{उपरिष्टाद्भ्रुवोः \foreignlanguage{english}{\siglum{A}}.}}} शंखयोश्च पञ्च शिरः कपालेष्वेको \edlabel{SS.3.5.26-a0}\uwave{मूर्द्ध्रि}\edtext{}{\linenum{|\xlineref{SS.3.5.26-a0}}\lemma{मूर्द्ध्रि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{मूर्ध्नि \foreignlanguage{english}{\siglum{A}}.}}} ।\&
+[cf. 1938 ed. 3.5.26]
+
+
+
+                    
+\stanza[\smallskip]
+
+त एते \edlabel{SS.3.5.27-a16}\uwave{संधयो}\edtext{}{\linenum{|\xlineref{SS.3.5.27-a16}}\lemma{संधयो}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{सन्धयोऽ \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.27-a15}\uwave{ष्टविधा}\edtext{}{\linenum{|\xlineref{SS.3.5.27-a15}}\lemma{ष्टविधा}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{ष्टविधाः \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.27-a14}\uwave{भवन्ति}\edtext{}{\linenum{|\xlineref{SS.3.5.27-a14}}\lemma{भवन्ति}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} । \edlabel{SS.3.5.27-a13}\uwave{तद्यथा}\edtext{}{\linenum{|\xlineref{SS.3.5.27-a13}}\lemma{तद्यथा}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} ।
+                            \edlabel{SS.3.5.27-a12}\uwave{कोरोदूखलसामुद्गप्रतरतूनसीवनी}\edtext{}{\linenum{|\xlineref{SS.3.5.27-a12}}\lemma{कोरोदूखलसामुद्गप्रतरतूनसीवनी}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{कोरोलूखलसामुद्गप्रतरतुन्नसेवनी \foreignlanguage{english}{\siglum{A}}.}}} वायसतुण्डमण्डलशंखावर्ताः ।
+                            तेषामङ्गुलिमणिवन्धगुल्फजानुकूर्प्परेषु कोराः संधयः ।
+                            \edlabel{SS.3.5.27-a11}\uwave{कक्षवंक्षणदशनेषू}\edtext{}{\linenum{|\xlineref{SS.3.5.27-a11}}\lemma{कक्षवंक्षणदशनेषू}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{कक्षावङ्क्षणदशनेषू \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.27-a10}\uwave{दूखलसंज्ञा}\edtext{}{\linenum{|\xlineref{SS.3.5.27-a10}}\lemma{दूखलसंज्ञा}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{लूखलाः \foreignlanguage{english}{\siglum{A}}.}}} । \edlabel{SS.3.5.27-a9}\uwave{अंसम्}\edtext{}{\linenum{|\xlineref{SS.3.5.27-a9}}\lemma{अंसम्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{अंस \foreignlanguage{english}{\siglum{A}}.}}} पीठगुदभगनितम्वेषु
+                            \edlabel{SS.3.5.27-a8}\uwave{सामुद्राः}\edtext{}{\linenum{|\xlineref{SS.3.5.27-a8}}\lemma{सामुद्राः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{सामुद्गाः \foreignlanguage{english}{\siglum{A}}.}}} । \edlabel{SS.3.5.27-a7}\uwave{ग्रीवापृष्ठवंशेषु}\edtext{}{\linenum{|\xlineref{SS.3.5.27-a7}}\lemma{ग्रीवापृष्ठवंशेषु}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{ग्रीवापृष्ठवंशयोः \foreignlanguage{english}{\siglum{A}}.}}} प्रतराः । शिरः कटीकपालेषु \edlabel{SS.3.5.27-a6}\uwave{तून}\edtext{}{\linenum{|\xlineref{SS.3.5.27-a6}}\lemma{तून}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{तुन्न \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.27-a5}\uwave{सीवनी}\edtext{}{\linenum{|\xlineref{SS.3.5.27-a5}}\lemma{सीवनी}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{सेवन्यः \foreignlanguage{english}{\siglum{A}}.}}}
+                            \edlabel{SS.3.5.27-a4}\uwave{संज्ञाः}\edtext{}{\linenum{|\xlineref{SS.3.5.27-a4}}\lemma{संज्ञाः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} । हन्वोर् \edlabel{SS.3.5.27-a3}\uwave{ऊभयतस्तु}\edtext{}{\linenum{|\xlineref{SS.3.5.27-a3}}\lemma{ऊभयतस्तु}\Afootnote{\foreignlanguage{english}{\siglum{Hpc};} \foreignlanguage{sanskrit}{उभयतस्तु \foreignlanguage{english}{\siglum{A}}; ऊभयस्तु \foreignlanguage{english}{\siglum{Hac}}.}}} वायस तुण्डाः ।
+                            \edlabel{SS.3.5.27-a2}\uwave{कण्ठहृदयनेत्रवर्त्म्मक्लोमनाडीषु}\edtext{}{\linenum{|\xlineref{SS.3.5.27-a2}}\lemma{कण्ठहृदयनेत्रवर्त्म्मक्लोमनाडीषु}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{कण्ठहृदयनेत्रक्लोमनाडीषु \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.27-a1}\uwave{मण्डलसंज्ञाः}\edtext{}{\linenum{|\xlineref{SS.3.5.27-a1}}\lemma{मण्डलसंज्ञाः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{मण्डलाः \foreignlanguage{english}{\siglum{A}}.}}} । \edlabel{SS.3.5.27-a0}\uwave{स्रोतशृङ्गाटकेषु}\edtext{}{\linenum{|\xlineref{SS.3.5.27-a0}}\lemma{स्रोतशृङ्गाटकेषु}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{श्रोत्रशृङ्गाटकेषु \foreignlanguage{english}{\siglum{A}}.}}}
+                            शंखावर्ताः ॥ तेषां नामभिरेवाकृतयः प्रायेण व्याख्याताः ॥\&
+[cf. 1938 ed. 3.5.27]
+
+
+
+                    
+\stanza[\smallskip]
+
+\edlabel{SS.3.5.28-a4}\uwave{भवति}\edtext{}{\linenum{|\xlineref{SS.3.5.28-a4}}\lemma{ भवति}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.28-a3}\uwave{चात्र}\edtext{}{\linenum{|\xlineref{SS.3.5.28-a3}}\lemma{चात्र}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} ॥ &
+ \edlabel{SS.3.5.28-a2}\uwave{अस्न्थां तु}\edtext{}{\linenum{|\xlineref{SS.3.5.28-a2}}\lemma{अस्न्थां तु}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{अस्थ्नां तु \foreignlanguage{english}{\siglum{A}}.}}} संधयो ह्येते \edlabel{SS.3.5.28-a1}\uwave{केवलं}\edtext{}{\linenum{|\xlineref{SS.3.5.28-a1}}\lemma{केवलं}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{केवलाः \foreignlanguage{english}{\siglum{A}}.}}}
+                            परिकीर्तिताः । &
+ पेशीस्नायुसिराणान्तु \edlabel{SS.3.5.28-a0}\uwave{सन्धिसंख्यान्न}\edtext{}{\linenum{|\xlineref{SS.3.5.28-a0}}\lemma{सन्धिसंख्यान्न}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{सन्धिसङ्ख्या न \foreignlanguage{english}{\siglum{A}}.}}} विद्यते
+                            ॥\&
+[cf. 1938 ed. 3.5.28]
+
+
+
+                    
+\stanza[\smallskip]
+
+नव स्नायु शतानि \edlabel{SS.3.5.29-a21}\uwave{भवन्ति}\edtext{}{\linenum{|\xlineref{SS.3.5.29-a21}}\lemma{भवन्ति}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} । \edlabel{SS.3.5.29-a20}\uwave{तेषां}\edtext{}{\linenum{|\xlineref{SS.3.5.29-a20}}\lemma{तेषां}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{तासां \foreignlanguage{english}{\siglum{A}}.}}} शाखासु \edlabel{SS.3.5.29-a19}\uwave{षट् छतानि । द्वे}\edtext{}{\linenum{|\xlineref{SS.3.5.29-a19}}\lemma{षट् छतानि । द्वे}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{षट् शतानि, द्वे \foreignlanguage{english}{\siglum{A}}.}}} शते
+                            त्रिंशच्च कोष्ठे \edlabel{SS.3.5.29-a18}\uwave{ग्रीवायां}\edtext{}{\linenum{|\xlineref{SS.3.5.29-a18}}\lemma{ग्रीवायां}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{ग्रीवां \foreignlanguage{english}{\siglum{A}}.}}} प्रत्य् \edlabel{SS.3.5.29-a17}\uwave{उर्ध्वं}\edtext{}{\linenum{|\xlineref{SS.3.5.29-a17}}\lemma{उर्ध्वं}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{ऊर्ध्वं \foreignlanguage{english}{\siglum{A}}.}}} सप्ततिः । \edlabel{SS.3.5.29-a16}\uwave{एकैकस्यां}\edtext{}{\linenum{|\xlineref{SS.3.5.29-a16}}\lemma{एकैकस्यां}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{एकैकस्यां तु \foreignlanguage{english}{\siglum{A}}.}}}
+                            पादाङ्गुल्यां \edlabel{SS.3.5.29-a15}\uwave{षट् निचितानि}\edtext{}{\linenum{|\xlineref{SS.3.5.29-a15}}\lemma{षट् निचितानि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{षण् निचितास्तास् \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.29-a14}\uwave{त्रिंशच्च}\edtext{}{\linenum{|\xlineref{SS.3.5.29-a14}}\lemma{त्रिंशच्च}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{त्रिंश \foreignlanguage{english}{\siglum{A}}.}}} । \edlabel{SS.3.5.29-a13}\uwave{तावत्य}\edtext{}{\linenum{|\xlineref{SS.3.5.29-a13}}\lemma{तावत्य}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{त् , तावत्य \foreignlanguage{english}{\siglum{A}}.}}} एव तलकूर्च्चगुल्फेषु
+                            तावत्य एव जङ्घायां । दश जानुनि । \edlabel{SS.3.5.29-a12}\uwave{चत्वारिंशदूर्व्वाः}\edtext{}{\linenum{|\xlineref{SS.3.5.29-a12}}\lemma{चत्वारिंशदूर्व्वाः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{चत्वारिंशदूरौ \foreignlanguage{english}{\siglum{A}}.}}} । दश वंक्षणे ।
+                            \edlabel{SS.3.5.29-a11}\uwave{पञ्चाशत्छतम्}\edtext{}{\linenum{|\xlineref{SS.3.5.29-a11}}\lemma{पञ्चाशत्छतम्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{शतमध्यर्धम् \foreignlanguage{english}{\siglum{A}}.}}} एवम् \edlabel{SS.3.5.29-a10}\uwave{एकस्मिन्सक्छिनि}\edtext{}{\linenum{|\xlineref{SS.3.5.29-a10}}\lemma{एकस्मिन्सक्छिनि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{एकस्मिन्सक्थ्नि \foreignlanguage{english}{\siglum{A}}.}}} भवन्ति । \edlabel{SS.3.5.29-a9}\uwave{एतेन}\edtext{}{\linenum{|\xlineref{SS.3.5.29-a9}}\lemma{एतेन}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{एतेने \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.29-a8}\uwave{इतरसक्थि}\edtext{}{\linenum{|\xlineref{SS.3.5.29-a8}}\lemma{इतरसक्थि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{तरसक्थि \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.29-a7}\uwave{वहू}\edtext{}{\linenum{|\xlineref{SS.3.5.29-a7}}\lemma{वहू}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{बहू च \foreignlanguage{english}{\siglum{A}}.}}}
+                            व्याख्यातौ ॥ षष्टिः \edlabel{SS.3.5.29-a6}\uwave{कट्याः}\edtext{}{\linenum{|\xlineref{SS.3.5.29-a6}}\lemma{कट्याः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{कट्यां \foreignlanguage{english}{\siglum{A}}.}}} पृष्ठे \edlabel{SS.3.5.29-a5}\uwave{त्वशीतिः}\edtext{}{\linenum{|\xlineref{SS.3.5.29-a5}}\lemma{त्वशीतिः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{शीतिः \foreignlanguage{english}{\siglum{A}}.}}} । पार्श्वयोः । षष्टिः । उरसि
+                            त्रिंशत् । षट्त्रिंशद्ग्रीवायां । \edlabel{SS.3.5.29-a4}\uwave{मूर्द्ध्रि}\edtext{}{\linenum{|\xlineref{SS.3.5.29-a4}}\lemma{मूर्द्ध्रि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{मूर्ध्नि \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.29-a3}\uwave{चतुस्त्रिंशत् । एव}\edtext{}{\linenum{|\xlineref{SS.3.5.29-a3}}\lemma{चतुस्त्रिंशत् । एव}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{चतुस्त्रिंशत्; एवं \foreignlanguage{english}{\siglum{A}}.}}}
+                            नव स्नायुशतानि व्याख्यातानि भवन्ति । \edlabel{SS.3.5.29-a2}\uwave{महास्नायुषु}\edtext{}{\linenum{|\xlineref{SS.3.5.29-a2}}\lemma{महास्नायुषु}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.29-a1}\uwave{कण्डरेति}\edtext{}{\linenum{|\xlineref{SS.3.5.29-a1}}\lemma{कण्डरेति}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.29-a0}\uwave{संज्ञा}\edtext{}{\linenum{|\xlineref{SS.3.5.29-a0}}\lemma{संज्ञा}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} ॥\&
+[cf. 1938 ed. 3.5.29]
+
+
+
+                    
+\stanza[\smallskip]
+
+भवन्ति चात्र \edlabel{SS.3.5.30-a7}\uwave{श्लोकाः}\edtext{}{\linenum{|\xlineref{SS.3.5.30-a7}}\lemma{श्लोकाः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{ स्नायूश् \foreignlanguage{english}{\siglum{A}}.}}} ॥ \edlabel{SS.3.5.30-a6}\uwave{चतुर्व्विधानि}\edtext{}{\linenum{|\xlineref{SS.3.5.30-a6}}\lemma{चतुर्व्विधानि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{चतुर्विधा वि \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.30-a5}\uwave{स्नायूनि}\edtext{}{\linenum{|\xlineref{SS.3.5.30-a5}}\lemma{स्नायूनि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{द्या \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.30-a4}\uwave{नासतेषान्}\edtext{}{\linenum{|\xlineref{SS.3.5.30-a4}}\lemma{नासतेषान्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{त्तास्तु सर्वा \foreignlanguage{english}{\siglum{A}}.}}} निबोध मे । &
+
+                            \edlabel{SS.3.5.30-a3}\uwave{प्रतानवन्ति}\edtext{}{\linenum{|\xlineref{SS.3.5.30-a3}}\lemma{प्रतानवन्ति}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{ प्रतानवत्यो \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.30-a2}\uwave{वृतानि}\edtext{}{\linenum{|\xlineref{SS.3.5.30-a2}}\lemma{वृतानि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{वृत्ताश् \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.30-a1}\uwave{सुसिराणि}\edtext{}{\linenum{|\xlineref{SS.3.5.30-a1}}\lemma{सुसिराणि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.30-a0}\uwave{पृथूनि च}\edtext{}{\linenum{|\xlineref{SS.3.5.30-a0}}\lemma{पृथूनि च}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{च पृथ्व्यश्च शुषिरास्तथा \foreignlanguage{english}{\siglum{A}}.}}} ॥\&
+[cf. 1938 ed. 3.5.30]
+
+
+
+                    
+\stanza[\smallskip]
+
+\edlabel{SS.3.5.31-a3}\uwave{प्रतानवन्ति}\edtext{}{\linenum{|\xlineref{SS.3.5.31-a3}}\lemma{ प्रतानवन्ति}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{प्रतानवत्यः \foreignlanguage{english}{\siglum{A}}.}}} शाखासु \edlabel{SS.3.5.31-a2}\uwave{सर्व्वसंधिषु}\edtext{}{\linenum{|\xlineref{SS.3.5.31-a2}}\lemma{सर्व्वसंधिषु}\Afootnote{\foreignlanguage{english}{\siglum{A} \siglum{Hpc};} \foreignlanguage{sanskrit}{सर्व्वसं\uwave{}धि \foreignlanguage{english}{\siglum{Hac}}.}}} चाप्यथ । &
+ \edlabel{SS.3.5.31-a1}\uwave{वृतानि}\edtext{}{\linenum{|\xlineref{SS.3.5.31-a1}}\lemma{वृतानि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{ वृत्तास्तु \foreignlanguage{english}{\siglum{A}}.}}}
+                            कण्डराः सर्व्वा \edlabel{SS.3.5.31-a0}\uwave{विज्ञेया}\edtext{}{\linenum{|\xlineref{SS.3.5.31-a0}}\lemma{विज्ञेया}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{विज्ञेयाः \foreignlanguage{english}{\siglum{A}}.}}} कुशलैरिह ॥\&
+[cf. 1938 ed. 3.5.31]
+
+
+
+                    
+\stanza[\smallskip]
+
+\edlabel{SS.3.5.32-a4}\uwave{आमपक्वासयान्तेषु}\edtext{}{\linenum{|\xlineref{SS.3.5.32-a4}}\lemma{ आमपक्वासयान्तेषु}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{आमपक्वाशयान्तेषु \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.32-a3}\uwave{सुसिराणि}\edtext{}{\linenum{|\xlineref{SS.3.5.32-a3}}\lemma{सुसिराणि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{बस्तौ च शुषिराः \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.32-a2}\uwave{पृथूनि च}\edtext{}{\linenum{|\xlineref{SS.3.5.32-a2}}\lemma{पृथूनि च}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{खलु \foreignlanguage{english}{\siglum{A}}.}}} । &
+ पार्श्वोरसि तथा
+                            पृष्ठे \edlabel{SS.3.5.32-a1}\uwave{पृथूलानि}\edtext{}{\linenum{|\xlineref{SS.3.5.32-a1}}\lemma{पृथूलानि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{पृथुलाश्च \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.32-a0}\uwave{शिरश्च}\edtext{}{\linenum{|\xlineref{SS.3.5.32-a0}}\lemma{शिरश्च}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{शिरस्यथ \foreignlanguage{english}{\siglum{A}}.}}} ॥\&
+[cf. 1938 ed. 3.5.32]
+
+
+
+                    
+\stanza[\smallskip]
+
+नौर्यथा फलकास्तीर्ण्णा वन्धनैर्वहुभिर्युताः । &
+
+                            \edlabel{SS.3.5.33-a1}\uwave{भवेद्भारसहा}\edtext{}{\linenum{|\xlineref{SS.3.5.33-a1}}\lemma{भवेद्भारसहा}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{ भारक्षमा भवेदप्सु \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.33-a0}\uwave{दृढसन्धिसमाश्रिताः}\edtext{}{\linenum{|\xlineref{SS.3.5.33-a0}}\lemma{दृढसन्धिसमाश्रिताः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{नृयुक्ता सुसमाहिता \foreignlanguage{english}{\siglum{A}}.}}} ॥\&
+[cf. 1938 ed. 3.5.33]
+
+
+
+                    
+\stanza[\smallskip]
+
+\edlabel{SS.3.5.34-a3}\uwave{एव}\edtext{}{\linenum{|\xlineref{SS.3.5.34-a3}}\lemma{ एव}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{एवम् \foreignlanguage{english}{\siglum{A}}.}}}, एव शरीरे स्मिन्यावन्तः सन्धयः स्मृताः । &
+ स्नायुभिर्
+                            व्वहुभिर् \edlabel{SS.3.5.34-a2}\uwave{व्वद्दास्}\edtext{}{\linenum{|\xlineref{SS.3.5.34-a2}}\lemma{व्वद्दास्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{बद्धास् \foreignlanguage{english}{\siglum{A}}.}}} तेन \edlabel{SS.3.5.34-a1}\uwave{भारसहाः}\edtext{}{\linenum{|\xlineref{SS.3.5.34-a1}}\lemma{भारसहाः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{भारसहा \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.34-a0}\uwave{स्मृता}\edtext{}{\linenum{|\xlineref{SS.3.5.34-a0}}\lemma{स्मृता}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{नराः \foreignlanguage{english}{\siglum{A}}.}}} ॥\&
+[cf. 1938 ed. 3.5.34]
+
+
+
+                    
+\stanza[\smallskip]
+
+न ह्य् \edlabel{SS.3.5.35-a3}\uwave{अस्थीनि न}\edtext{}{\linenum{|\xlineref{SS.3.5.35-a3}}\lemma{अस्थीनि न}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{अस्थीनि न वा \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.35-a2}\uwave{पेश्यो वा न}\edtext{}{\linenum{|\xlineref{SS.3.5.35-a2}}\lemma{पेश्यो वा न}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{पेश्यो न \foreignlanguage{english}{\siglum{A}}.}}} सिरा न च सन्धयः । &
+
+                            व्यापादितास्तथा हन्युर्यथा \edlabel{SS.3.5.35-a1}\uwave{स्नायूनि}\edtext{}{\linenum{|\xlineref{SS.3.5.35-a1}}\lemma{स्नायूनि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{स्नायुः श \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.35-a0}\uwave{देहिनां}\edtext{}{\linenum{|\xlineref{SS.3.5.35-a0}}\lemma{देहिनां}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{रीरिणम् \foreignlanguage{english}{\siglum{A}}.}}} ॥\&
+[cf. 1938 ed. 3.5.35]
+
+
+
+                    
+\stanza[\smallskip]
+
+\edlabel{SS.3.5.36-a6}\uwave{यः स्नायूनि}\edtext{}{\linenum{|\xlineref{SS.3.5.36-a6}}\lemma{ यः स्नायूनि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{यः स्नायूः प्र \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.36-a5}\uwave{विजानानि स}\edtext{}{\linenum{|\xlineref{SS.3.5.36-a5}}\lemma{विजानानि स}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{विजानाति बा \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.36-a4}\uwave{वाह्यास्यन्तराणि च । }&
+\uwave{ स}\edtext{}{\linenum{|\xlineref{SS.3.5.36-a4}}\lemma{वाह्यास्यन्तराणि च । स}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{ह्याश्चाभ्यन्तरास्तथा । स \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.36-a3}\uwave{गुढां}\edtext{}{\linenum{|\xlineref{SS.3.5.36-a3}}\lemma{गुढां}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{गूढं \foreignlanguage{english}{\siglum{A}}.}}}
+                            शल्यम् \edlabel{SS.3.5.36-a2}\uwave{उद्वर्न्तुन्}\edtext{}{\linenum{|\xlineref{SS.3.5.36-a2}}\lemma{उद्वर्न्तुन्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{आहर्तुं \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.36-a1}\uwave{देहाच्छक्रोति}\edtext{}{\linenum{|\xlineref{SS.3.5.36-a1}}\lemma{देहाच्छक्रोति}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{देहाच्छक्नोति \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.36-a0}\uwave{मानवः}\edtext{}{\linenum{|\xlineref{SS.3.5.36-a0}}\lemma{मानवः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{देहिनाम् \foreignlanguage{english}{\siglum{A}}.}}} ॥\&
+[cf. 1938 ed. 3.5.36]
+
+
+
+                    
+\stanza[\smallskip]
+
+पञ्च पेशीशतानि \edlabel{SS.3.5.37-a46}\uwave{तासाञ्च}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a46}}\lemma{तासाञ्च}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{भवन्ति । तासां \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.37-a45}\uwave{चत्वात् इं}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a45}}\lemma{चत्वात् इं}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{चत्वारि \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.37-a44}\uwave{शक्तानि}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a44}}\lemma{शक्तानि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{शतानि \foreignlanguage{english}{\siglum{A}}.}}} शाखासु । कोष्ठे \edlabel{SS.3.5.37-a43}\uwave{षष्ठिः}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a43}}\lemma{षष्ठिः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{षट्षष्टिः \foreignlanguage{english}{\siglum{A}}.}}} ।
+                            \edlabel{SS.3.5.37-a42}\uwave{ग्रीवायां}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a42}}\lemma{ग्रीवायां}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{ग्रीवां \foreignlanguage{english}{\siglum{A}}.}}} प्रत्य् \edlabel{SS.3.5.37-a41}\uwave{उर्द्धञ्}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a41}}\lemma{उर्द्धञ्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{ऊर्ध्वं \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.37-a40}\uwave{चत्वारिंशत् ॥ एकैकस्यां}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a40}}\lemma{चत्वारिंशत् ॥ एकैकस्यां}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{चतुस्त्रिंशत् । एकैकस्यां तु \foreignlanguage{english}{\siglum{A}}.}}} पादाङ्गुल्यां
+                            तिस्रस्तिस्रस्ताः पञ्चदश । \edlabel{SS.3.5.37-a39}\uwave{पञ्चदश}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a39}}\lemma{पञ्चदश}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{दश \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.37-a38}\uwave{प्रपेदे}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a38}}\lemma{प्रपेदे}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{प्रपदे \foreignlanguage{english}{\siglum{A}}.}}} पादोपरि ।
+                            \edlabel{SS.3.5.37-a37}\uwave{कुर्च्चसन्निविष्टास्}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a37}}\lemma{कुर्च्चसन्निविष्टास्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{कूर्चसन्निविष्टास् \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.37-a36}\uwave{तावन्त्य}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a36}}\lemma{तावन्त्य}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{तावत्य \foreignlanguage{english}{\siglum{A}}.}}} एव । दश गुल्फतलयोः । \edlabel{SS.3.5.37-a35}\uwave{गुल्फजान्वोन्तरे}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a35}}\lemma{गुल्फजान्वोन्तरे}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{गुल्फजान्वन्तरे \foreignlanguage{english}{\siglum{A}}.}}}
+                            विंशतिः । पञ्च \edlabel{SS.3.5.37-a34}\uwave{जानिनि}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a34}}\lemma{जानिनि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{जानुनि \foreignlanguage{english}{\siglum{A}}.}}} । \edlabel{SS.3.5.37-a33}\uwave{ऊर्वोद्दश}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a33}}\lemma{ऊर्वोद्दश}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{विंशतिरूरौ , दश \foreignlanguage{english}{\siglum{A}}.}}} । वंक्षणे \edlabel{SS.3.5.37-a32}\uwave{दश}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a32}}\lemma{दश}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{शतम् \foreignlanguage{english}{\siglum{A}}.}}} । \edlabel{SS.3.5.37-a31}\uwave{शतम्}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a31}}\lemma{शतम्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{एवम् \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.37-a30}\uwave{एकस्मिन्
+                            सक्थिनि}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a30}}\lemma{एकस्मिन्सक्थिनि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{एकस्मिन्सक्थ्नि भ \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.37-a29}\uwave{भवन्त्ये न}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a29}}\lemma{भवन्त्ये न}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{वति; एते \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.37-a28}\uwave{इतर}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a28}}\lemma{इतर}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{नेतर \foreignlanguage{english}{\siglum{A}}.}}} सक्थि वाहू च व्याख्यातौ ॥ \edlabel{SS.3.5.37-a27}\uwave{एका}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a27}}\lemma{एका}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{तिस्रः पायौ, एका \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.37-a26}\uwave{मेढ्र}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a26}}\lemma{मेढ्र}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{मेढ्रे \foreignlanguage{english}{\siglum{A}}.}}}
+                            सेवन्यां । \edlabel{SS.3.5.37-a25}\uwave{अपरे द्वे}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a25}}\lemma{अपरे द्वे}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{चापरा, द्वे \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.37-a24}\uwave{वृषशयोः}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a24}}\lemma{वृषशयोः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{वृषणयोः \foreignlanguage{english}{\siglum{A}}.}}} । \edlabel{SS.3.5.37-a23}\uwave{गुदे}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a23}}\lemma{गुदे}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.37-a22}\uwave{तिस्रः}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a22}}\lemma{तिस्रः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} । \edlabel{SS.3.5.37-a21}\uwave{स्फिचोश्च}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a21}}\lemma{स्फिचोश्च}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{स्फिचोः \foreignlanguage{english}{\siglum{A}}.}}} पञ्च पञ्च ।
+                            द्वे बस्ति शिरसि । \edlabel{SS.3.5.37-a20}\uwave{सप्तोदरे}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a20}}\lemma{सप्तोदरे}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{पञ्चोदरे \foreignlanguage{english}{\siglum{A}}.}}} नाभ्यामेका । \edlabel{SS.3.5.37-a19}\uwave{पृष्ठोर्द्धसंनिविष्टाः}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a19}}\lemma{पृष्ठोर्द्धसंनिविष्टाः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{पृष्ठोर्ध्वसन्निविष्टाः \foreignlanguage{english}{\siglum{A}}.}}} पञ्च
+                            पञ्च दीर्घाः । \edlabel{SS.3.5.37-a18}\uwave{पार्श्वयोर्}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a18}}\lemma{पार्श्वयोर्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{षट् पार्श्वयोः \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.37-a17}\uwave{दश । द्वे}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a17}}\lemma{दश । द्वे}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{दश \foreignlanguage{english}{\siglum{A}}.}}} वक्षसि । अक्षकां \edlabel{SS.3.5.37-a16}\uwave{संप्रति}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a16}}\lemma{संप्रति}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{सौ प्रति \foreignlanguage{english}{\siglum{A}}.}}} समंतात्
+                            सप्त । द्वे \edlabel{SS.3.5.37-a15}\uwave{हृद्यामासये}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a15}}\lemma{हृद्यामासये}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{हृदयामाशय \foreignlanguage{english}{\siglum{A}}.}}} । \edlabel{SS.3.5.37-a14}\uwave{एकाभ्यन्तरतः}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a14}}\lemma{एकाभ्यन्तरतः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{योः, षट् यकृत्प्लीहोण् \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.37-a13}\uwave{कोष्ठे}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a13}}\lemma{कोष्ठे}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{डु(न्दु)केषु \foreignlanguage{english}{\siglum{A}}.}}} । ग्रीवायाञ् \edlabel{SS.3.5.37-a12}\uwave{चतस्र}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a12}}\lemma{चतस्र}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{चतस्रः \foreignlanguage{english}{\siglum{A}}.}}} ।
+                            \edlabel{SS.3.5.37-a11}\uwave{एकैका}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a11}}\lemma{एकैका}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{अष्टौ हन्वोः , एकैका का \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.37-a10}\uwave{गलकालयोः । द्वे}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a10}}\lemma{गलकालयोः । द्वे}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{कलकगलयोः, द्वे \foreignlanguage{english}{\siglum{A}}.}}} तालुनि । \edlabel{SS.3.5.37-a9}\uwave{जिह्वायां}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a9}}\lemma{जिह्वायां}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{एका जिह्वायां \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.37-a8}\uwave{षट् । द्वे}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a8}}\lemma{षट् । द्वे}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{द्वे \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.37-a7}\uwave{जोष्ठयोः}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a7}}\lemma{जोष्ठयोः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{ओष्ठयोः, द्वे \foreignlanguage{english}{\siglum{A}}.}}} । नासायां
+                            द्वे । \edlabel{SS.3.5.37-a6}\uwave{गण्डयोश्}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a6}}\lemma{गण्डयोश्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{नेत्रयोः, गण्डयोश् \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.37-a5}\uwave{चतस्रश्}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a5}}\lemma{चतस्रश्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} चतस्रः । \edlabel{SS.3.5.37-a4}\uwave{नेत्रयोर्द्ध}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a4}}\lemma{नेत्रयोर्द्ध}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} । कर्ण्णयोर्द्वे ।
+                            चतस्रो ललाटे । \edlabel{SS.3.5.37-a3}\uwave{षट् छिरसीति}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a3}}\lemma{षट् छिरसीति}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{एका शिरसीति \foreignlanguage{english}{\siglum{A}}.}}} । \edlabel{SS.3.5.37-a2}\uwave{तान्य्}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a2}}\lemma{तान्य्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{एवम् \foreignlanguage{english}{\siglum{A}}.}}} एतानि पञ्च पेशीशतानि \edlabel{SS.3.5.37-a1}\uwave{पुंसाम्}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a1}}\lemma{पुंसाम्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}}
+                            \edlabel{SS.3.5.37-a0}\uwave{भवन्ति}\edtext{}{\linenum{|\xlineref{SS.3.5.37-a0}}\lemma{भवन्ति}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} ।\&
+[cf. 1938 ed. 3.5.37]
+
+
+
+                    
+\stanza[\smallskip]
+
+\&
+
+
+
+
+                    
+\stanza[\smallskip]
+
+स्त्रीणाञ् \edlabel{SS.3.5.39-a11}\uwave{चतुर्द्दशास्यधिका}\edtext{}{\linenum{|\xlineref{SS.3.5.39-a11}}\lemma{चतुर्द्दशास्यधिका}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{तु विंशतिरधिका \foreignlanguage{english}{\siglum{A}}.}}} । दश तासां स्तनयोरेकैकस्मिन्पञ्च \edlabel{SS.3.5.39-a10}\uwave{पञ्च}\edtext{}{\linenum{|\xlineref{SS.3.5.39-a10}}\lemma{पञ्च}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{पञ्चेति \foreignlanguage{english}{\siglum{A}}.}}}
+                            । यौवने तासां परिवृद्धिर् \edlabel{SS.3.5.39-a9}\uwave{भवति}\edtext{}{\linenum{|\xlineref{SS.3.5.39-a9}}\lemma{भवति}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} । अपत्यपथे चतस्रस् \edlabel{SS.3.5.39-a8}\uwave{तासां द्वे}\edtext{}{\linenum{|\xlineref{SS.3.5.39-a8}}\lemma{तासां द्वे}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{तासां \foreignlanguage{english}{\siglum{A}}.}}}
+                            \edlabel{SS.3.5.39-a7}\uwave{प्रसृतेऽभ्यन्तरतः । द्वे}\edtext{}{\linenum{|\xlineref{SS.3.5.39-a7}}\lemma{प्रसृतेऽभ्यन्तरतः । द्वे}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{प्रसृते अभ्यन्तरतो द्वे \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.39-a6}\uwave{मुखास्रिते}\edtext{}{\linenum{|\xlineref{SS.3.5.39-a6}}\lemma{मुखास्रिते}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{मुखाश्रिते \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.39-a5}\uwave{च}\edtext{}{\linenum{|\xlineref{SS.3.5.39-a5}}\lemma{च}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{बाह्ये च \foreignlanguage{english}{\siglum{A}}.}}} । वृत्ते द्वे \edlabel{SS.3.5.39-a4}\uwave{गर्भम्}\edtext{}{\linenum{|\xlineref{SS.3.5.39-a4}}\lemma{गर्भम्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{गर्भ \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.39-a3}\uwave{आश्रिताः}\edtext{}{\linenum{|\xlineref{SS.3.5.39-a3}}\lemma{आश्रिताः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{च्छिद्रसंश्रितास् \foreignlanguage{english}{\siglum{A}}.}}} ।
+                            तिस्रः \edlabel{SS.3.5.39-a2}\uwave{शुक्रार्}\edtext{}{\linenum{|\xlineref{SS.3.5.39-a2}}\lemma{शुक्रार्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{शुक्रा \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.39-a1}\uwave{भवः}\edtext{}{\linenum{|\xlineref{SS.3.5.39-a1}}\lemma{भवः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{र्तव \foreignlanguage{english}{\siglum{A}}.}}} प्रवेशिन्यः । तिस्र एव \edlabel{SS.3.5.39-a0}\uwave{गर्भशय्यायां}\edtext{}{\linenum{|\xlineref{SS.3.5.39-a0}}\lemma{गर्भशय्यायां}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{पित्तपक्वाशययोर्मध्ये गर्भशय्या \foreignlanguage{english}{\siglum{A}}.}}} यत्र
+                            गर्भस्तिष्ठति ।\&
+[cf. 1938 ed. 3.5.39]
+
+
+
+                    
+\stanza[\smallskip]
+
+\&
+
+
+
+
+                    
+\stanza[\smallskip]
+
+\&
+
+
+
+
+                    
+\stanza[\smallskip]
+
+मर्म्मसिराधमनीस्रोतसामन्यत्र \edlabel{SS.3.5.42-a0}\uwave{विभागः}\edtext{}{\linenum{|\xlineref{SS.3.5.42-a0}}\lemma{विभागः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{प्रविभागः \foreignlanguage{english}{\siglum{A}}.}}} ।\&
+[cf. 1938 ed. 3.5.42]
+
+
+
+                    
+\stanza[\smallskip]
+
+\edlabel{SS.3.5.43-a4}\uwave{भवति}\edtext{}{\linenum{|\xlineref{SS.3.5.43-a4}}\lemma{ भवति}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.43-a3}\uwave{चात्र}\edtext{}{\linenum{|\xlineref{SS.3.5.43-a3}}\lemma{चात्र}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} ॥ &
+ \edlabel{SS.3.5.43-a2}\uwave{शंखनाभ्यो}\edtext{}{\linenum{|\xlineref{SS.3.5.43-a2}}\lemma{शंखनाभ्यो}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{शङ्खनाभ्या \foreignlanguage{english}{\siglum{A}}.}}} कृतिर् \edlabel{SS.3.5.43-a1}\uwave{योनिस्त्रिर्}\edtext{}{\linenum{|\xlineref{SS.3.5.43-a1}}\lemma{योनिस्त्रिर्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{योनिस्त्र्या \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.43-a0}\uwave{आवर्ता}\edtext{}{\linenum{|\xlineref{SS.3.5.43-a0}}\lemma{आवर्ता}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{वर्ता सा \foreignlanguage{english}{\siglum{A}}.}}}
+                            प्रकीर्तिता । &
+ तस्यास्तृतीये त्वावर्ते गर्भशय्या प्रतिष्ठिता
+                            ॥\&
+[cf. 1938 ed. 3.5.43]
+
+
+
+                    
+\stanza[\smallskip]
+
+यथा रोहितमत्स्यस्य मुखम्भवति रूपतः । &
+ \edlabel{SS.3.5.44-a2}\uwave{तत्स्थानञ्
+                            च}\edtext{}{\linenum{|\xlineref{SS.3.5.44-a2}}\lemma{तत्स्थानञ्च}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{ तत्संस्थानां \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.44-a1}\uwave{यथारूपं}\edtext{}{\linenum{|\xlineref{SS.3.5.44-a1}}\lemma{यथारूपं}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{तथारूपां \foreignlanguage{english}{\siglum{A}}.}}} गर्भशय्याम्विदुर् \edlabel{SS.3.5.44-a0}\uwave{बुधा}\edtext{}{\linenum{|\xlineref{SS.3.5.44-a0}}\lemma{बुधा}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{बुधाः \foreignlanguage{english}{\siglum{A}}.}}} ॥\&
+[cf. 1938 ed. 3.5.44]
+
+
+
+                    
+\stanza[\smallskip]
+
+आभुग्नोऽभिमुखः शेते गर्ब्भो गर्ब्भाशये स्त्रियाः । &
+ स
+                            योनिं \edlabel{SS.3.5.45-a1}\uwave{याति}\edtext{}{\linenum{|\xlineref{SS.3.5.45-a1}}\lemma{याति}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} शिरसा \edlabel{SS.3.5.45-a0}\uwave{स्वभावात्प्रसवम्}\edtext{}{\linenum{|\xlineref{SS.3.5.45-a0}}\lemma{स्वभावात्प्रसवम्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{याति स्वभावात्प्रसवं \foreignlanguage{english}{\siglum{A}}.}}} प्रति ॥\&
+[cf. 1938 ed. 3.5.45]
+
+
+
+                    
+\stanza[\smallskip]
+
+त्वक्पर्यन्तस्य देहस्य योऽयमङ्गविनिश्चयः । &
+ शल्यज्ञानादृते \edlabel{SS.3.5.46-a0}\uwave{नायं}\edtext{}{\linenum{|\xlineref{SS.3.5.46-a0}}\lemma{नायं}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{नैष \foreignlanguage{english}{\siglum{A}}.}}} वर्ण्यतेऽङ्गेषु केषुचित् ॥\&
+[cf. 1938 ed. 3.5.46]
+
+
+
+                    
+\stanza[\smallskip]
+
+तस्मान् \edlabel{SS.3.5.47-a4}\uwave{निःसंशयं}\edtext{}{\linenum{|\xlineref{SS.3.5.47-a4}}\lemma{निःसंशयं}\Afootnote{\foreignlanguage{english}{\siglum{A};} \foreignlanguage{sanskrit}{निसंशयं \foreignlanguage{english}{\siglum{H}}.}}} ज्ञानं \edlabel{SS.3.5.47-a3}\uwave{शल्य}\edtext{}{\linenum{|\xlineref{SS.3.5.47-a3}}\lemma{शल्य}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{हर्त्रा \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.47-a2}\uwave{हर्त्ताभिवाञ्च्छता}\edtext{}{\linenum{|\xlineref{SS.3.5.47-a2}}\lemma{हर्त्ताभिवाञ्च्छता}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{शल्यस्य वाञ्छता \foreignlanguage{english}{\siglum{A}}.}}} । &
+
+                            \edlabel{SS.3.5.47-a1}\uwave{धावयित्वा}\edtext{}{\linenum{|\xlineref{SS.3.5.47-a1}}\lemma{धावयित्वा}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{ शोधयित्वा \foreignlanguage{english}{\siglum{A}}.}}} मृतं \edlabel{SS.3.5.47-a0}\uwave{सम्यग्द्रष्टव्योऽङ्गविनिश्चयः}\edtext{}{\linenum{|\xlineref{SS.3.5.47-a0}}\lemma{सम्यग्द्रष्टव्योऽङ्गविनिश्चयः}\Afootnote{\foreignlanguage{english}{\siglum{A};} \foreignlanguage{sanskrit}{सम्यग्द्रष्टव्यो ङ्गविनिश्चयः \foreignlanguage{english}{\siglum{H}}.}}} ॥\&
+[cf. 1938 ed. 3.5.47]
+
+
+
+                    
+\stanza[\smallskip]
+
+प्रत्यक्षतो हि यद्दृष्टं शास्त्रदृष्टञ्च \edlabel{SS.3.5.48-a2}\uwave{यद्भवेत् । }&
+\uwave{
+                            समागतन्}\edtext{}{\linenum{|\xlineref{SS.3.5.48-a2}}\lemma{यद्भवेत् । समागतन्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{यद्भवेत् । समासतस् \foreignlanguage{english}{\siglum{A}}.}}} तदुभयम्भूयो \edlabel{SS.3.5.48-a1}\uwave{ज्ञानम्}\edtext{}{\linenum{|\xlineref{SS.3.5.48-a1}}\lemma{ज्ञानम्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{ज्ञान \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.48-a0}\uwave{विवर्द्धयेत्}\edtext{}{\linenum{|\xlineref{SS.3.5.48-a0}}\lemma{विवर्द्धयेत्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{विवर्धनम् \foreignlanguage{english}{\siglum{A}}.}}} ॥\&
+[cf. 1938 ed. 3.5.48]
+
+
+
+                    
+\stanza[\smallskip]
+
+तस्मात्समस्तगात्रम् \edlabel{SS.3.5.49-a10}\uwave{अविहतम्}\edtext{}{\linenum{|\xlineref{SS.3.5.49-a10}}\lemma{अविहतम्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{अविषोपहतम् \foreignlanguage{english}{\siglum{A}}.}}} अदीर्घव्याधिपीडितं \edlabel{SS.3.5.49-a9}\uwave{पुरुषम्}\edtext{}{\linenum{|\xlineref{SS.3.5.49-a9}}\lemma{पुरुषम्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{अवर्षशतिकं निःसृष्टान्त्रपुरीषं पुरुषम् \foreignlanguage{english}{\siglum{A}}.}}}
+                            \edlabel{SS.3.5.49-a8}\uwave{अपहृत्यापगायां}\edtext{}{\linenum{|\xlineref{SS.3.5.49-a8}}\lemma{अपहृत्यापगायां}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{आवहन्त्यामापगायां \foreignlanguage{english}{\siglum{A}}.}}} । \edlabel{SS.3.5.49-a7}\uwave{विबद्धं}\edtext{}{\linenum{|\xlineref{SS.3.5.49-a7}}\lemma{विबद्धं}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{निबद्धं \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.49-a6}\uwave{मुञ्जबल्वजैः}\edtext{}{\linenum{|\xlineref{SS.3.5.49-a6}}\lemma{मुञ्जबल्वजैः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} पञ्जरस्थम् \edlabel{SS.3.5.49-a5}\uwave{अप्रकाशे}\edtext{}{\linenum{|\xlineref{SS.3.5.49-a5}}\lemma{अप्रकाशे}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{मुञ्जवल्कल कुशशणादीनामन्यतमेनावेष्टिताङ्गमप्रकाशे \foreignlanguage{english}{\siglum{A}}.}}} देशे
+                            कोथयेत् । सम्यक्प्रकुथितञ् \edlabel{SS.3.5.49-a4}\uwave{चोद्धृत्यायतदेहं}\edtext{}{\linenum{|\xlineref{SS.3.5.49-a4}}\lemma{चोद्धृत्यायतदेहं}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{चोद्धृत्य, ततो देहं \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.49-a3}\uwave{कृत्वोशीरतृणवेणुकुर्च्चादीनाम्}\edtext{}{\linenum{|\xlineref{SS.3.5.49-a3}}\lemma{कृत्वोशीरतृणवेणुकुर्च्चादीनाम्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{सप्तरात्रादुशीरबालवेणु बल्वजकूर्चानाम् \foreignlanguage{english}{\siglum{A}}.}}} अन्यतमेन शनैः शनैर् \edlabel{SS.3.5.49-a2}\uwave{एव}\edtext{}{\linenum{|\xlineref{SS.3.5.49-a2}}\lemma{एव}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{अव \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.49-a1}\uwave{घृष्य}\edtext{}{\linenum{|\xlineref{SS.3.5.49-a1}}\lemma{घृष्य}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{घर्षयंस् \foreignlanguage{english}{\siglum{A}}.}}}
+                            त्वगादीन्सर्व्वानेव \edlabel{SS.3.5.49-a0}\uwave{बाह्याभ्यन्तरानङ्गप्रत्यङ्गविशेषान्यथोक्तानुपलक्षयेच्चक्षुषा}\edtext{}{\linenum{|\xlineref{SS.3.5.49-a0}}\lemma{बाह्याभ्यन्तरानङ्गप्रत्यङ्गविशेषान्यथोक्तानुपलक्षयेच्चक्षुषा}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{बाह्याभ्यन्तरानङ्गप्रत्यङ्गविशेषान्यथोक्तान्लक्षयेच्चक्षुषा \foreignlanguage{english}{\siglum{A}}.}}} ॥\footnoteA{\foreignlanguage{english}{On \emph{ghṛṣya} for \emph{ghṛṣṭvā}, see Oberlies (2003): 9.7.2 (p. 283). }}\&
+[cf. 1938 ed. 3.5.49]
+
+
+
+
+                    
+\stanza[\smallskip]
+
+\edlabel{SS.3.5.50-a6}\uwave{श्लोकौ ॥ }&
+\uwave{ न}\edtext{}{\linenum{|\xlineref{SS.3.5.50-a6}}\lemma{ श्लोकौ ॥ न}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{न \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.50-a5}\uwave{शक्यञ्}\edtext{}{\linenum{|\xlineref{SS.3.5.50-a5}}\lemma{शक्यञ्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{शक्यश् \foreignlanguage{english}{\siglum{A}}.}}} चक्षुषा द्रष्टुं \edlabel{SS.3.5.50-a4}\uwave{सौक्ष्म्यासौक्ष्म्यतरं}\edtext{}{\linenum{|\xlineref{SS.3.5.50-a4}}\lemma{सौक्ष्म्यासौक्ष्म्यतरं}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{देहे सूक्ष्मतमो \foreignlanguage{english}{\siglum{A}}.}}}
+                            \edlabel{SS.3.5.50-a3}\uwave{विदुः}\edtext{}{\linenum{|\xlineref{SS.3.5.50-a3}}\lemma{विदुः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{विभुः \foreignlanguage{english}{\siglum{A}}.}}} । &
+ दृश्यते ज्ञानचक्षुर्भिस् \edlabel{SS.3.5.50-a2}\uwave{तपश्चक्षुर्भिर्}\edtext{}{\linenum{|\xlineref{SS.3.5.50-a2}}\lemma{तपश्चक्षुर्भिर्}\Afootnote{\foreignlanguage{english}{\textsc{em.};} \foreignlanguage{sanskrit}{तपश्चक्षुर्भिर् \foreignlanguage{english}{\siglum{A}}; तपश्चक्षुर्ब्भिर् \foreignlanguage{english}{\siglum{H}}.}}} \edlabel{SS.3.5.50-a1}\uwave{एव}\edtext{}{\linenum{|\xlineref{SS.3.5.50-a1}}\lemma{एव}\Afootnote{\foreignlanguage{english}{\siglum{A} \siglum{Hpc};} \foreignlanguage{sanskrit}{ए वा \foreignlanguage{english}{\siglum{Hac}}.}}} \edlabel{SS.3.5.50-a0}\uwave{वा}\edtext{}{\linenum{|\xlineref{SS.3.5.50-a0}}\lemma{वा}\Afootnote{\foreignlanguage{english}{\siglum{Hpc};} \foreignlanguage{sanskrit}{च \foreignlanguage{english}{\siglum{A}}; \foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{Hac}}.}}} ॥\&
+[cf. 1938 ed. 3.5.50]
+
+
+
+                    
+\stanza[\smallskip]
+
+शरीरे \edlabel{SS.3.5.51-a5}\uwave{चापि}\edtext{}{\linenum{|\xlineref{SS.3.5.51-a5}}\lemma{चापि}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{चैव \foreignlanguage{english}{\siglum{A}}.}}} शास्त्रे च \edlabel{SS.3.5.51-a4}\uwave{दृष्टार्थस्तु}\edtext{}{\linenum{|\xlineref{SS.3.5.51-a4}}\lemma{दृष्टार्थस्तु}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{दृष्टार्थः स्या \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.51-a3}\uwave{विशारदः}\edtext{}{\linenum{|\xlineref{SS.3.5.51-a3}}\lemma{विशारदः}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{द्विशारदः \foreignlanguage{english}{\siglum{A}}.}}} । &
+
+                            दृष्टश्रुताभ्यां सन्देहं \edlabel{SS.3.5.51-a2}\uwave{व्यपोह्यारभते}\edtext{}{\linenum{|\xlineref{SS.3.5.51-a2}}\lemma{व्यपोह्यारभते}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{अवापोह्याचरे \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.51-a1}\uwave{क्रियाम्}\edtext{}{\linenum{|\xlineref{SS.3.5.51-a1}}\lemma{क्रियाम्}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{त्क्रियाः \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.51-a0}\uwave{इति}\edtext{}{\linenum{|\xlineref{SS.3.5.51-a0}}\lemma{इति}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{\foreignlanguage{english}{\textsc{om.}} \foreignlanguage{english}{\siglum{A}}.}}} ॥ ॥\&
+[cf. 1938 ed. 3.5.51]
+
+
+
+                    
+\pstart
+\edlabel{SS.3.5.trailer-a1}\uwave{इति शारीरे}\edtext{}{\linenum{|\xlineref{SS.3.5.trailer-a1}}\lemma{ इति शारीरे}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{इति सुश्रुतसंहितायां शारीरस्थाने शरीरसंख्याव्याकरणशारीरं \foreignlanguage{english}{\siglum{A}}.}}} \edlabel{SS.3.5.trailer-a0}\uwave{पञ्चमो}\edtext{}{\linenum{|\xlineref{SS.3.5.trailer-a0}}\lemma{पञ्चमो}\Afootnote{\foreignlanguage{english}{\siglum{H};} \foreignlanguage{sanskrit}{नाम पञ्चमोऽ \foreignlanguage{english}{\siglum{A}}.}}} ध्यायः ॥ ॥
+\pend
+
+
+
+
+                
+
+                
+
+        
+    
+\endnumbering
+    
+\end{document}
