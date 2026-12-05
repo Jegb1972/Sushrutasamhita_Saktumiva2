@@ -42,11 +42,22 @@ render() {
         return 0
     fi
     html="${xml%.xml}.html"
-    if ! out=$(xsltproc --nonet "$dir/$sheet" "$xml"); then
+    # Editions: edition.xsl plus render-html-edition.xsl (trailers above the
+    # apparatus), through a temporary stylesheet next to edition.xsl.
+    local xsl="$dir/$sheet" wrapper=
+    if [[ "$sheet" == edition.xsl ]]; then
+        wrapper=$(mktemp "$dir/.render-html-XXXXXX.xsl")
+        printf '<xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform"><xsl:import href="edition.xsl"/><xsl:include href="%s/render-html-edition.xsl"/></xsl:stylesheet>\n' \
+            "$(realpath --relative-to="$dir" .)" > "$wrapper"
+        xsl=$wrapper
+    fi
+    if ! out=$(xsltproc --nonet "$xsl" "$xml"); then
+        [[ -n "$wrapper" ]] && rm -f "$wrapper"
         # (the ::error line is shown as an annotation on GitHub)
         echo "::error file=$xml::xsltproc could not render $xml" >&2
         return 1
     fi
+    [[ -n "$wrapper" ]] && rm -f "$wrapper"
     # xsltproc copies the <?xml-stylesheet?>/<?xml-model?> lines before
     # <html>; drop them.
     out="<html>${out#*<html>}"
