@@ -1,0 +1,62 @@
+% Tweak the chapter headings
+% The reason for doing it in a separate file is so that 
+% it can be imported into the SS-critical-edition.sty file too.
+%
+\renewcommand{\@makechapterhead}[1]{%
+    \vspace*{40\p@}%
+    {\parindent \z@ \raggedright \normalfont
+        \ifnum \c@secnumdepth >\m@ne
+        \if@mainmatter
+        \LARGE \bfseries \space \textenglish{\thechapter} \space\space
+        \fi
+        \fi
+        \interlinepenalty\@M
+        \LARGE \bfseries \textenglish{#1}\par\nobreak
+        \vskip 30\p@
+}}
+%
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}} % set the \rightmark
+\renewcommand{\sectionmark}[1]{\markright{#1}} % set the \leftmark
+\fancyhf{}
+\fancyhead[LE]{\thepage} % 1. sectionname
+\fancyhead[RE]{\textenglish{\emph{The Nepalese} \SS}}
+\fancyhead[LO]{\textenglish{\emph{\leftmark}}}
+\fancyhead[RO]{\thepage} %predefined ()
+\fancyfoot[C]{\empty}
+\renewcommand{\headrulewidth}{0pt}
+
+\endinput
+\usepackage{fancyhdr} % after geometry
+
+% fancyheader
+% this works:
+%\pagestyle{fancy}
+%\renewcommand{\sectionmark}[1]{\markboth{#1}{}} % set the \leftmark
+%\fancyhf{}
+%\fancyhead[R]{\textenglish{\thepage}} %predefined ()
+%\fancyhead[L]{\empty} % 1. sectionname
+%\fancyfoot[C]{\empty}
+%
+% testing:
+\pagestyle{fancy}
+%%\renewcommand{\chaptermark}[1]{\markboth{\textenglish{#1}}{}} % set 
+%%%the 
+%%\leftmark
+%\fancyhf{}
+%\fancyhead[LE,RO]{\textenglish{XXX\thepage}} 
+%\fancyhead[LO,RE]{\leftmark} 
+%\fancyfoot[C]{\empty}
+
+%\fancyhead[L,C]{}
+\fancyhead[RE]{\textbf{The performance of new graduates}}
+\fancyfoot[LO]{From: K. Grant}
+\fancyfoot[C]{To: Dean A. Smith}
+\fancyfoot[R]{\thepage}
+\renewcommand{\headrulewidth}{2pt}
+\renewcommand{\footrulewidth}{2pt}
+\fancypagestyle{plain}{% copies "fancy" over "plain"
+    \fancyfoot[C]{\thepage}% you can add edits that won't affect "fancy" but only 
+    %"plain"
+}
