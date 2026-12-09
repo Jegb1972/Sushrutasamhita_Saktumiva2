@@ -2,27 +2,9 @@
 <teiCorpus xmlns="http://www.tei-c.org/ns/1.0" xml:lang="sa-Latn-t-sa-Deva">
   <teiHeader>
 <listWit>
-<witness xml:id="A" source="05-ka-vulgate-1938.xml">
-<abbr>A</abbr>
-<expan>Printed edition: Ācārya 1938: Kalpasthāna]</expan>
-</witness>
 <witness xml:id="J" source="j_20060_kalpasthana.xml">
 <abbr>J</abbr>
 <expan>MS Jodhpur RORI 20060: Kalpasthāna</expan>
-</witness>
-<witness xml:id="K" source="kl_699_kalpasthana.xml">
-<abbr>K</abbr>
-<expan>MS Kathmandu KL 699: Kalpasthāna</expan>
-<listWit>
-<witness xml:id="Kac" n="ac">
-<abbr>Kac</abbr>
-<expan>MS Kathmandu KL 699: Kalpasthāna [ante correctionem]</expan>
-</witness>
-<witness xml:id="Kpc" n="pc">
-<abbr>Kpc</abbr>
-<expan>MS Kathmandu KL 699: Kalpasthāna [post correctionem]</expan>
-</witness>
-</listWit>
 </witness>
 <witness xml:id="H" source="nak_5-333_kalpasthana.xml">
 <abbr>H</abbr>
@@ -35,6 +17,24 @@
 <witness xml:id="Hpc" n="pc">
 <abbr>Hpc</abbr>
 <expan>MS Kathmandu NAK 5-333: Kalpasthāna [post correctionem]</expan>
+</witness>
+</listWit>
+</witness>
+<witness xml:id="A" source="05-ka-vulgate-1938.xml">
+<abbr>A</abbr>
+<expan>Printed edition: Ācārya 1938: Kalpasthāna]</expan>
+</witness>
+<witness xml:id="K" source="kl_699_kalpasthana.xml">
+<abbr>K</abbr>
+<expan>MS Kathmandu KL 699: Kalpasthāna</expan>
+<listWit>
+<witness xml:id="Kac" n="ac">
+<abbr>Kac</abbr>
+<expan>MS Kathmandu KL 699: Kalpasthāna [ante correctionem]</expan>
+</witness>
+<witness xml:id="Kpc" n="pc">
+<abbr>Kpc</abbr>
+<expan>MS Kathmandu KL 699: Kalpasthāna [post correctionem]</expan>
 </witness>
 </listWit>
 </witness>
@@ -59,7 +59,7 @@
     <encodingDesc>
       <editorialDecl>
         <segmentation>
-          <ab type="tokenization">grapheme</ab>
+          <ab type="tokenization">aksara</ab>
           <ab type="blockid">SS.5.2.29</ab>
           <ab type="targetedition">NE</ab>
           <ab type="scoring">
@@ -74,6 +74,7 @@
           </ab>
         </segmentation>
         <normalization method="markup">
+<ab>remove avagrahas</ab>
 <ab>ignore punctuation</ab>
 <ab>candrabindu as anusvāra</ab>
 <ab>geminated aspirated consonants</ab>
@@ -89,7 +90,6 @@
 <ab>visarga āḥ variants</ab>
 <ab>other visarga variants</ab>
 <ab>superfluous avagrahas</ab>
-<ab>remove avagrahas</ab>
 <ab>internal visarga variants</ab>
 <ab>final au/āv</ab>
 <ab>final su</ab>
@@ -122,7 +122,7 @@
       </editorialDecl>
     </encodingDesc>
     <xenoData>
-      <stemma format="nexml" id="stemma0"><nex:nexml xmlns:nex="http://www.nexml.org/2009" version="0.9"><nex:otus id="otus1"><nex:otu id="otu0" label="A"/><nex:otu id="otu1" label="K"/><nex:otu id="otu2" label="H"/><nex:otu id="otu3" label="NE"/></nex:otus><nex:trees otus="otus1" id="trees1"><nex:tree id="guidetree" label="guidetree" xsi:type="nex:FloatTree" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><nex:node id="82211601-88ae-4a6e-a9a9-e83f94abb22a" root="true"/><nex:node id="f9010e77-ca14-42fd-a9c9-5bd9ecf5c2d2"/><nex:node id="72ec087c-ccc1-460d-bc6a-c8f40d4d5ed3" label="A" otu="otu2"/><nex:node id="d563d5ac-b7a0-4ca8-a988-4cf66e6c15b5" label="K" otu="otu3"/><nex:node id="145bf0a9-4f8b-490f-a8d0-26ba3ba592d5"/><nex:node id="513f6923-25cc-49c1-a0bc-862a91ec19cd" label="H" otu="otu5"/><nex:node id="e337a1b5-75d8-4241-8dfb-ab5334555647" label="NE" otu="otu6"/><nex:edge source="82211601-88ae-4a6e-a9a9-e83f94abb22a" target="f9010e77-ca14-42fd-a9c9-5bd9ecf5c2d2" id="edge0" length="0.16941886980876136"/><nex:edge source="82211601-88ae-4a6e-a9a9-e83f94abb22a" target="145bf0a9-4f8b-490f-a8d0-26ba3ba592d5" id="edge1" length="0.16941886980876136"/><nex:edge source="f9010e77-ca14-42fd-a9c9-5bd9ecf5c2d2" target="72ec087c-ccc1-460d-bc6a-c8f40d4d5ed3" id="edge2" length="0.6234368063226254"/><nex:edge source="f9010e77-ca14-42fd-a9c9-5bd9ecf5c2d2" target="d563d5ac-b7a0-4ca8-a988-4cf66e6c15b5" id="edge3" length="0.37656319367737456"/><nex:edge source="145bf0a9-4f8b-490f-a8d0-26ba3ba592d5" target="513f6923-25cc-49c1-a0bc-862a91ec19cd" id="edge4" length="0"/><nex:edge source="145bf0a9-4f8b-490f-a8d0-26ba3ba592d5" target="e337a1b5-75d8-4241-8dfb-ab5334555647" id="edge5" length="2.220446049250313e-16"/></nex:tree></nex:trees></nex:nexml></stemma>
+      <stemma format="nexml" id="stemma0"><nex:nexml xmlns:nex="http://www.nexml.org/2009" version="0.9"><nex:otus id="otus1"><nex:otu id="otu0" label="A"/><nex:otu id="otu1" label="K"/><nex:otu id="otu2" label="H"/><nex:otu id="otu3" label="NE"/></nex:otus><nex:trees otus="otus1" id="trees1"><nex:tree id="guidetree" label="guidetree" xsi:type="nex:FloatTree" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><nex:node id="b0d4be4d-867a-4994-92af-1dec0b9c387a" root="true"/><nex:node id="9e53f7d9-81d2-47f7-8759-051b9c596ce8"/><nex:node id="db3b85a5-40b0-42ce-82c2-973bc9f2debd" label="A" otu="otu2"/><nex:node id="6e138530-e584-4175-92c9-ec4883c6deda" label="K" otu="otu3"/><nex:node id="9253cd11-9360-46bb-88cb-4a8955dc6b99"/><nex:node id="ef921717-7787-4dc1-b803-0cbab1a1746b" label="H" otu="otu5"/><nex:node id="03bd4188-331d-43d4-bb41-9665cb9597f6" label="NE" otu="otu6"/><nex:edge source="b0d4be4d-867a-4994-92af-1dec0b9c387a" target="9e53f7d9-81d2-47f7-8759-051b9c596ce8" id="edge0" length="0.17156336096402686"/><nex:edge source="b0d4be4d-867a-4994-92af-1dec0b9c387a" target="9253cd11-9360-46bb-88cb-4a8955dc6b99" id="edge1" length="0.17156336096402686"/><nex:edge source="9e53f7d9-81d2-47f7-8759-051b9c596ce8" target="db3b85a5-40b0-42ce-82c2-973bc9f2debd" id="edge2" length="0.5730517206939774"/><nex:edge source="9e53f7d9-81d2-47f7-8759-051b9c596ce8" target="6e138530-e584-4175-92c9-ec4883c6deda" id="edge3" length="0.42694827930602264"/><nex:edge source="9253cd11-9360-46bb-88cb-4a8955dc6b99" target="ef921717-7787-4dc1-b803-0cbab1a1746b" id="edge4" length="0"/><nex:edge source="9253cd11-9360-46bb-88cb-4a8955dc6b99" target="03bd4188-331d-43d4-bb41-9665cb9597f6" id="edge5" length="2.220446049250313e-16"/></nex:tree></nex:trees></nex:nexml></stemma>
     </xenoData>
   </teiHeader>
-<TEI n="A"><text><cl><w n="0" lemma="s"> s</w><w n="1">thi</w><w n="2" lemma="taṃ">taṃ </w></cl><cl><w n="3">ra</w><w n="4">sā</w><w n="5">di</w><w n="6" lemma="ṣu">ṣv </w></cl><cl><w n="7">a</w><w n="8">tha</w><w n="9" lemma="vā">vā </w><w n="10">ya</w><w n="11">tho</w><w n="12">k</w><w n="13">tā</w><w n="14" lemma="n">n </w></cl><cl><w n="15">ka</w><w n="16">ro</w><w n="17" lemma="ti">ti </w></cl><cl><w n="18">dhā</w><w n="19">tu</w><w n="20">p</w><w n="21">ra</w><w n="22">bha</w><w n="23">vā</w><w n="24" lemma="n">n </w></cl><cl><w n="25">vi</w><w n="26">kā</w><w n="27">rā</w><w n="28" lemma="n">n | </w></cl><cl><w n="29">ko</w><w n="30" lemma="paṃ">paṃ </w><w n="31" lemma="ca">ca </w></cl><cl><w n="32">śī</w><w n="33">tā</w><w n="34">ni</w><w n="35">la</w><w n="36"/><w n="37">du</w><w n="38">r</w><w n="39">di</w><w n="40">ne</w><w n="41" lemma="ṣu">ṣu </w></cl><cl><w n="42">yā</w><w n="43" lemma="ti">ty </w></cl><cl><w n="44">ā</w><w n="45" lemma="śu">śu </w></cl><cl><w n="46">pū</w><w n="47">r</w><w n="48" lemma="vaṃ">vaṃ </w></cl><cl><w n="49">śṛ</w><w n="50" lemma="ṇu">ṇu </w></cl><cl><w n="51">ta</w><w n="52">t</w><w n="53" lemma="ra">ra </w></cl><cl><w n="54">rū</w><w n="55" lemma="paṃ">pam || </w></cl></text></TEI><TEI n="K"><text><cl><w n="0">s</w><w n="1">thi</w><w n="2" lemma="taṃ">taṃ </w></cl><cl><w n="3">ra</w><w n="4">sā</w><w n="5">di</w><w n="6" lemma="ṣu">ṣv </w></cl><cl><w n="7">a</w><w n="8">ya</w><w n="9">thā</w><w n="10">ya</w><w n="11">tho</w><w n="12">k</w><w n="13">tā</w><w n="14" lemma="n">n </w></cl><cl><w n="15">ka</w><w n="16">ro</w><w n="17" lemma="ti">ti </w></cl><cl><w n="18">dhā</w><w n="19">tu</w><w n="20">p</w><w n="21">ra</w><w n="22">bha</w><w n="23">vā</w><w n="24" lemma="n">n </w></cl><cl><w n="25">vi</w><w n="26">kā</w><w n="27">rā</w><w n="28" lemma="n">n | </w></cl><cl><w n="29">ko</w><w n="30" lemma="paṃ">pañ </w><w n="31" lemma="ca">ca </w></cl><cl><w n="32">śī</w><w n="33">tā</w><w n="34">ni</w><w n="35">la</w><w n="36">r</w><w n="37">du</w><w n="38">r</w><w n="39">di</w><w n="40">ne</w><w n="41" lemma="ṣu">ṣu </w></cl><cl><w n="42">yā</w><w n="43" lemma="ti">ty </w></cl><cl><w n="44">ā</w><w n="45" lemma="śu">śu </w></cl><cl><w n="46">pū</w><w n="47">r</w><w n="48" lemma="vaṃ">vaṃ </w></cl><cl><w n="49">śṛ</w><w n="50" lemma="ṇu">ṇu </w></cl><cl><w n="51">ta</w><w n="52">s</w><w n="53" lemma="ya">ya </w></cl><cl><w n="54" lemma="liṃ">liṅ</w><w n="55" lemma="gaṃ">gaṃ |</w></cl></text></TEI><TEI n="H"><text><cl><w n="0">s</w><w n="1">thi</w><w n="2" lemma="taṃ">taṃ </w></cl><cl><w n="3">ra</w><w n="4">sā</w><w n="5">di</w><w n="6" lemma="ṣu">ṣv </w></cl><cl><w n="7">a</w><w n="8">ya</w><w n="9">thā</w><w n="10">ya</w><w n="11">tho</w><w n="12">k</w><w n="13">tā</w><w n="14" lemma="n">n </w></cl><cl><w n="15">ka</w><w n="16">ro</w><w n="17" lemma="ti">ti </w></cl><cl><w n="18">dhā</w><w n="19">tu</w><w n="20">p</w><w n="21">ra</w><w n="22">bha</w><w n="23">vā</w><w n="24" lemma="n">n </w></cl><cl><w n="25">vi</w><w n="26">kā</w><w n="27">rā</w><w n="28" lemma="n">n || </w></cl><cl><w n="29">ko</w><w n="30" lemma="paṃ">pañ </w><w n="31" lemma="ca">ca </w></cl><cl><w n="32">śī</w><w n="33">tā</w><w n="34">ni</w><w n="35">la</w><w n="36"/><w n="37">du</w><w n="38">r</w><w n="39" lemma="di">ddi</w><w n="40">ne</w><w n="41" lemma="ṣu">ṣu </w></cl><cl><w n="42">yā</w><w n="43" lemma="ti">ty </w></cl><cl><w n="44">ā</w><w n="45" lemma="śu">śu </w></cl><cl><w n="46">pū</w><w n="47">r</w><w n="48" lemma="vaṃ">vvaṃ </w></cl><cl><w n="49">śṛ</w><w n="50" lemma="ṇu">ṇu </w></cl><cl><w n="51">ta</w><w n="52">s</w><w n="53" lemma="ya">ya </w></cl><cl><w n="54" lemma="liṃ">liṅ</w><w n="55" lemma="gaṃ">gaṃ |</w></cl></text></TEI><TEI n="NE"><text><cl><w n="0" lemma="s"> s</w><w n="1">thi</w><w n="2" lemma="taṃ">taṃ </w></cl><cl><w n="3">ra</w><w n="4">sā</w><w n="5">di</w><w n="6" lemma="ṣu">ṣv </w></cl><cl><w n="7">a</w><w n="8">ya</w><w n="9">thā</w><w n="10">ya</w><w n="11">tho</w><w n="12">k</w><w n="13">tā</w><w n="14" lemma="n">n </w></cl><cl><w n="15">ka</w><w n="16">ro</w><w n="17" lemma="ti">ti </w></cl><cl><w n="18">dhā</w><w n="19">tu</w><w n="20">p</w><w n="21">ra</w><w n="22">bha</w><w n="23">vā</w><w n="24" lemma="n">n </w></cl><cl><w n="25">vi</w><w n="26">kā</w><w n="27">rā</w><w n="28" lemma="n">n | </w></cl><cl><w n="29">ko</w><w n="30" lemma="paṃ">pañ </w><w n="31" lemma="ca">ca </w></cl><cl><w n="32">śī</w><w n="33">tā</w><w n="34">ni</w><w n="35">la</w><w n="36"/><w n="37">du</w><w n="38">r</w><w n="39">di</w><w n="40">ne</w><w n="41" lemma="ṣu">ṣu </w></cl><cl><w n="42">yā</w><w n="43" lemma="ti">ty </w></cl><cl><w n="44">ā</w><w n="45" lemma="śu">śu </w></cl><cl><w n="46">pū</w><w n="47">r</w><w n="48" lemma="vaṃ">vaṃ </w></cl><cl><w n="49">śṛ</w><w n="50" lemma="ṇu">ṇu </w></cl><cl><w n="51">ta</w><w n="52">s</w><w n="53" lemma="ya">ya </w></cl><cl><w n="54" lemma="liṃ">liṅ</w><w n="55" lemma="gaṃ">gam | </w></cl></text></TEI></teiCorpus>
+<TEI n="A"><text><cl><w n="0" lemma="sthi"> sthi</w><w n="1" lemma="taṃ">taṃ </w></cl><cl><w n="2">ra</w><w n="3">sā</w><w n="4">di</w><w n="5" lemma="ṣu">ṣv </w></cl><cl><w n="6">a</w><w n="7">tha</w><w n="8" lemma="vā">vā </w><w n="9">ya</w><w n="10">tho</w><w n="11">ktā</w><w n="12" lemma="nka">n ka</w><w n="13">ro</w><w n="14" lemma="ti">ti </w></cl><cl><w n="15">dhā</w><w n="16">tu</w><w n="17">pra</w><w n="18">bha</w><w n="19">vā</w><w n="20" lemma="nvi">n vi</w><w n="21">kā</w><w n="22">rā</w><w n="23" lemma="nko">n | ko</w><w n="24" lemma="paṃ">paṃ </w><w n="25" lemma="ca">ca </w></cl><cl><w n="26">śī</w><w n="27">tā</w><w n="28">ni</w><w n="29">la</w><w n="30">du</w><w n="31">rdi</w><w n="32">ne</w><w n="33" lemma="ṣu">ṣu </w></cl><cl><w n="34">yā</w><w n="35" lemma="ti">ty </w></cl><cl><w n="36">ā</w><w n="37" lemma="śu">śu </w></cl><cl><w n="38">pū</w><w n="39" lemma="rvaṃ">rvaṃ </w></cl><cl><w n="40">śṛ</w><w n="41" lemma="ṇu">ṇu </w></cl><cl><w n="42">ta</w><w n="43" lemma="tra">tra </w></cl><cl><w n="44">rū</w><w n="45" lemma="paṃ">pam || </w></cl></text></TEI><TEI n="K"><text><cl><w n="0">sthi</w><w n="1" lemma="taṃ">taṃ </w></cl><cl><w n="2">ra</w><w n="3">sā</w><w n="4">di</w><w n="5" lemma="ṣu">ṣv </w></cl><cl><w n="6">a</w><w n="7">ya</w><w n="8">thā</w><w n="9">ya</w><w n="10">tho</w><w n="11">ktā</w><w n="12" lemma="nka">n ka</w><w n="13">ro</w><w n="14" lemma="ti">ti </w></cl><cl><w n="15">dhā</w><w n="16">tu</w><w n="17">pra</w><w n="18">bha</w><w n="19">vā</w><w n="20" lemma="nvi">n vi</w><w n="21">kā</w><w n="22">rā</w><w n="23" lemma="nko">n | ko</w><w n="24" lemma="paṃ">pañ </w><w n="25" lemma="ca">ca </w></cl><cl><w n="26">śī</w><w n="27">tā</w><w n="28">ni</w><w n="29">la</w><w n="30">rdu</w><w n="31">rdi</w><w n="32">ne</w><w n="33" lemma="ṣu">ṣu </w></cl><cl><w n="34">yā</w><w n="35" lemma="ti">ty </w></cl><cl><w n="36">ā</w><w n="37" lemma="śu">śu </w></cl><cl><w n="38">pū</w><w n="39" lemma="rvaṃ">rvaṃ </w></cl><cl><w n="40">śṛ</w><w n="41" lemma="ṇu">ṇu </w></cl><cl><w n="42">ta</w><w n="43" lemma="sya">sya </w></cl><cl><w n="44" lemma="liṃ">liṅ</w><w n="45" lemma="gaṃ">gaṃ |</w></cl></text></TEI><TEI n="H"><text><cl><w n="0">sthi</w><w n="1" lemma="taṃ">taṃ </w></cl><cl><w n="2">ra</w><w n="3">sā</w><w n="4">di</w><w n="5" lemma="ṣu">ṣv </w></cl><cl><w n="6">a</w><w n="7">ya</w><w n="8">thā</w><w n="9">ya</w><w n="10">tho</w><w n="11">ktā</w><w n="12" lemma="nka">n ka</w><w n="13">ro</w><w n="14" lemma="ti">ti </w></cl><cl><w n="15">dhā</w><w n="16">tu</w><w n="17">pra</w><w n="18">bha</w><w n="19">vā</w><w n="20" lemma="nvi">n vi</w><w n="21">kā</w><w n="22">rā</w><w n="23" lemma="nko">n || ko</w><w n="24" lemma="paṃ">pañ </w><w n="25" lemma="ca">ca </w></cl><cl><w n="26">śī</w><w n="27">tā</w><w n="28">ni</w><w n="29">la</w><w n="30">du</w><w n="31" lemma="rdi">rddi</w><w n="32">ne</w><w n="33" lemma="ṣu">ṣu </w></cl><cl><w n="34">yā</w><w n="35" lemma="ti">ty </w></cl><cl><w n="36">ā</w><w n="37" lemma="śu">śu </w></cl><cl><w n="38">pū</w><w n="39" lemma="rvaṃ">rvvaṃ </w></cl><cl><w n="40">śṛ</w><w n="41" lemma="ṇu">ṇu </w></cl><cl><w n="42">ta</w><w n="43" lemma="sya">sya </w></cl><cl><w n="44" lemma="liṃ">liṅ</w><w n="45" lemma="gaṃ">gaṃ |</w></cl></text></TEI><TEI n="NE"><text><cl><w n="0" lemma="sthi"> sthi</w><w n="1" lemma="taṃ">taṃ </w></cl><cl><w n="2">ra</w><w n="3">sā</w><w n="4">di</w><w n="5" lemma="ṣu">ṣv </w></cl><cl><w n="6">a</w><w n="7">ya</w><w n="8">thā</w><w n="9">ya</w><w n="10">tho</w><w n="11">ktā</w><w n="12" lemma="nka">n ka</w><w n="13">ro</w><w n="14" lemma="ti">ti </w></cl><cl><w n="15">dhā</w><w n="16">tu</w><w n="17">pra</w><w n="18">bha</w><w n="19">vā</w><w n="20" lemma="nvi">n vi</w><w n="21">kā</w><w n="22">rā</w><w n="23" lemma="nko">n | ko</w><w n="24" lemma="paṃ">pañ </w><w n="25" lemma="ca">ca </w></cl><cl><w n="26">śī</w><w n="27">tā</w><w n="28">ni</w><w n="29">la</w><w n="30">du</w><w n="31">rdi</w><w n="32">ne</w><w n="33" lemma="ṣu">ṣu </w></cl><cl><w n="34">yā</w><w n="35" lemma="ti">ty </w></cl><cl><w n="36">ā</w><w n="37" lemma="śu">śu </w></cl><cl><w n="38">pū</w><w n="39" lemma="rvaṃ">rvaṃ </w></cl><cl><w n="40">śṛ</w><w n="41" lemma="ṇu">ṇu </w></cl><cl><w n="42">ta</w><w n="43" lemma="sya">sya </w></cl><cl><w n="44" lemma="liṃ">liṅ</w><w n="45" lemma="gaṃ">gam | </w></cl></text></TEI></teiCorpus>
