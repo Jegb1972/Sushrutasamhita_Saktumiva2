@@ -29,7 +29,13 @@
         <!-- The shared lib/css/transcription.css indents the first line
              of each section (div.lg div.l); the edition text is set
              flush-left. -->
-        <style>div.lg div.l { text-indent: 0; }</style>
+        <!-- When verses that are not adjacent are merged, the editor wraps them
+             in an outer <lg>; that outer block must take the full width, so that
+             the nested verses' apparatus lines up with the others. Its trailer
+             keeps the usual width (60% of the 60% text column). -->
+        <style>div.lg div.l { text-indent: 0; }
+div.text-block:has(> div.wide) { width: 100%; padding-top: 0; position: static; }
+div.text-block:has(> div.wide) > .trailer { width: 36%; }</style>
     </xsl:copy>
 </xsl:template>
 
