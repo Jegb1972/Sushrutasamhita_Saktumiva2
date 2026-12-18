@@ -1,10 +1,12 @@
-# Stemmata of the Nidāna-, Śārīra-, Cikitsā- and Kalpasthāna and the Uttaratantra (December 2026)
+# Stemmata of all sthānas of the Nepalese Suśrutasaṃhitā (December 2026)
 
 Computed stemmata for the Nepalese *Suśrutasaṃhitā*. Each is in both edition files of its sthāna
 (`provisional-edition_*_new.xml`, which the editor publishes from, and `provisional-edition_*.xml`), as
 `<xenoData><stemma format="nexml">` directly after `</fileDesc>`, and the editor's **Stemma** button draws it.
 Where the tree is rooted at K, tick "Root as in the file" in that dialog to see K at the top
-(otherwise the editor draws a witness-root as a leaf). `stemmata.png` and `stemmata-ci-ut.png` show all the trees. The Sūtrasthāna files and Uttaratantra 58–66 already had SplitsTree trees and were left as they are.
+(otherwise the editor draws a witness-root as a leaf). `stemmata.png`, `stemmata-ci-ut.png` and `stemmata-su-ut58.png` show all the trees. The earlier SplitsTree trees of the Sūtrasthāna and Uttaratantra 58–66 were replaced by these at Dominik's request.
+
+**Reading a tree rooted at K.** A distance tree is unrooted at heart: it says which witnesses stand near which. Hanging it from K can make two witnesses look like a pair that are only "the rest" seen from K. In Sūtrasthāna 1–31, for instance, the tree says that K and H are closest and N is further off; it does not say that N goes with A (A–N is the largest distance of all).
 
 ## Method
 
@@ -88,6 +90,37 @@ K–H 0.174 · A–H 0.456 · A–K 0.471. HK against A 300; all different 90; A
 H lacks most of adhyāya 40 and part of 39. K–H 0.261 · A–H 0.384 · A–K 0.402.
 HK against A 1,153; all different 706; AH against K 461; AK against H 353. K and H are further apart
 here than anywhere else, and both stand nearer to A.
+
+## Sūtrasthāna 1–31
+
+**A, K, N, H, all adhyāyas** (6,417 characters; rooted at K). K–H 0.178 · K–N 0.251 · N–H 0.279 ·
+A–K 0.368 · A–H 0.370 · A–N 0.430. KNH against A 949; N alone against AKH 441; KH against N (A
+apart) 318; H alone 177; KN against H (A apart) 143; K alone 116; NH against K (A apart) 95.
+Split KH|AN: bootstrap 99 %. K and H are the closest pair; N is a separate Nepalese line with many
+readings of its own.
+
+**A, K, N, H, L, adhyāya 12** (259 characters; L = London BL/IOLR Taylor 1842; rooted at K).
+A–L 0.237 is the smallest distance: L belongs with the vulgate. AL|KNH: bootstrap 100 %.
+
+## Sūtrasthāna 32–46
+
+K survives only in adhyāya 32.
+
+**A, N, H, all adhyāyas** (8,544 characters; midpoint root). N–H 0.288 · A–H 0.355 · A–N 0.419.
+NH against A 1,422; all different 1,057; N alone 882; H alone 367. As in the Nidāna: N and H together,
+N with far more readings of its own, H nearer the vulgate.
+
+**A, K, N, H, adhyāya 32** (136 characters; rooted at K). K–H 0.123 · N–H 0.149 · K–N 0.186; A at
+0.45–0.47. Split KH|AN: bootstrap 63 % (weak).
+
+## Uttaratantra 38, 58–66
+
+**A, K, H, all adhyāyas** (3,424 characters; rooted at K). K–H 0.216 · A–K 0.349 · A–H 0.365.
+KH against A 619; all different 283; AK against H 218; AH against K 160.
+
+**A, K, H, J, LSPŚ, adhyāya 65** (192 characters; rooted at K). J = Jodhpur RORI 20060; LSPŚ =
+Candraṭa's *Suśrutapāṭhaśuddhi*. Candraṭa stands nearest A (0.253; K–LSPŚ 0.362, H–LSPŚ 0.425);
+J is far from everything (0.41–0.44). KH|AJLSPŚ: bootstrap 100 %; ALSPŚ|HJK 82 %.
 
 ## Across the sthānas
 

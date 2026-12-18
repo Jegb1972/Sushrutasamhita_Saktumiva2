@@ -78,36 +78,56 @@
             </sourceDesc>
 
         </fileDesc>
+    <xenoData>
+      <stemma format="nexml">
+        <nex:nexml generator="stemma_multi.py (neighbour joining on uncorrected p-distances)" version="0.9" xmlns:nex="http://www.nexml.org/2009" xmlns="http://www.nexml.org/2009" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+          <otus id="otus1" label="TaxaBlock">
+            <otu id="otu1" label="A"/>
+            <otu id="otu2" label="H"/>
+            <otu id="otu3" label="K"/>
+            <otu id="otu4" label="L"/>
+            <otu id="otu5" label="N"/>
+          </otus>
+          <trees otus="otus1" id="trees1" label="TreesBlock">
+            <tree id="tree1" label="Sūtrasthāna 1–31: A, K, N, H" xsi:type="nex:FloatTree">
+              <node id="t1n1" label="A" otu="otu1"/>
+              <node id="t1n2" label="K" otu="otu3" root="true"/>
+              <node id="t1n3" label="N" otu="otu5"/>
+              <node id="t1n4" label="H" otu="otu2"/>
+              <node id="t1n5"/>
+              <node id="t1n6"/>
+              <edge source="t1n2" target="t1n5" id="t1e1" length="0.081614"/>
+              <edge source="t1n5" target="t1n4" id="t1e2" length="0.096626"/>
+              <edge source="t1n5" target="t1n6" id="t1e3" length="0.012678"/>
+              <edge source="t1n6" target="t1n1" id="t1e4" length="0.267560"/>
+              <edge source="t1n6" target="t1n3" id="t1e5" length="0.162820"/>
+            </tree>
+            <tree id="tree2" label="Sūtrasthāna 12: A, K, N, H, L" xsi:type="nex:FloatTree">
+              <node id="t2n1" label="A" otu="otu1"/>
+              <node id="t2n2" label="K" otu="otu3" root="true"/>
+              <node id="t2n3" label="N" otu="otu5"/>
+              <node id="t2n4" label="H" otu="otu2"/>
+              <node id="t2n5" label="L" otu="otu4"/>
+              <node id="t2n6"/>
+              <node id="t2n7"/>
+              <node id="t2n8"/>
+              <edge source="t2n2" target="t2n6" id="t2e1" length="0.110148"/>
+              <edge source="t2n6" target="t2n4" id="t2e2" length="0.108476"/>
+              <edge source="t2n6" target="t2n7" id="t2e3" length="0.020814"/>
+              <edge source="t2n7" target="t2n3" id="t2e4" length="0.182167"/>
+              <edge source="t2n7" target="t2n8" id="t2e5" length="0.151931"/>
+              <edge source="t2n8" target="t2n1" id="t2e6" length="0.076392"/>
+              <edge source="t2n8" target="t2n5" id="t2e7" length="0.160123"/>
+            </tree>
+          </trees>
+        </nex:nexml>
+      </stemma>
+    </xenoData>
         <xenoData>
             <script src="../lib/js/xslt-polyfill.min.js" xmlns="http://www.w3.org/1999/xhtml"></script>
         </xenoData>
 
 
-             <xenoData>
-            <stemma format="nexml">
-                <nex:nexml generator="SplitsTree6" version="0.9"
-                    xmlns:nex="http://www.nexml.org/2009" xmlns="http://www.nexml.org/2009"
-                    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-                    xmlns:sp5="https://github.com/danielhuson/splitstree6">
-                    <otus id="otus1" label="TaxaBlock">
-                        <otu id="otu1" label="H"/>
-                        <otu id="otu2" label="K"/>
-                        <otu id="otu3" label="N"/>
-                    </otus>
-                    <trees otus="otus1" id="trees1" label="TreesBlock">
-                        <tree id="tree1" label="tree1" xsi:type="nex:FloatTree">
-                            <node id="n1" label="H" root="true"/>
-                            <node id="n2" label="K" otu="otu2"/>
-                            <node id="n3" label="N" otu="otu3"/>
-                            <node id="n4"/>
-                            <edge source="n4" target="n2" id="e1" length="0.0046311914920806885"/>
-                            <edge source="n4" target="n3" id="e2" length="0.015896709635853767"/>
-                            <edge source="n1" target="n4" id="e3" length="0.0057309819385409355"/>
-                        </tree>
-                    </trees>
-                </nex:nexml>
-            </stemma>
-        </xenoData>
 
 
         <revisionDesc>
@@ -145,6 +165,7 @@
                 1.29.add1 - add10 that were skipped in the original transcription of all three
                 manuscripts, K, N, and H</change>
             <change who="Claude (Anthropic), for Dominik Wujastyk" when="2026-11-30">Word spacing revised in the chapters not yet spaced by hand (sandhi forms kept; compounds and fused vowels not divided): 351 missing spaces added and 16 misplaced spaces removed, on the model of the hand-spaced (starred) chapters, by comparison with the word-spaced 1938 vulgate file and manuscript transcriptions, and by reading of the remaining doubtful places. No letter was changed; the starred chapters, xml:ids, pb elements and tags are unchanged. See Claude/edition-spacing-2026-11/README.md.</change>
+            <change when="2026-12-18" who="Claude (Anthropic), for Dominik Wujastyk">Replaced the earlier SplitsTree stemma with a new one (NeXML, in xenoData): two trees: A, K, N, H over all adhyāyas, and A, K, N, H, L over adhyāya 12 (the only one with L). Neighbour joining on uncorrected p-distances over the aligned readings (ante correctionem), rooted at K. See Claude/stemma-2026-12/README.md.</change>
         </revisionDesc>
 
     </teiHeader>
