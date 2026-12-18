@@ -1,0 +1,14 @@
+import fs from 'node:fs'; import path from 'node:path';
+import { createRequire } from 'node:module';
+const require = createRequire(process.env.EDITOR_JS || '/home/user/saktumiva2-editor/tests/js/package.json');
+const { JSDOM } = require('jsdom');
+globalThis.DOMParser = new JSDOM('').window.DOMParser;
+const { buildNexus } = await import((process.env.EDITOR_APP || '/home/user/saktumiva2-editor/src/saktumiva_editor/app') + '/nexus.mjs');
+const [dir, out, taxa, corr, gaps] = process.argv.slice(2);
+const key = f => f.replace(/\.xml$/,'').split('.').map(x => { const m = x.match(/^(\d+)(.*)$/); return m ? [ +m[1], m[2] ] : [1e9, x]; });
+const cmp = (a,b) => { const A=key(a),B=key(b); for (let i=0;i<Math.max(A.length,B.length);i++){ if(!A[i])return -1; if(!B[i])return 1; if(A[i][0]!==B[i][0])return A[i][0]-B[i][0]; if(A[i][1]!==B[i][1])return A[i][1]<B[i][1]?-1:1;} return 0; };
+const files = fs.readdirSync(dir).filter(f => f.endsWith('.xml')).sort(cmp);
+const passages = files.map(f => ({id: f.replace(/\.xml$/,''), xml: fs.readFileSync(path.join(dir,f),'utf8')}));
+const r = buildNexus(passages, taxa.split(','), {normalize: true, mergeGroups: true, gapsSignificant: gaps==='1', corrections: corr, title: 'Kalpasthana'});
+fs.writeFileSync(out, r.text);
+console.log({ntax:r.ntax, nchar:r.nchar, passages:r.passages, skipped:r.skipped.length, tooMany:r.tooMany});
