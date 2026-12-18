@@ -1,10 +1,10 @@
-# Stemmata of the Kalpa-, Nidāna- and Śārīrasthāna (December 2026)
+# Stemmata of the Nidāna-, Śārīra-, Cikitsā- and Kalpasthāna and the Uttaratantra (December 2026)
 
 Computed stemmata for the Nepalese *Suśrutasaṃhitā*. Each is in both edition files of its sthāna
 (`provisional-edition_*_new.xml`, which the editor publishes from, and `provisional-edition_*.xml`), as
 `<xenoData><stemma format="nexml">` directly after `</fileDesc>`, and the editor's **Stemma** button draws it.
 Where the tree is rooted at K, tick "Root as in the file" in that dialog to see K at the top
-(otherwise the editor draws a witness-root as a leaf). `stemmata.png` shows all four trees.
+(otherwise the editor draws a witness-root as a leaf). `stemmata.png` and `stemmata-ci-ut.png` show all the trees. The Sūtrasthāna files and Uttaratantra 58–66 already had SplitsTree trees and were left as they are.
 
 ## Method
 
@@ -58,6 +58,42 @@ only A and H, too few for a tree. 631 characters with all four present.
 N–H 0.280 · A–H 0.345 · A–N 0.449 · A–L 0.455 · H–L 0.461 · N–L 0.536.
 NH against the others: 80 places (NH against A and L separately 53, NH against AL 27).
 Split AL|NH: bootstrap 100 %. L joins the vulgate side, though L is itself far from A.
+
+## Cikitsāsthāna 1–20
+
+K survives only in adhyāyas 2, 19 and 20; Kb (a duplicate folio of KL 699) in 19–20.
+
+**A, K, H, adhyāyas 2, 19, 20** (1,136 characters; rooted at K). K–H 0.169 · A–H 0.434 · A–K 0.469.
+HK against A 314; all different 97; AH against K 51; AK against H 24.
+
+**A, K, Kb, H, adhyāyas 19–20** (298 characters; rooted at K). K–H 0.161 · K–Kb 0.216 · H–Kb 0.241;
+A at 0.56–0.60 from all three. HKKb against A 88; HK against Kb (A apart) 19, KKb against H 10, HKb
+against K 10. Split AKb|HK: bootstrap 73 %. So the duplicate folio Kb is not a copy of K's text:
+K stands nearer to H than to its own duplicate.
+
+## Cikitsāsthāna 21–40: A, K, H (7,471 characters; rooted at K)
+
+K–H 0.169 · A–H 0.416 · A–K 0.423. HK against A 1,981; all different 625; AH against K 299; AK against H 251.
+
+## Uttaratantra 1–26: A, K, H (6,050 characters; rooted at K)
+
+K–H 0.210 · A–H 0.462 · A–K 0.466. HK against A 1,670; all different 643; AH against K 264; AK against H 253.
+
+## Uttaratantra 27–37: A, K, H (996 characters; rooted at K)
+
+K–H 0.174 · A–H 0.456 · A–K 0.471. HK against A 300; all different 90; AH against K 44; AK against H 32.
+
+## Uttaratantra 39, 24–57: A, K, H (6,289 characters; rooted at K)
+
+H lacks most of adhyāya 40 and part of 39. K–H 0.261 · A–H 0.384 · A–K 0.402.
+HK against A 1,153; all different 706; AH against K 461; AK against H 353. K and H are further apart
+here than anywhere else, and both stand nearer to A.
+
+## Across the sthānas
+
+Wherever K and H are both present, they group together against A, and each keeps a few hundred
+readings of its own in roughly equal numbers (K usually slightly more): two independent copies of
+one Nepalese exemplar.
 
 ## Reproduce
 
