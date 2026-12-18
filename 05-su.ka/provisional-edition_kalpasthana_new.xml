@@ -91,6 +91,19 @@
             <otu id="otu3" label="H"/>
           </otus>
           <trees otus="otus1" id="trees1" label="TreesBlock">
+            <tree id="codicum" label="Stemma codicum (hypothesis)" xsi:type="nex:IntTree">
+              <node id="c1" label="α" root="true"/>
+              <node id="c2" label="β"/>
+              <node id="c3" label="A" otu="otu1"/>
+              <node id="c4" label="ν"/>
+              <node id="c5" label="K" otu="otu2"/>
+              <node id="c6" label="H" otu="otu3"/>
+              <edge source="c1" target="c2" id="c1-2"/>
+              <edge source="c2" target="c3" id="c2-3"/>
+              <edge source="c1" target="c4" id="c1-4"/>
+              <edge source="c4" target="c5" id="c4-5"/>
+              <edge source="c4" target="c6" id="c4-6"/>
+            </tree>
             <tree id="tree1" label="Kalpasthāna: A, K, H" xsi:type="nex:FloatTree">
               <node id="t1n1" label="A" otu="otu1"/>
               <node id="t1n2" label="K" otu="otu2" root="true"/>
@@ -111,6 +124,7 @@
     <revisionDesc>
       <change when="2021-07-06" who="Dominik Wujastyk">Began this file.</change>
       <change when="2026-12-18" who="Claude (Anthropic), for Dominik Wujastyk">Added a stemma (NeXML, in xenoData) for K, H and A: neighbour joining on uncorrected p-distances over the aligned readings of all 692 passages (K and H ante correctionem), rooted at K. See Claude/stemma-2026-12/README.md.</change>
+      <change when="2026-12-18" who="Claude (Anthropic), for Dominik Wujastyk">Added a stemma codicum as the first tree of the stemma: A and the Nepalese MSS descend from a lost archetype α, A through a lost edited medieval version β, the Nepalese MSS through a lost exemplar ν. A hypothesis drawn from the distance trees that follow it. See Claude/stemma-2026-12/README.md.</change>
     </revisionDesc>
   </teiHeader>
 

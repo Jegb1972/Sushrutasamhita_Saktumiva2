@@ -154,6 +154,25 @@
             <otu id="otu5" label="N"/>
           </otus>
           <trees otus="otus1" id="trees1" label="TreesBlock">
+            <tree id="codicum" label="Stemma codicum (hypothesis)" xsi:type="nex:IntTree">
+              <node id="c1" label="α" root="true"/>
+              <node id="c2" label="β"/>
+              <node id="c3" label="A" otu="otu1"/>
+              <node id="c4" label="L" otu="otu4"/>
+              <node id="c5" label="ν"/>
+              <node id="c6" label="N" otu="otu5"/>
+              <node id="c7"/>
+              <node id="c8" label="K" otu="otu3"/>
+              <node id="c9" label="H" otu="otu2"/>
+              <edge source="c1" target="c2" id="c1-2"/>
+              <edge source="c2" target="c3" id="c2-3"/>
+              <edge source="c2" target="c4" id="c2-4"/>
+              <edge source="c1" target="c5" id="c1-5"/>
+              <edge source="c5" target="c6" id="c5-6"/>
+              <edge source="c5" target="c7" id="c5-7"/>
+              <edge source="c7" target="c8" id="c7-8"/>
+              <edge source="c7" target="c9" id="c7-9"/>
+            </tree>
             <tree id="tree1" label="Sūtrasthāna 1–31: A, K, N, H" xsi:type="nex:FloatTree">
               <node id="t1n1" label="A" otu="otu1"/>
               <node id="t1n2" label="K" otu="otu3" root="true"/>
@@ -231,6 +250,7 @@
                 manuscripts, K, N, and H</change>
             <change who="Claude (Anthropic), for Dominik Wujastyk" when="2026-11-30">Word spacing revised in the chapters not yet spaced by hand (sandhi forms kept; compounds and fused vowels not divided): 351 missing spaces added and 16 misplaced spaces removed, on the model of the hand-spaced (starred) chapters, by comparison with the word-spaced 1938 vulgate file and manuscript transcriptions, and by reading of the remaining doubtful places. No letter was changed; the starred chapters, xml:ids, pb elements and tags are unchanged. See Claude/edition-spacing-2026-11/README.md.</change>
             <change when="2026-12-18" who="Claude (Anthropic), for Dominik Wujastyk">Replaced the earlier SplitsTree stemma with a new one (NeXML, in xenoData): two trees: A, K, N, H over all adhyāyas, and A, K, N, H, L over adhyāya 12 (the only one with L). Neighbour joining on uncorrected p-distances over the aligned readings (ante correctionem), rooted at K. See Claude/stemma-2026-12/README.md.</change>
+            <change when="2026-12-18" who="Claude (Anthropic), for Dominik Wujastyk">Added a stemma codicum as the first tree of the stemma: A and the Nepalese MSS descend from a lost archetype α, A through a lost edited medieval version β, the Nepalese MSS through a lost exemplar ν. A hypothesis drawn from the distance trees that follow it. See Claude/stemma-2026-12/README.md.</change>
         </revisionDesc>
 
     </teiHeader>
