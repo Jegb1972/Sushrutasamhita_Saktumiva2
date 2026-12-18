@@ -137,23 +137,21 @@
     </fileDesc>
     <xenoData>
       <stemma format="nexml">
-        <nex:nexml generator="nexml_tree.py (neighbour joining on uncorrected p-distances, midpoint root)" version="0.9" xmlns:nex="http://www.nexml.org/2009" xmlns="http://www.nexml.org/2009" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+        <nex:nexml generator="stemma_multi.py (neighbour joining on uncorrected p-distances)" version="0.9" xmlns:nex="http://www.nexml.org/2009" xmlns="http://www.nexml.org/2009" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
           <otus id="otus1" label="TaxaBlock">
             <otu id="otu1" label="A"/>
             <otu id="otu2" label="K"/>
             <otu id="otu3" label="H"/>
           </otus>
           <trees otus="otus1" id="trees1" label="TreesBlock">
-            <tree id="tree1" label="Kalpasthāna: A, K, H (neighbour joining, p-distance)" xsi:type="nex:FloatTree">
-              <node id="n1" label="A" otu="otu1"/>
-              <node id="n2" label="K" otu="otu2"/>
-              <node id="n3" label="H" otu="otu3"/>
-              <node id="n4" root="true"/>
-              <node id="n5"/>
-              <edge source="n4" target="n1" id="e1" length="0.188320"/>
-              <edge source="n4" target="n5" id="e2" length="0.115556"/>
-              <edge source="n5" target="n2" id="e3" length="0.072764"/>
-              <edge source="n5" target="n3" id="e4" length="0.069901"/>
+            <tree id="tree1" label="Kalpasthāna: A, K, H" xsi:type="nex:FloatTree">
+              <node id="t1n1" label="A" otu="otu1"/>
+              <node id="t1n2" label="K" otu="otu2" root="true"/>
+              <node id="t1n3" label="H" otu="otu3"/>
+              <node id="t1n4"/>
+              <edge source="t1n2" target="t1n4" id="t1e1" length="0.072476"/>
+              <edge source="t1n4" target="t1n1" id="t1e2" length="0.303700"/>
+              <edge source="t1n4" target="t1n3" id="t1e3" length="0.068599"/>
             </tree>
           </trees>
         </nex:nexml>
@@ -165,7 +163,7 @@
 
     <revisionDesc>
       <change when="2021-07-06" who="Dominik Wujastyk">Began this file.</change>
-      <change when="2026-12-18" who="Claude (Anthropic), for Dominik Wujastyk">Added a stemma (NeXML, in xenoData) for K, H and A: neighbour joining on uncorrected p-distances over the aligned readings of all 692 passages (K and H ante correctionem), midpoint root. See Claude/stemma-2026-12/README.md.</change>
+      <change when="2026-12-18" who="Claude (Anthropic), for Dominik Wujastyk">Added a stemma (NeXML, in xenoData) for K, H and A: neighbour joining on uncorrected p-distances over the aligned readings of all 692 passages (K and H ante correctionem), rooted at K. See Claude/stemma-2026-12/README.md.</change>
     </revisionDesc>
   </teiHeader>
 
