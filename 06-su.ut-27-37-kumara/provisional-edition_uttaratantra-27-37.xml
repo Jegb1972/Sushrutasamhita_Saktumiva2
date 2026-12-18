@@ -105,6 +105,19 @@
             <otu id="otu3" label="K"/>
           </otus>
           <trees otus="otus1" id="trees1" label="TreesBlock">
+            <tree id="codicum" label="Stemma codicum (hypothesis)" xsi:type="nex:IntTree">
+              <node id="c1" label="α" root="true"/>
+              <node id="c2" label="β"/>
+              <node id="c3" label="A" otu="otu1"/>
+              <node id="c4" label="ν"/>
+              <node id="c5" label="K" otu="otu3"/>
+              <node id="c6" label="H" otu="otu2"/>
+              <edge source="c1" target="c2" id="c1-2"/>
+              <edge source="c2" target="c3" id="c2-3"/>
+              <edge source="c1" target="c4" id="c1-4"/>
+              <edge source="c4" target="c5" id="c4-5"/>
+              <edge source="c4" target="c6" id="c4-6"/>
+            </tree>
             <tree id="tree1" label="Uttaratantra 27–37: A, K, H" xsi:type="nex:FloatTree">
               <node id="t1n1" label="A" otu="otu1"/>
               <node id="t1n2" label="H" otu="otu2"/>

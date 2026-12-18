@@ -26,6 +26,31 @@ Where the tree is rooted at K, tick "Root as in the file" in that dialog to see 
 * The counts include every difference, significant error and trivial slip alike; they have not been
   sifted for *Leitfehler*.
 
+## Stemma codicum (first entry in every Stemma list)
+
+The distance trees below show nearness, not descent. Above them, each edition file now has a
+**stemma codicum**, a hypothesis drawn from them on Dominik's premises (December 2026): A and the
+Nepalese manuscripts descend independently from a lost archetype **α**; A through a lost, heavily
+edited medieval version **β**; the Nepalese manuscripts through a lost Nepalese exemplar **ν**, which
+stands nearer to α than A does. A does not descend from K. The trees have no branch lengths: one step
+per generation (`stemma-codicum.png`).
+
+| sthāna | stemma codicum | evidence |
+|---|---|---|
+| Sūtra 1–31 | α → β (A, L); α → ν (N; ancestor of K, H) | KH|AN 99 %; AL|KNH 100 % (adh. 12) |
+| Sūtra 32–46 | α → β (A); α → ν (K, N, H) | K only in adh. 32, grouping unresolved (63 %) |
+| Nidāna | α → β (A); α → ν (K, N, H) | K only in adh. 16, grouping unresolved (54 %) |
+| Śārīra | α → β (A, L); α → ν (N, H) | AL|NH 100 % (adh. 1–2) |
+| Cikitsā 1–20 | α → β (A); α → ν (Kb; ancestor of K, H) | HK|AKb 73 % (adh. 19–20) |
+| Cikitsā 21–40, Kalpa, Uttara 1–57 | α → β (A); α → ν (K, H) | KH against A at 1,081–1,981 places per sthāna |
+| Uttara 58–66 | α → β (A, LSPŚ); α → J; α → ν (K, H) | J's place uncertain (192 characters, adh. 65 only); LSPŚ nearest A |
+
+Rules: an inner node is drawn only where the split has at least 70 % bootstrap support; otherwise the
+witnesses hang from the same node. Witnesses on A's side of the root (L, LSPŚ) are put under β.
+J is hung from α itself because the data cannot say whether it belongs under ν or apart from it.
+The trees are written in by `scripts/codicum.py` from a bracket notation, e.g. `((A)β,(K,H)ν)α`;
+change the notation and re-run to revise a hypothesis.
+
 ## Kalpasthāna: A, K, H (rooted at K)
 
 Witnesses: K, H, A. N has no Kalpasthāna. J (RORI 20060) is left out: 51 comparable characters, all
