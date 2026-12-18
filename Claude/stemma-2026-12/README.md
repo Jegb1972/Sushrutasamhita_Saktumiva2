@@ -17,6 +17,10 @@ Where the tree is rooted at K, tick "Root as in the file" in that dialog to see 
 * Root: at K wherever K is in the tree (Dominik's choice, December 2026). Without K: the Nidāna tree
   A, N, H has a midpoint root (it falls on A's branch); the Śārīra tree is rooted between A, L and N, H.
   A root is a convention, not evidence of descent.
+* A, the 1938 printed edition, descends from an unknown, heavily edited medieval version of the work
+  (Dominik, December 2026). Its long branch therefore measures that revision as much as copying, and the
+  places where the Nepalese manuscripts agree against A are mostly recensional differences, not shared
+  errors of the Nepalese manuscripts.
 * The counts include every difference, significant error and trivial slip alike; they have not been
   sifted for *Leitfehler*.
 
