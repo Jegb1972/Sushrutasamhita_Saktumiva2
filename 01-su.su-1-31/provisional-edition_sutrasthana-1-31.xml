@@ -107,6 +107,20 @@
 </witness>
 </listWit>
 </witness>
+<witness xml:id="Lu1" source="lucknow_csu_35114_1-2.xml">
+<abbr>Lu1</abbr>
+<expan>Suśrutasaṃhitā, Sūtrasthāna 1.1–1.2 (and the opening of 1.3): diplomatic transcription of MS Lucknow CSU 35114, PDF pp. 1–6</expan>
+<listWit>
+<witness xml:id="Lu1ac" n="ac">
+<abbr>Lu1ac</abbr>
+<expan>Suśrutasaṃhitā, Sūtrasthāna 1.1–1.2 (and the opening of 1.3): diplomatic transcription of MS Lucknow CSU 35114, PDF pp. 1–6 [ante correctionem]</expan>
+</witness>
+<witness xml:id="Lu1pc" n="pc">
+<abbr>Lu1pc</abbr>
+<expan>Suśrutasaṃhitā, Sūtrasthāna 1.1–1.2 (and the opening of 1.3): diplomatic transcription of MS Lucknow CSU 35114, PDF pp. 1–6 [post correctionem]</expan>
+</witness>
+</listWit>
+</witness>
 <witness xml:id="N" source="nak_1-1079_sutrasthana-1-31.xml">
 <abbr>N</abbr>
 <expan>MS Kathmandu NAK 1-1079: Sūtrasthāna 1-31</expan>
@@ -7873,17 +7887,18 @@
 </interp>
 <listApp>
   <app loc="0,5">
-    <rdgGrp type="lemma" select="#N #K">
+    <rdgGrp type="lemma" select="#K">
       <lem> namaḥ</lem>
-      <rdg type="minor" wit="#N"><supplied cert="high" facs="A1267-11+103612+037.jpg" ana="from older, black and white microfilm">namaḥ sar<unclear reason="damaged">vvabuddha</unclear>bodhisatvebhyaḥ</supplied> || namo</rdg>
       <rdg type="minor" wit="#K"><g ref="#newa-siddhi"/> namaḥ</rdg>
     </rdgGrp>
-    <rdg wit="#H">oṃ namo</rdg>
+    <rdg wit="#H">oṃ namo dhanvantaraye</rdg>
+    <rdg wit="#Lu1"><unclear cert="low">oṃ</unclear> || svasti śrīgaṇapatiprasādāt || oṃ namo dhanvaṃtaraye namo</rdg>
+    <rdg wit="#N"><supplied cert="high" facs="A1267-11+103612+037.jpg" ana="from older, black and white microfilm">namaḥ sar<unclear reason="damaged">vvabuddha</unclear>bodhisatvebhyaḥ</supplied> || namo nāgārju<unclear>na</unclear>pādāya</rdg>
   </app>
   <app loc="5,18">
     <lem wit="#K">kamalahastāya</lem>
-    <rdg wit="#N">nāgārju<unclear>na</unclear>pādāya</rdg>
-    <rdg wit="#H">dhanvantaraye</rdg>
+    <rdg wit="#H #N"/>
+    <rdg wit="#Lu1">brahmaprajāpatyaśvibalabhiddhanvaṃtarisuśrutaprabhṛtibhyaḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.1" source="alignments/SS.1.1.1.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -7903,10 +7918,11 @@
   </desc>
 </interp>
 <listApp>
-  <app loc="17,25">
-    <lem wit="#A #Kpc">adhyāyaṃ</lem>
-    <rdg wit="#Kac #N">ādhyāyaṃ</rdg>
-    <rdg wit="#H">nāmādhyāyaṃ</rdg>
+  <app loc="6,25">
+    <lem wit="#A #Kpc">vedotpattim adhyāyaṃ</lem>
+    <rdg wit="#Kac #N">vedotpattim ādhyāyaṃ</rdg>
+    <rdg wit="#Lu1">vedo<unclear reason="ink-blot" cert="medium">tpa</unclear>ttināmādhyāyaṃ</rdg>
+    <rdg wit="#H">vedotpattiṃ nāmādhyāyaṃ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.2" source="alignments/SS.1.1.2.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -7929,7 +7945,10 @@
   <app loc="0,0">
     <lem>
     </lem>
-    <rdg wit="#A">yathovāca bhagavān dhanvantariḥ</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">yathovāca bhagavān dhanvantariḥ</rdg>
+      <rdg type="minor" wit="#Lu1">yathovāca bhagavān dhanvaṃtariḥ</rdg>
+    </rdgGrp>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.3" source="alignments/SS.1.1.3.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -7950,34 +7969,31 @@
 </interp>
 <listApp>
   <app loc="20,30">
-    <lem wit="#A #K #H">amaravaram</lem>
+    <lem wit="#A #K #Lu1 #H">amaravaram</lem>
     <rdg wit="#N">amaravara</rdg>
   </app>
+  <app loc="58,67">
+    <lem wit="#A #K #N #H">kāśirājaṃ</lem>
+    <rdg wit="#Lu1">kāsirājaṃ</rdg>
+  </app>
   <app loc="67,76">
-    <rdgGrp type="lemma" select="#A #Kpc #N #H">
+    <rdgGrp type="lemma" select="#A #Kpc #Lu1 #N #H">
       <lem>divodāsam</lem>
       <rdg type="minor" wit="#A #H">divodāsaṃ</rdg>
     </rdgGrp>
-    <rdg wit="#Kac">divodāsam m</rdg>
+    <rdg wit="#Kac">divodā</rdg>
   </app>
-  <app loc="76,87">
-    <lem wit="#N">aupadhenava</lem>
-    <rdgGrp select="#A #H">
-      <rdg type="main">dhanvantarim aupadhenava</rdg>
-      <rdg type="minor" wit="#H">dhanvantarim aupadhe<lb n="2"/>nava</rdg>
-    </rdgGrp>
-    <rdg wit="#Kac">aupadhenav<unclear>aḥ</unclear></rdg>
-    <rdg wit="#Kpc">dhanvantarim aupadhenav<unclear>aḥ</unclear></rdg>
-  </app>
-  <app loc="87,157">
-    <lem>vaitaraṇaurabhrapuṣkalāvata karavīragopurarakṣitabhoja suśrutaprabhṛtaya</lem>
-    <rdg wit="#A">vaitaraṇaurabhrapauṣkalāvatakaravīrya(ra)gopurarakṣitasuśrutaprabhṛtaya</rdg>
-    <rdg wit="#K">vaitaraṇorabhrapuṣkalāvataka<cb/>ravīragopurarakṣitabhojasuśrutaprabhṛtaya</rdg>
-    <rdg wit="#N">vaistaraṇaurabhrapauṣkalāvatakaravīragopurarakṣitabhojasuśrutaprabhṛtavya</rdg>
-    <rdg wit="#H">vairaṇorabhrapuṣkalāvatakaravīragopurarakṣitabhojasuśrutaprabhṛtaya</rdg>
+  <app loc="76,157">
+    <lem>aupadhenavavaitaraṇaurabhrapuṣkalāvatakaravīragopurarakṣitabhojasuśrutaprabhṛtaya</lem>
+    <rdg wit="#A">dhanvantarim aupadhenavavaitaraṇaurabhrapauṣkalāvatakaravīrya(ra)gopurarakṣitasuśrutaprabhṛtaya</rdg>
+    <rdg wit="#Kac">sam m aupadhenav<unclear>aḥ</unclear> vaitaraṇorabhrapuṣkalāvataka<cb/>ravīragopurarakṣitabhojasuśrutaprabhṛtaya</rdg>
+    <rdg wit="#Kpc">dhanvantarim aupadhenav<unclear>aḥ</unclear> vaitaraṇorabhrapuṣkalāvataka<cb/>ravīragopurarakṣitabhojasuśrutaprabhṛtaya</rdg>
+    <rdg wit="#Lu1">aupadhenavavaitaraṇaurabhrapauṣkalāvatakaravīryagopurarakṣitasuśrutaprabhṛtaya</rdg>
+    <rdg wit="#N">aupadhenavavaistaraṇaurabhrapauṣkalāvatakaravīragopurarakṣitabhojasuśrutaprabhṛtavya</rdg>
+    <rdg wit="#H">dhanvantarim aupadhe<lb n="2"/>navavairaṇorabhrapuṣkalāvatakaravīragopurarakṣitabhojasuśrutaprabhṛtaya</rdg>
   </app>
   <app loc="157,161">
-    <rdgGrp type="lemma" select="#A #N #H">
+    <rdgGrp type="lemma" select="#A #Lu1 #N #H">
       <lem>ūcuḥ</lem>
       <rdg type="minor" wit="#H">ūcur</rdg>
     </rdgGrp>
@@ -8005,40 +8021,38 @@
 <listApp>
   <app loc="0,29">
     <lem> bhagavañ śārīramānasāgantubhir</lem>
-    <rdg wit="#A">bhagavan śārīramānasāgantubhir</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">bhagavan śārīramānasāgantubhir</rdg>
+      <rdg type="minor" wit="#Lu1">bhagavan śārīramānasāgaṃtubhir</rdg>
+    </rdgGrp>
     <rdg wit="#Kac"><unclear>bhaga</unclear>va<unclear reason="damage">rī</unclear>ramānasāgantu<unclear reason="damage">bhi</unclear><gap quantity="1" reason="damaged" unit="akṣara"/></rdg>
     <rdg wit="#Kpc"><unclear>bhaga</unclear>vacchā<unclear reason="damage">rī</unclear>ramānasāgantu<unclear reason="damage">bhi</unclear><gap quantity="1" reason="damaged" unit="akṣara"/></rdg>
     <rdg wit="#N">bhagavañ charīramānasāgantubhir</rdg>
     <rdg wit="#H">bhagavac chārīramānasāgantubhir</rdg>
   </app>
   <app loc="29,39">
-    <rdgGrp type="lemma" select="#A #K #H">
+    <rdgGrp type="lemma" select="#A #K #Lu1 #H">
       <lem>vyādhibhir</lem>
       <rdg type="minor" wit="#K">vyādhi<unclear>bhir </unclear></rdg>
       <rdg type="minor" wit="#H">vvyādhibhir</rdg>
     </rdgGrp>
     <rdg wit="#N">vyādhibhi</rdg>
   </app>
-  <app loc="39,46">
-    <rdgGrp type="lemma" select="#A #N #H">
-      <lem subtype="prefix">vividha</lem>
-      <rdg type="minor" wit="#H">vvividha</rdg>
-    </rdgGrp>
-    <rdg wit="#K"><unclear>vi</unclear><gap quantity="1" reason="damage" unit="akṣara"/><lb n="2"/>dha</rdg>
-  </app>
-  <app loc="46,107">
-    <lem subtype="suffix">vedanābhighātopadrutān sanāthān anāthavad viceṣṭamānān vikrośataś</lem>
-    <rdg wit="#A">vedanābhighātopadrutān sanāthān apy anāthavad viceṣṭamānān vikrośataś</rdg>
-    <rdg wit="#K">vedanābhighātopadrutāṃ<unclear> sa</unclear>nāthān anāthavad viceṣṭamānān vikrośa<unclear>ta</unclear></rdg>
-    <rdg wit="#N">vedanā<lb n="2"/>bhighātopadrutān āsanāthān anāthavad viceṣṭamānān vikrośataś</rdg>
-    <rdg wit="#H">vedanābhighātopadrutāṃ sanāthān anā<lb n="3"/>thavad viceṣṭamānān vikrośataś</rdg>
+  <app loc="39,107">
+    <lem>vividhavedanābhighātopadrutān sanāthān anāthavad viceṣṭamānān vikrośataś</lem>
+    <rdg wit="#A">vividhavedanābhighātopadrutān sanāthān apy anāthavad viceṣṭamānān vikrośataś</rdg>
+    <rdg wit="#K"><unclear>vi</unclear><gap quantity="1" reason="damage" unit="akṣara"/><lb n="2"/>dhavedanābhighātopadrutāṃ<unclear> sa</unclear>nāthān anāthavad viceṣṭamānān vikrośa<unclear>ta</unclear></rdg>
+    <rdg wit="#Lu1">vividhavedanābhighāto<unclear cert="medium">padru</unclear>tān sanāthā<unclear cert="low">n apy a</unclear>nāthavad viceṣṭamānān vikrośata</rdg>
+    <rdg wit="#N">vividhavedanā<lb n="2"/>bhighātopadrutān āsanāthān anāthavad viceṣṭamānān vikrośataś</rdg>
+    <rdg wit="#H">vvividhavedanābhighātopadrutāṃ sanāthān anā<lb n="3"/>thavad viceṣṭamānān vikrośataś</rdg>
   </app>
   <app loc="107,109">
     <lem wit="#A #N #H">ca</lem>
     <rdg wit="#K"><gap quantity="2" reason="erased" unit="akṣara"/>ś ca</rdg>
+    <rdg wit="#Lu1">ś<note type="gloss" place="right" xml:lang="sa-Latn">= <unclear cert="medium">ārtanādaṃ kurvataḥ</unclear></note><lb n="5" break="no"/>ca</rdg>
   </app>
   <app loc="109,128">
-    <rdgGrp type="lemma" select="#A #Kac #N">
+    <rdgGrp type="lemma" select="#A #Kac #Lu1 #N">
       <lem>mānavān abhisamīkṣya</lem>
       <rdg type="minor" wit="#Kac">mānavā<unclear>n a</unclear><cb/>bhisamīkṣya</rdg>
     </rdgGrp>
@@ -8051,6 +8065,7 @@
       <rdg type="minor" wit="#K #N #H">pīḍā bhavat</rdg>
     </rdgGrp>
     <rdg wit="#A">pīḍā bhavati</rdg>
+    <rdg wit="#Lu1">pīḍā<gap reason="hole" quantity="1" unit="akṣara"/>bhavat</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.4b" source="alignments/SS.1.1.4b.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -8072,13 +8087,19 @@
 <listApp>
   <app loc="16,31">
     <lem wit="#A #K #H">rogopaśamārtham</lem>
+    <rdg wit="#Lu1">rogopaśamanārtham</rdg>
     <rdg wit="#N">rogopagamārtham</rdg>
+  </app>
+  <app loc="31,40">
+    <lem wit="#A #K #N #H">ātmanaś ca</lem>
+    <rdg wit="#Lu1">ātm<unclear cert="low">ai</unclear></rdg>
   </app>
   <app loc="40,55">
     <rdgGrp type="lemma" select="#A #K #H">
       <lem>prāṇayātrārtham</lem>
       <rdg type="minor" wit="#A">prāṇayātrārthaṃ</rdg>
     </rdgGrp>
+    <rdg wit="#Lu1"/>
     <rdg wit="#N">prāṇayātārtham</rdg>
   </app>
   <app loc="55,64">
@@ -8086,32 +8107,38 @@
       <lem>āyurvedaṃ</lem>
       <rdg type="minor" wit="#H">āyurvvedam</rdg>
     </rdgGrp>
-    <rdg wit="#A">prajāhitahetor āyurvedaṃ</rdg>
-    <rdg wit="#K">āyu</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">prajāhitahetor āyurvedaṃ</rdg>
+      <rdg type="minor" wit="#Lu1"><unclear cert="low"/>prajāhitahetor āyurvedaṃ</rdg>
+    </rdgGrp>
+    <rdg wit="#K">āyuśvedam</rdg>
   </app>
   <app loc="64,71">
-    <rdgGrp type="lemma" select="#N #H">
+    <rdgGrp type="lemma" select="#K #N #H">
       <lem>icchāma</lem>
+      <rdg type="minor" wit="#K">icchāma<cb/></rdg>
       <rdg type="minor" wit="#N">icchāmaḥ</rdg>
       <rdg type="minor" wit="#H">icchāma<lb n="4"/></rdg>
     </rdgGrp>
-    <rdg wit="#A">śrotum icchāma</rdg>
-    <rdg wit="#K">śvedam icchāma<cb/></rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">śrotum icchāma</rdg>
+      <rdg type="minor" wit="#Lu1">śro<lb n="6" break="no"/>tum icchāma</rdg>
+    </rdgGrp>
   </app>
   <app loc="71,84">
-    <lem wit="#K #N #H">upadiśyamānam</lem>
+    <lem wit="#K #Lu1 #N #H">upadiśyamānam</lem>
     <rdg wit="#A">ihopadiśyamānam</rdg>
   </app>
   <app loc="85,95">
-    <lem wit="#A #K #N">atrāyattam</lem>
+    <lem wit="#A #K #Lu1 #N">atrāyattam</lem>
     <rdg wit="#H">attrāya uttam</rdg>
   </app>
   <app loc="95,102">
-    <lem wit="#A #K #N">aihikam</lem>
+    <lem wit="#A #K #Lu1 #N">aihikam</lem>
     <rdg wit="#H">auhikam</rdg>
   </app>
   <app loc="133,146">
-    <lem>upasannāḥ smaḥ</lem>
+    <lem wit="#Lu1">upasannāḥ smaḥ</lem>
     <rdg wit="#A">upapannāḥ smaḥ</rdg>
     <rdgGrp select="#K #N">
       <rdg type="main">upasannā sma</rdg>
@@ -8120,7 +8147,7 @@
     <rdg wit="#H">upasannā smaḥ</rdg>
   </app>
   <app loc="146,158">
-    <lem wit="#A #N #H">śiṣyatveneti</lem>
+    <lem wit="#A #Lu1 #N #H">śiṣyatveneti</lem>
     <rdg wit="#K">śiṣyatve<lb n="3"/></rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.5" source="alignments/SS.1.1.5.xml"><interp type="normalization">
@@ -8142,11 +8169,18 @@
 </interp>
 <listApp>
   <app loc="27,32">
-    <rdgGrp type="lemma" select="#A #K #H">
+    <rdgGrp type="lemma" select="#A #K #Lu1 #H">
       <lem>sarva</lem>
       <rdg type="minor" wit="#H">sarvva</rdg>
     </rdgGrp>
     <rdg wit="#N">sava</rdg>
+  </app>
+  <app loc="32,43">
+    <rdgGrp type="lemma" select="#A #K #N #H">
+      <lem>evāmīmāṃsyā</lem>
+      <rdg type="minor" wit="#H">evāmīmāṃsyā<lb n="5"/></rdg>
+    </rdgGrp>
+    <rdg wit="#Lu1">evāmīmāṃ<unclear cert="medium">śyā</unclear></rdg>
   </app>
   <app loc="43,54">
     <rdgGrp type="lemma" select="#A #Kpc #N #H">
@@ -8154,9 +8188,10 @@
       <rdg type="minor" wit="#N">a<lb n="3"/>dhyāpyāś ca</rdg>
     </rdgGrp>
     <rdg wit="#Kac">apyāś ca</rdg>
+    <rdg wit="#Lu1">dhyāpyāś ca</rdg>
   </app>
   <app loc="54,62">
-    <rdgGrp type="lemma" select="#A #K #N">
+    <rdgGrp type="lemma" select="#A #K #Lu1 #N">
       <lem>bhavanto</lem>
       <rdg type="minor" wit="#K">bhavaṃto</rdg>
     </rdgGrp>
@@ -8186,16 +8221,21 @@
       <rdg type="minor" wit="#K">khalv ā<cb/>yurvedo</rdg>
       <rdg type="minor" wit="#H">khalv āyurvvedo</rdg>
     </rdgGrp>
-    <rdg wit="#A">khalv āyurvedaṃ</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">khalv āyurvedaṃ</rdg>
+      <rdg type="minor" wit="#Lu1">khalv āyurvedam</rdg>
+    </rdgGrp>
   </app>
   <app loc="16,20">
     <lem wit="#K #N #H">nāma</lem>
     <rdg wit="#A">nāmo</rdg>
+    <rdg wit="#Lu1">aṣṭāṃ</rdg>
   </app>
   <app loc="20,30">
     <lem wit="#H">yad upāṅgam</lem>
     <rdg wit="#A">pāṅgam</rdg>
     <rdg wit="#K">yam upāṅgam</rdg>
+    <rdg wit="#Lu1">gam upāṃgam</rdg>
     <rdg wit="#N">yad upāgam</rdg>
   </app>
   <app loc="30,48">
@@ -8203,14 +8243,14 @@
       <lem>atharvavedasyoktam</lem>
       <rdg type="minor" wit="#H">atharvvavedasyoktam</rdg>
     </rdgGrp>
-    <rdg wit="#A">atharvavedasyā</rdg>
+    <rdg wit="#A #Lu1">atharvavedasyā</rdg>
   </app>
   <app loc="48,62">
     <lem wit="#K #N #H">anutpādyaiva ca</lem>
-    <rdg wit="#A">nutpādyaiva</rdg>
+    <rdg wit="#A #Lu1">nutpādyaiva</rdg>
   </app>
   <app loc="68,85">
-    <lem wit="#A #Kpc #N #H">ślokaśatasahasram</lem>
+    <lem wit="#A #Kpc #Lu1 #N #H">ślokaśatasahasram</lem>
     <rdg wit="#Kac">ślokasahasram</rdg>
   </app>
   <app loc="119,141">
@@ -8218,14 +8258,17 @@
       <lem>alpāyuṣkālpamedhastvañ</lem>
       <rdg type="minor" wit="#K">a<cb/>lpāyuṣkālpamedhastvañ</rdg>
     </rdgGrp>
-    <rdg wit="#A">tato 'lpāyuṣṭvam alpamedhastvaṃ</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">tato 'lpāyuṣṭvam alpamedhastvaṃ</rdg>
+      <rdg type="minor" wit="#Lu1">tato 'lpāyuṣṭvam alpamedha<unclear cert="medium">stvaṃ</unclear></rdg>
+    </rdgGrp>
   </app>
   <app loc="141,148">
-    <lem wit="#A #K #N">cālokya</lem>
+    <lem wit="#A #K #Lu1 #N">cālokya</lem>
     <rdg wit="#H">ca alokya</rdg>
   </app>
   <app loc="167,177">
-    <lem wit="#A #N #H">praṇītavān</lem>
+    <lem wit="#A #Lu1 #N #H">praṇītavān</lem>
     <rdg wit="#K">praṇītavān tad yathā</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.7" source="alignments/SS.1.1.7.xml"><interp type="normalization">
@@ -8247,23 +8290,29 @@
 </interp>
 <listApp>
   <app loc="0,8">
-    <lem wit="#A #N #H"> tad yathā</lem>
+    <lem wit="#A #Lu1 #N #H"> tad yathā</lem>
     <rdg wit="#K"/>
   </app>
   <app loc="22,33">
-    <lem wit="#A #N #H">kāyacikitsā</lem>
+    <lem wit="#A #Lu1 #N #H">kāyacikitsā</lem>
     <rdg wit="#K">kā<gap quantity="1" reason="damaged" unit="akṣara"/><lb n="4"/>cikitsā</rdg>
   </app>
   <app loc="57,69">
-    <lem wit="#A #K #N">agadatantraṃ</lem>
+    <rdgGrp type="lemma" select="#A #K #Lu1 #N">
+      <lem>agadatantraṃ</lem>
+      <rdg type="minor" wit="#Lu1">agadataṃtraṃ</rdg>
+    </rdgGrp>
     <rdg wit="#H">agadatantra</rdg>
   </app>
   <app loc="84,101">
-    <lem wit="#A #N #H">vājīkaraṇatantram</lem>
+    <rdgGrp type="lemma" select="#A #Lu1 #N #H">
+      <lem>vājīkaraṇatantram</lem>
+      <rdg type="minor" wit="#Lu1">vājīkaraṇataṃtra<lb n="10" break="no"/>m</rdg>
+    </rdgGrp>
     <rdg wit="#K"><unclear>vyā</unclear>jīkaraṇatantram</rdg>
   </app>
   <app loc="101,104">
-    <lem wit="#A #N #H">iti</lem>
+    <lem wit="#A #Lu1 #N #H">iti</lem>
     <rdg wit="#K">iti | <gap quantity="2" reason="damaged" unit="akṣara"/></rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.8.1" source="alignments/SS.1.1.8.1.xml"><interp type="normalization">
@@ -8285,15 +8334,17 @@
 </interp>
 <listApp>
   <app loc="0,7">
-    <lem wit="#A #N #H"> athāsya</lem>
+    <lem wit="#A #Lu1 #N #H"> athāsya</lem>
     <rdg wit="#K">sya</rdg>
   </app>
-  <app loc="7,18">
+  <app loc="7,32">
     <rdgGrp type="lemma" select="#K #N #H">
-      <lem subtype="prefix">pratyekāṅga</lem>
-      <rdg type="minor" wit="#N">pra<lb n="4"/>ty<unclear reason="damaged">e</unclear>kāṅga</rdg>
+      <lem>pratyekāṅgalakṣaṇasamāsaḥ</lem>
+      <rdg type="minor" wit="#K #H">pratyekāṅgalakṣaṇasamāsas</rdg>
+      <rdg type="minor" wit="#N">pra<lb n="4"/>ty<unclear reason="damaged">e</unclear>kāṅgalakṣaṇasamāsas</rdg>
     </rdgGrp>
-    <rdg wit="#A">pratyaṅga</rdg>
+    <rdg wit="#A">pratyaṅgalakṣaṇasamāsaḥ</rdg>
+    <rdg wit="#Lu1">pratyaṃgalakṣaṇasamāso</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.8.1a" source="alignments/SS.1.1.8.1a.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -8313,6 +8364,10 @@
   </desc>
 </interp>
 <listApp>
+  <app loc="0,5">
+    <lem wit="#A #K #N #H"> tatra</lem>
+    <rdg wit="#Lu1"/>
+  </app>
   <app loc="5,11">
     <rdgGrp type="lemma" select="#A #H">
       <lem>śalyan</lem>
@@ -8322,41 +8377,42 @@
       <rdg type="main">śaṃlyan</rdg>
       <rdg type="minor" wit="#K">śa<unclear ana="Seems to be a spurious dot by its position and smaller size.">ṃ</unclear>lyan</rdg>
     </rdgGrp>
+    <rdg wit="#Lu1">‡</rdg>
   </app>
-  <app loc="38,47">
-    <lem wit="#K #N" subtype="infix">pāṃsuloha</lem>
-    <rdg wit="#A">pāṃśuloha</rdg>
-    <rdg wit="#H">pāṃśu</rdg>
+  <app loc="11,15">
+    <lem wit="#A #K #N #H">nāma</lem>
+    <rdg wit="#Lu1">
+      <gap reason="faded" quantity="3" unit="akṣara"/>
+    </rdg>
   </app>
-  <app loc="60,65">
-    <lem wit="#A #K #H" subtype="infix">nakha</lem>
-    <rdg wit="#N">na</rdg>
-  </app>
-  <app loc="65,74">
-    <lem wit="#A #K #N" subtype="infix">pūyāsrāva</lem>
-    <rdg wit="#H">pūyāśrāva</rdg>
-  </app>
-  <app loc="74,94">
-    <rdgGrp type="lemma" select="#A #K #H">
-      <lem subtype="infix">duṣṭavraṇāntargarbha</lem>
-      <rdg type="minor" wit="#K"><unclear>du</unclear><cb/>ṣṭavraṇāntargarbha</rdg>
+  <app loc="15,112">
+    <rdgGrp type="lemma" select="#K">
+      <lem>vividhatṛṇakāṣṭhapāṣāṇapāṃsulohaloṣṭāsthibālanakhapūyāsrāvaduṣṭavraṇāntargarbhaśalyoddharaṇārthaṃ</lem>
+      <rdg type="minor" wit="#K">vividhatṛṇakāṣṭhapāṣāṇapāṃsulohaloṣṭāsthibālanakhapūyāsrāva<unclear>du</unclear><cb/>ṣṭavraṇāntargarbhaśal<unclear ana="mātrā of o is unclear.">yo</unclear>ddharaṇārthaṃ</rdg>
     </rdgGrp>
-    <rdg wit="#N"><unclear reason="damaged">du</unclear><gap quantity="2" reason="damaged" unit="akṣara"/><unclear>ṇā</unclear>n<gap quantity="1" reason="damaged" unit="akṣara"/>rgarbha</rdg>
+    <rdg wit="#A">vividhatṛṇakāṣṭhapāṣāṇapāṃśulohaloṣṭāsthibālanakhapūyāsrāvaduṣṭavraṇāntargarbhaśalyoddharaṇārthaṃ</rdg>
+    <rdg wit="#Lu1">vividhatṛṇakāṣṭhapāṣāṇapāṃśulohaloṣṭāsthibālanakha<gap reason="faded" quantity="4" unit="akṣara"/> <lb n="11"/>śalyoddharaṇārthaṃ</rdg>
+    <rdg wit="#N">vividhatṛṇakāṣṭhapāṣāṇapāṃsulohalo<unclear reason="illegible">ṣṭā</unclear>sthibālanapūyāsrāva<unclear reason="damaged">du</unclear><gap quantity="2" reason="damaged" unit="akṣara"/><unclear>ṇā</unclear>n<gap quantity="1" reason="damaged" unit="akṣara"/>rgarbhaśalyoddharaṇārthaṃ</rdg>
+    <rdg wit="#H">vividhatṛṇakāṣṭhapāṣāṇapāṃśuloṣṭāsthibālanakhapūyāśrāvaduṣṭavraṇāntargarbhaśalyo<lb n="1"/>ddharaṇārthaṃ</rdg>
   </app>
-  <app loc="132,142">
-    <lem wit="#K #N #H" subtype="infix">praṇidhāna</lem>
-    <rdg wit="#A">praṇidhānavraṇa</rdg>
+  <app loc="112,158">
+    <lem wit="#K #N #H">yantraśastrakṣārāgnipraṇidhānaviniścayārthañ ca</lem>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">yantraśastrakṣārāgnipraṇidhānavraṇaviniścayārthaṃ ca </rdg>
+      <rdg type="minor" wit="#A">yantraśastrakṣārāgnipraṇidhānavraṇaviniścayārthaṃ ca (1)</rdg>
+      <rdg type="minor" wit="#Lu1">yantraśastrakṣārāgni<unclear cert="medium">praṇidhāna</unclear>vraṇaviniścayārthaṃ ca</rdg>
+    </rdgGrp>
   </app>
   <app loc="158,174">
     <rdgGrp type="lemma" select="#K #N #H">
       <lem>ṣaṣṭyābhidhānair</lem>
       <rdg type="minor" wit="#K">ṣaṣṭyābhidh<unclear reason="damaged">ā</unclear><lb n="5"/>nair</rdg>
     </rdgGrp>
-    <rdg wit="#A"/>
+    <rdg wit="#A #Lu1"/>
   </app>
   <app loc="174,177">
     <lem wit="#K #N #H">iti</lem>
-    <rdg wit="#A"/>
+    <rdg wit="#A #Lu1"/>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.8.2" source="alignments/SS.1.1.8.2.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -8378,35 +8434,51 @@
 <listApp>
   <app loc="0,14">
     <lem wit="#K #N #H"> śālākyatantran</lem>
-    <rdg wit="#A">śālākyaṃ</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">śālākyaṃ</rdg>
+      <rdg type="minor" wit="#Lu1">
+        <unclear reason="red-smear" cert="medium">śālākyaṃ</unclear>
+      </rdg>
+    </rdgGrp>
   </app>
-  <app loc="24,29">
-    <lem wit="#A #K #N" subtype="infix">jatru</lem>
-    <rdg wit="#H">jātru</rdg>
+  <app loc="14,36">
+    <rdgGrp type="lemma" select="#A #K #Lu1 #N">
+      <lem>nāmorddhvajatrugatānāṃ</lem>
+      <rdg type="minor" wit="#A #K #N">nāmordhvajatrugatānāṃ</rdg>
+      <rdg type="minor" wit="#Lu1">nām<unclear cert="low">ordhva</unclear>jatrugatānāṃ</rdg>
+    </rdgGrp>
+    <rdg wit="#H">nāmordhvajātrugatānāṃ</rdg>
   </app>
   <app loc="36,45">
     <lem wit="#K #H">vikārāṇāṃ</lem>
     <rdg wit="#A"/>
+    <rdg wit="#Lu1">rogāṇāṃ</rdg>
     <rdg wit="#N">vikārāṇā</rdg>
   </app>
-  <app loc="72,83">
+  <app loc="45,83">
     <rdgGrp type="lemma" select="#A #H">
-      <lem subtype="suffix">saṃśritānāṃ</lem>
-      <rdg type="minor" wit="#H">saṃśritānāṃ<lb n="2"/></rdg>
+      <lem>śravaṇanayanavadanaghrāṇādisaṃśritānāṃ</lem>
+      <rdg type="minor" wit="#H">śravaṇanayana <note place="top-margin">vadana</note> vadanaghrāṇādisaṃśritānāṃ<lb n="2"/></rdg>
     </rdgGrp>
-    <rdg wit="#K">sa<unclear ana="Only a little of the anusvāra is visible">ṃ</unclear><cb/><gap quantity="1" reason="damaged" unit="akṣara"/><!-- missing ṃ--><unclear ana="Letter th is not visible due to damaged manuscript.">sthi</unclear>tānāṃ</rdg>
-    <rdg wit="#N">saṃśritānā</rdg>
+    <rdg wit="#K">śravaṇanayanavadanaghrāṇādisa<unclear ana="Only a little of the anusvāra is visible">ṃ</unclear><cb/><gap quantity="1" reason="damaged" unit="akṣara"/><!-- missing ṃ--><unclear ana="Letter th is not visible due to damaged manuscript.">sthi</unclear>tānāṃ</rdg>
+    <rdg wit="#Lu1">śravaṇanayanava<lb n="12" break="no"/>danaghrāṇādisaṃśritā</rdg>
+    <rdg wit="#N">śravaṇanayanavadanaghrāṇādisaṃśritānā</rdg>
   </app>
   <app loc="83,92">
     <lem wit="#K #N #H">vikārāṇām</lem>
     <rdg wit="#A">vyādhīnām</rdg>
+    <rdg wit="#Lu1">nām</rdg>
   </app>
   <app loc="92,110">
     <rdgGrp type="lemma" select="#K #N #H">
       <lem>upaśamakaraṇārtham</lem>
       <rdg type="minor" wit="#K #H">upaśamakaraṇārthaṃ</rdg>
     </rdgGrp>
-    <rdg wit="#A">upaśamanārtham (2)</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">upaśamanārtham </rdg>
+      <rdg type="minor" wit="#A">upaśamanārtham (2)</rdg>
+      <rdg type="minor" wit="#Lu1">upaśamanārthaṃ</rdg>
+    </rdgGrp>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.8.3" source="alignments/SS.1.1.8.3.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -8431,7 +8503,19 @@
       <lem> kāyacikītsā</lem>
       <rdg type="minor" wit="#N">kā<lb n="5"/>yacikītsā</rdg>
     </rdgGrp>
-    <rdg wit="#A">kāyacikitsā</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">kāyacikitsā</rdg>
+      <rdg type="minor" wit="#Lu1">kāya<unclear reason="faded" cert="medium">cikitsā</unclear></rdg>
+    </rdgGrp>
+  </app>
+  <app loc="11,15">
+    <rdgGrp type="lemma" select="#A #K #N #H">
+      <lem>nāma</lem>
+      <rdg type="minor" wit="#K">
+        <span facs="#kayacikitsanama">nāma</span>
+      </rdg>
+    </rdgGrp>
+    <rdg wit="#Lu1"/>
   </app>
   <app loc="15,37">
     <rdgGrp type="lemma" select="#H">
@@ -8441,37 +8525,38 @@
     <rdg wit="#A">sarvāṅgasaṃśritānāṃ</rdg>
     <rdg wit="#Kac #N">sarvaśarīrāvasthitānāñ ca</rdg>
     <rdg wit="#Kpc">sarvaśarīrāvasthitā</rdg>
+    <rdg wit="#Lu1"><gap reason="faded" quantity="1" unit="akṣara" cert="low"/> sarvāṃgasaṃśritānāṃ</rdg>
   </app>
   <app loc="37,46">
-    <rdgGrp type="lemma" select="#A #Kac #N #H">
+    <rdgGrp type="lemma" select="#A #Kac #Lu1 #N #H">
       <lem>vyādhīnām</lem>
-      <rdg type="minor" wit="#A">vyādhīnāṃ</rdg>
+      <rdg type="minor" wit="#A #Lu1">vyādhīnāṃ</rdg>
     </rdgGrp>
     <rdg wit="#Kpc">dhīnām</rdg>
   </app>
   <app loc="46,64">
     <lem wit="#K #N #H">upaśamakaraṇārthaṃ</lem>
-    <rdg wit="#A"/>
+    <rdg wit="#A #Lu1"/>
   </app>
-  <app loc="69,79">
-    <lem wit="#K #N #H" subtype="infix">śophagulma</lem>
-    <rdg wit="#A"/>
-  </app>
-  <app loc="84,101">
-    <lem wit="#K #N #H" subtype="infix">pittonmādāpasmāra</lem>
-    <rdg wit="#A">pittaśoṣonmādāpasmārakuṣṭha</rdg>
-  </app>
-  <app loc="101,119">
-    <lem wit="#K" subtype="suffix">pramehātisārādīnāñ</lem>
-    <rdg wit="#A">mehātisārādīnām</rdg>
+  <app loc="64,119">
+    <rdgGrp type="lemma" select="#K">
+      <lem>jvaraśophagulmaraktapittonmādāpasmārapramehātisārādīnāñ</lem>
+      <rdg type="minor" wit="#K">jva<cb/>raśophagulmaraktapittonmādāpasmārapramehātisārādīnāñ</rdg>
+    </rdgGrp>
+    <rdg wit="#A">jvararaktapittaśoṣonmādāpasmārakuṣṭhamehātisārādīnām</rdg>
+    <rdg wit="#Lu1"><unclear reason="ink-blot" cert="low">jva</unclear>rātīsāraraktapittaśoṣonmādaku<pb n="pdf2" facs="MS%20Lucknow%20CSU%2035114%201-6.pdf#page=2"/><lb n="1" break="no"/>ṣṭhamehādīnām</rdg>
     <rdgGrp select="#N #H">
-      <rdg type="main">pramehātīsārādīnāñ</rdg>
-      <rdg type="minor" wit="#H">pramehātīsārā<lb n="3"/>dīnāñ</rdg>
+      <rdg type="main">jvaraśophagulmaraktapittonmādāpasmārapramehātīsārādīnāñ</rdg>
+      <rdg type="minor" wit="#H">jvaraśophagulmaraktapittonmādāpasmārapramehātīsārā<lb n="3"/>dīnāñ</rdg>
     </rdgGrp>
   </app>
   <app loc="119,121">
     <lem wit="#K #N #H">ca</lem>
-    <rdg wit="#A">upaśamanārtham (3)</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">upaśamanārtham </rdg>
+      <rdg type="minor" wit="#A">upaśamanārtham (3)</rdg>
+      <rdg type="minor" wit="#Lu1">upaśamanārthaṃ</rdg>
+    </rdgGrp>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.8.4" source="alignments/SS.1.1.8.4.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -8491,34 +8576,26 @@
   </desc>
 </interp>
 <listApp>
-  <app loc="14,18">
-    <lem wit="#K" subtype="prefix">deva</lem>
-    <rdg wit="#A">devāsura</rdg>
-    <rdg wit="#N">devadīnava</rdg>
-    <rdg wit="#H">devadānava</rdg>
+  <app loc="10,14">
+    <lem wit="#A #K #N #H">nāma</lem>
+    <rdg wit="#Lu1"/>
   </app>
-  <app loc="18,27">
-    <rdgGrp type="lemma" select="#A #N #H">
-      <lem subtype="infix">gandharva</lem>
-      <rdg type="minor" wit="#H">gandharvva</rdg>
+  <app loc="14,80">
+    <lem>devagandharvayakṣarākṣasapitṛpiśācavināyakanāgagrahopasṛṣṭacetasāṃ</lem>
+    <rdg wit="#A">devāsuragandharvayakṣarakṣaḥpitṛpiśācanāgagrahādyupasṛṣṭacetasāṃ</rdg>
+    <rdg wit="#K">deva<metamark function="kākapāda" place="below">✗</metamark>gandhar<unclear ana="va is not fully visible due to damaged manuscript.">va</unclear><gap quantity="2" reason="damaged" unit="akṣara"/><!-- missing ya--><lb n="6"/>kṣarākṣasapitṛpiśācavināyakanāgagrahopasṛṣṭacetasāṃ</rdg>
+    <rdg wit="#Lu1">devāsuragaṃdharvayakṣa<unclear cert="medium">rakṣā</unclear>pitṛpiśācanāgagrahādyupasṛṣṭacetasāṃ</rdg>
+    <rdg wit="#N">devadīnavagandharvayakṣarākṣasapitṛpiśācavināyakanāgagrahopasṛṣṭacetasāṃ</rdg>
+    <rdg wit="#H">devadānavagandharvvayakṣarākṣasapitṛpiśācavināyakanāgagrahopasṛṣṭacetasāṃ</rdg>
+  </app>
+  <app loc="80,120">
+    <rdgGrp type="lemma" select="#A #K #N #H">
+      <lem>śāntikarmabaliharaṇādigrahopaśamanārthaṃ</lem>
+      <rdg type="minor" wit="#A">śāntikarmabaliharaṇādigrahopaśamanārtham (4)</rdg>
+      <rdg type="minor" wit="#K">śāntikarmabaliharaṇādigra<cb/>hopaśamanārthaṃ</rdg>
+      <rdg type="minor" wit="#N">śāntikarmabaliharaṇādigrahopaśamanārtham</rdg>
     </rdgGrp>
-    <rdg wit="#K"><metamark function="kākapāda" place="below">✗</metamark>gandhar<unclear ana="va is not fully visible due to damaged manuscript.">va</unclear><gap quantity="1" reason="damaged" unit="akṣara"/></rdg>
-  </app>
-  <app loc="27,32">
-    <lem wit="#A #N #H" subtype="infix">yakṣa</lem>
-    <rdg wit="#K"><gap quantity="2" reason="damaged" unit="akṣara"/><!-- missing ya--><lb n="6"/>kṣa</rdg>
-  </app>
-  <app loc="32,39">
-    <lem wit="#K #N #H" subtype="infix">rākṣasa</lem>
-    <rdg wit="#A">rakṣaḥ</rdg>
-  </app>
-  <app loc="49,57">
-    <lem wit="#K #N #H" subtype="infix">vināyaka</lem>
-    <rdg wit="#A"/>
-  </app>
-  <app loc="61,73">
-    <lem wit="#K #N #H" subtype="infix">grahopasṛṣṭa</lem>
-    <rdg wit="#A">grahādyupasṛṣṭa</rdg>
+    <rdg wit="#Lu1">śāṃtika<lb n="2" break="no"/>rmavaliharaṇādigrahopaśamanārthaṃ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.8.5" source="alignments/SS.1.1.8.5.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -8538,21 +8615,34 @@
   </desc>
 </interp>
 <listApp>
-  <app loc="18,31">
-    <lem wit="#A #K #N" subtype="prefix">kumārabharaṇa</lem>
-    <rdg wit="#H">kumārābharaṇa</rdg>
+  <app loc="14,18">
+    <lem wit="#A #K #N #H">nāma</lem>
+    <rdg wit="#Lu1"/>
   </app>
-  <app loc="77,90">
-    <lem wit="#K #N #H" subtype="suffix">samutthitānāñ</lem>
-    <rdg wit="#A">samutthānāṃ</rdg>
-  </app>
-  <app loc="108,119">
-    <rdgGrp type="lemma" select="#K #H">
-      <lem subtype="suffix">karaṇārtham</lem>
-      <rdg type="minor" wit="#K #H">karaṇārthaṃ</rdg>
+  <app loc="18,61">
+    <rdgGrp type="lemma" select="#A #K #Lu1 #N">
+      <lem>kumārabharaṇadhātrīkṣīradoṣasaṃśodhanārthaṃ</lem>
+      <rdg type="minor" wit="#K">kumārabharaṇadhātrīkṣīradoṣasaṃśodhanārthaṃ<metamark ana="unusual mark."/></rdg>
+      <rdg type="minor" wit="#N">kumārabharaṇadhātrīkṣīrado<lb n="6"/>ṣasaṃśodhanārtham</rdg>
     </rdgGrp>
-    <rdg wit="#A">nārtham (5)</rdg>
-    <rdg wit="#N">karaṇārthaḥ</rdg>
+    <rdg wit="#H">kumārābharaṇadhātrīkṣīradoṣasaṃśodhanārthaṃ</rdg>
+  </app>
+  <app loc="61,92">
+    <lem wit="#K #N #H">duṣṭastanyagrahasamutthitānāñ ca</lem>
+    <rdg wit="#A">duṣṭastanyagrahasamutthānāṃ ca</rdg>
+    <rdg wit="#Lu1">duṣṭastanyasamutthā<lb n="3" break="no"/>nāṃ ca</rdg>
+  </app>
+  <app loc="101,119">
+    <rdgGrp type="lemma" select="#K #H">
+      <lem>upaśamakaraṇārtham</lem>
+      <rdg type="minor" wit="#K #H">upaśamakaraṇārthaṃ</rdg>
+    </rdgGrp>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">upaśamanārtham </rdg>
+      <rdg type="minor" wit="#A">upaśamanārtham (5)</rdg>
+      <rdg type="minor" wit="#Lu1">upaśamanārthaṃ</rdg>
+    </rdgGrp>
+    <rdg wit="#N">upaśamakaraṇārthaḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.8.6" source="alignments/SS.1.1.8.6.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -8572,31 +8662,32 @@
   </desc>
 </interp>
 <listApp>
-  <app loc="21,25">
-    <lem wit="#K" subtype="infix">kīṭa</lem>
-    <rdg wit="#A">kīṭalūtāmūṣakādi</rdg>
-    <rdg wit="#N">kīṭalūtādaṣṭasarī</rdg>
-    <rdg wit="#H">kīṭalūtādaṣṭa</rdg>
+  <app loc="12,16">
+    <lem wit="#A #K #N #H">nāma</lem>
+    <rdg wit="#Lu1"/>
   </app>
-  <app loc="25,30">
-    <rdgGrp type="lemma" select="#A #K">
-      <lem subtype="infix">daṣṭa</lem>
-      <rdg type="minor" wit="#K"><!--metamark function="cancellation of ṭā">✗</metamark-->daṣṭa</rdg>
+  <app loc="16,47">
+    <rdgGrp type="lemma" select="#K">
+      <lem>sarpakīṭadaṣṭaviṣavyañjanārthaṃ</lem>
+      <rdg type="minor" wit="#K">sarpakīṭa<!--metamark function="cancellation of ṭā">✗</metamark-->daṣṭaviṣavyañjanārthaṃ</rdg>
     </rdgGrp>
-    <rdg wit="#N">sṛpa</rdg>
-    <rdg wit="#H">sarīsṛ<lb n="5"/>pa</rdg>
+    <rdg wit="#A">sarpakīṭalūtāmūṣakādidaṣṭaviṣavyañjanārthaṃ</rdg>
+    <rdg wit="#Lu1">sarpakīṭalūtā<unclear cert="medium">duṣṭa</unclear>viṣavyaṃjanārthaṃ</rdg>
+    <rdg wit="#N">sarpakīṭalūtādaṣṭasarīsṛpaviṣavyañjanārtha</rdg>
+    <rdg wit="#H">sarppakīṭalūtādaṣṭasarīsṛ<lb n="5"/>paviṣavyañjanārtham</rdg>
   </app>
-  <app loc="34,47">
-    <rdgGrp type="lemma" select="#A #K #H">
-      <lem subtype="suffix">vyañjanārthaṃ</lem>
-      <rdg type="minor" wit="#H">vyañjanārtham</rdg>
+  <app loc="47,75">
+    <lem wit="#N #H">vividhaviṣavegopaśamanārthañ</lem>
+    <rdg wit="#A">vividhaviṣasaṃyogopaśamanārthaṃ</rdg>
+    <rdg wit="#K">vividhaviṣave<unclear>go</unclear><gap quantity="1" reason="damaged" unit="akṣara"/><!-- missing pa--> <lb n="7"/>śamanārthañ</rdg>
+    <rdg wit="#Lu1">vividhasaṃyogopaśamanārthaṃ</rdg>
+  </app>
+  <app loc="75,77">
+    <rdgGrp type="lemma" select="#A #K #N #H">
+      <lem>ca</lem>
+      <rdg type="minor" wit="#A">ca (6)</rdg>
     </rdgGrp>
-    <rdg wit="#N">vyañjanārtha</rdg>
-  </app>
-  <app loc="58,75">
-    <lem wit="#N #H" subtype="suffix">vegopaśamanārthañ</lem>
-    <rdg wit="#A">saṃyogopaśamanārthaṃ</rdg>
-    <rdg wit="#K">ve<unclear>go</unclear><gap quantity="1" reason="damaged" unit="akṣara"/><!-- missing pa--> <lb n="7"/>śamanārthañ</rdg>
+    <rdg wit="#Lu1"/>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.8.7" source="alignments/SS.1.1.8.7.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -8616,29 +8707,20 @@
   </desc>
 </interp>
 <listApp>
+  <app loc="15,19">
+    <lem wit="#A #K #N #H">nāma</lem>
+    <rdg wit="#Lu1"/>
+  </app>
   <app loc="19,33">
-    <lem wit="#A #H">vayaḥsthāpanam</lem>
-    <rdg wit="#K">va<gap quantity="9" reason="damaged" unit="akṣara"/></rdg>
+    <lem wit="#A #Lu1 #H">vayaḥsthāpanam</lem>
+    <rdg wit="#K">va</rdg>
     <rdg wit="#N">vayasthāpanam</rdg>
   </app>
-  <app loc="33,49">
-    <lem wit="#N #H">āyurmedhākaraṇaṃ</lem>
-    <rdg wit="#A">āyurmedhābalakaraṃ</rdg>
-    <rdg wit="#K">
-      <gap quantity="3" reason="damaged" unit="akṣara"/>
-    </rdg>
-  </app>
-  <app loc="49,62">
-    <lem wit="#N #H" subtype="prefix">vyādhyupaśama</lem>
-    <rdg wit="#A">rogāpaharaṇa</rdg>
-    <rdg wit="#K"><gap quantity="1" reason="damaged" unit="akṣara"/>paśama</rdg>
-  </app>
-  <app loc="62,73">
-    <rdgGrp type="lemma" select="#K #N #H">
-      <lem subtype="suffix">karaṇārthañ</lem>
-      <rdg type="minor" wit="#K">karaṇārtha<cb/>ñ</rdg>
-    </rdgGrp>
-    <rdg wit="#A">samarthaṃ</rdg>
+  <app loc="33,73">
+    <lem wit="#N #H">āyurmedhākaraṇaṃ vyādhyupaśamakaraṇārthañ</lem>
+    <rdg wit="#A #Lu1pc">āyurmedhābalakaraṃ rogāpaharaṇasamarthaṃ</rdg>
+    <rdg wit="#K"><gap quantity="11" reason="damaged" unit="akṣara"/>paśamakaraṇārtha<cb/>ñ</rdg>
+    <rdg wit="#Lu1ac">āyurmedhākaraṃ rogāpaharaṇasamarthaṃ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.8.8" source="alignments/SS.1.1.8.8.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -8658,21 +8740,35 @@
   </desc>
 </interp>
 <listApp>
-  <app loc="0,4">
-    <lem wit="#A #Kac #N #H" subtype="prefix"> vājī</lem>
-    <rdg wit="#Kpc">vyājī</rdg>
-  </app>
-  <app loc="17,27">
-    <lem wit="#K #N #H" subtype="prefix">nāma svalpa</lem>
-    <rdg wit="#A">nāmālpa</rdg>
-  </app>
-  <app loc="51,63">
-    <rdgGrp type="lemma" select="#K #N">
-      <lem subtype="prefix">śukrāpyāyana</lem>
-      <rdg type="minor" wit="#N">śukrāpyāya<lb n="7"/>na</rdg>
+  <app loc="0,17">
+    <rdgGrp type="lemma" select="#A #Kac #Lu1 #N #H">
+      <lem> vājīkaraṇatantran</lem>
+      <rdg type="minor" wit="#A">vājīkaraṇatantraṃ</rdg>
+      <rdg type="minor" wit="#Lu1">vājī<lb n="5" break="no"/>karaṇataṃtram</rdg>
     </rdgGrp>
-    <rdg wit="#A">āpyāyana</rdg>
-    <rdg wit="#H">śukrāpy āyatana</rdg>
+    <rdg wit="#Kpc">vyājīkaraṇatantran</rdg>
+  </app>
+  <app loc="17,21">
+    <lem wit="#K #N #H">nāma</lem>
+    <rdg wit="#A">nāmā</rdg>
+    <rdg wit="#Lu1"/>
+  </app>
+  <app loc="21,51">
+    <rdgGrp type="lemma" select="#K #N #H">
+      <lem>svalpaduṣṭakṣīṇaviśuṣkaretasāṃ</lem>
+      <rdg type="minor" wit="#H">svalpaduṣṭakṣī<pb ana="dscn2978 fol 002.jpg upper" facs="4" n="2v"/><lb n="1"/>ṇaviśuṣkaretasāṃ</rdg>
+    </rdgGrp>
+    <rdg wit="#A">lpaduṣṭakṣīṇaviśuṣkaretasām</rdg>
+    <rdg wit="#Lu1">alpaduṣṭaviśuṣkakṣīṇaretasām</rdg>
+  </app>
+  <app loc="51,90">
+    <rdgGrp type="lemma" select="#K #N">
+      <lem>śukrāpyāyanaprasādopacayajanananimittaṃ</lem>
+      <rdg type="minor" wit="#N">śukrāpyāya<lb n="7"/>naprasādopacayajanananimittaṃ</rdg>
+    </rdgGrp>
+    <rdg wit="#A">āpyāyanaprasādopacayajanananimittaṃ</rdg>
+    <rdg wit="#Lu1">āpyāyana<note type="gloss" place="right" xml:lang="sa-Latn"><unclear cert="low">narāṇām … dhūpaśama … paṃca</unclear> 4</note><lb n="6" break="no"/>prasādopacayajananānimittaṃ</rdg>
+    <rdg wit="#H">śukrāpy āyatanaprasādopacayajanananimittaṃ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.9" source="alignments/SS.1.1.9.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -8693,21 +8789,21 @@
 </interp>
 <listApp>
   <app loc="38,47">
-    <rdgGrp type="lemma" select="#A #N #H">
+    <rdgGrp type="lemma" select="#A #Lu1 #N #H">
       <lem>kasmai kiṃ</lem>
-      <rdg type="minor" wit="#A #N #H">kasmai kim</rdg>
+      <rdg type="minor" wit="#A #Lu1 #N #H">kasmai kim</rdg>
     </rdgGrp>
     <rdg wit="#K">kasmai ki</rdg>
   </app>
   <app loc="47,56">
     <lem wit="#N #H">varṇyatām</lem>
-    <rdg wit="#A">ucyatām</rdg>
+    <rdg wit="#A #Lu1">ucyatām</rdg>
     <rdg wit="#K">
       <gap quantity="3" reason="damaged" unit="char"/>
     </rdg>
   </app>
   <app loc="56,59">
-    <lem wit="#A #N #H">iti</lem>
+    <lem wit="#A #Lu1 #N #H">iti</lem>
     <rdg wit="#K">
       <gap quantity="3" reason="damaged" unit="char"/>
     </rdg>
@@ -8731,16 +8827,17 @@
 </interp>
 <listApp>
   <app loc="0,6">
-    <rdgGrp type="lemma" select="#A #N #H">
+    <rdgGrp type="lemma" select="#A #Lu1 #N #H">
       <lem> ta ūcur</lem>
       <rdg type="minor" wit="#A #N">ta ūcuḥ</rdg>
+      <rdg type="minor" wit="#Lu1">ta ū<lb n="7" break="no"/>cur</rdg>
     </rdgGrp>
     <rdg wit="#K">
       <damage n="29" type="char"/>
     </rdg>
   </app>
   <app loc="6,13">
-    <lem wit="#A #N #H">asmākaṃ</lem>
+    <lem wit="#A #Lu1 #N #H">asmākaṃ</lem>
     <rdg wit="#K"/>
   </app>
   <app loc="13,33">
@@ -8748,7 +8845,10 @@
       <lem>sarvam eva śalyajñānam</lem>
       <rdg type="minor" wit="#H">sa<lb n="2"/>rvvam eva śalyajñānam</rdg>
     </rdgGrp>
-    <rdg wit="#A">sarveṣām eva śalyajñānaṃ</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">sarveṣām eva śalyajñānaṃ</rdg>
+      <rdg type="minor" wit="#Lu1">sarveṣām eva śalyajñānam</rdg>
+    </rdgGrp>
     <rdgGrp select="#Kac #Kpc">
       <rdg type="main">śalyajñānam</rdg>
       <rdg type="minor" wit="#Kpc">śalyajñānam+m</rdg>
@@ -8757,8 +8857,9 @@
     <rdg wit="#Npc">sarveṣām eva na śalyajñānam</rdg>
   </app>
   <app loc="33,50">
-    <rdgGrp type="lemma" select="#N #H">
+    <rdgGrp type="lemma" select="#Lu1 #N #H">
       <lem>alaṅkṛtvopadiśatu</lem>
+      <rdg type="minor" wit="#Lu1">alaṃkṛ<unclear reason="ink-blot" cert="low">tvo</unclear>padiśatu</rdg>
       <rdg type="minor" wit="#N">alaṅ kṛtvopadiśatu</rdg>
       <rdg type="minor" wit="#H">alaṃ kṛtvopadiśatu</rdg>
     </rdgGrp>
@@ -8785,14 +8886,14 @@
 </interp>
 <listApp>
   <app loc="0,11">
-    <lem wit="#A #H"> sa uvācaivam</lem>
+    <lem wit="#A #Lu1 #H"> sa uvācaivam</lem>
     <rdg wit="#K">
       <damage n="13" unit="char"/>
     </rdg>
     <rdg wit="#N">sa uvāca evaṃm</rdg>
   </app>
   <app loc="11,18">
-    <lem wit="#A #N #H">astv iti</lem>
+    <lem wit="#A #Lu1 #N #H">astv iti</lem>
     <rdg wit="#K">
       <gap quantity="13" reason="illegible" unit="char"/>
     </rdg>
@@ -8816,8 +8917,9 @@
 </interp>
 <listApp>
   <app loc="0,6">
-    <rdgGrp type="lemma" select="#A #N #H">
+    <rdgGrp type="lemma" select="#A #Lu1 #N #H">
       <lem> ta ūcur</lem>
+      <rdg type="minor" wit="#Lu1"><unclear reason="ink-blot" cert="medium">ta</unclear> ūcur</rdg>
       <rdg type="minor" wit="#N">ta ūcuḥ</rdg>
     </rdgGrp>
     <rdg wit="#K">
@@ -8825,36 +8927,58 @@
     </rdg>
   </app>
   <app loc="6,11">
-    <lem wit="#A #N #H">bhūyo</lem>
-    <rdg wit="#K">‡</rdg>
+    <lem wit="#A #Lu1 #N #H">bhūyo</lem>
+    <rdg wit="#K"/>
   </app>
   <app loc="11,18">
     <lem wit="#H">'smākaṃ</lem>
-    <rdg wit="#A">'pi bhagavantam</rdg>
+    <rdg wit="#A #Lu1">'pi bhagavantam asmākam</rdg>
     <rdg wit="#K"><damage><gap quantity="6" reason="damaged" unit="akṣara"/><!-- missing ta ūcur bhūyo smā--></damage>ka<supplied reason="physical damage">ṃ</supplied></rdg>
-    <rdg wit="#N">'smāka sa</rdg>
+    <rdg wit="#N">'smāka</rdg>
   </app>
   <app loc="18,26">
-    <rdgGrp type="lemma" select="#K #H">
+    <rdgGrp type="lemma" select="#K #N #H">
       <lem>sarveṣām</lem>
+      <rdg type="minor" wit="#N">sarveṣāṃm</rdg>
       <rdg type="minor" wit="#H">sarvveṣām</rdg>
     </rdgGrp>
-    <rdg wit="#A">asmākam</rdg>
-    <rdg wit="#N">rveṣāṃm</rdg>
+    <rdg wit="#A #Lu1"/>
   </app>
   <app loc="26,39">
-    <rdgGrp type="lemma" select="#K #H">
+    <rdgGrp type="lemma" select="#K">
       <lem>evaikamatīnāṃ</lem>
       <rdg type="minor" wit="#K">evai<cb n="1"/>kamatīnāṃ</rdg>
-      <rdg type="minor" wit="#H">evaikamatīnā<unclear>ṃ</unclear></rdg>
     </rdgGrp>
-    <rdg wit="#A">ekamatīnāṃ</rdg>
-    <rdg wit="#N">evaikamatīnānām</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">ekamatīnāṃ</rdg>
+      <rdg type="minor" wit="#Lu1">e<lb n="8" break="no"/>kamatīnāṃ</rdg>
+    </rdgGrp>
+    <rdg wit="#N">evaikamatīnā</rdg>
+    <rdg wit="#H">evaikamatī</rdg>
+  </app>
+  <app loc="39,44">
+    <lem wit="#A #K">matam</lem>
+    <rdg wit="#Lu1">
+      <unclear cert="low">saṃtamatim </unclear>
+    </rdg>
+    <rdgGrp select="#N #H">
+      <rdg type="main">nām matam</rdg>
+      <rdg type="minor" wit="#H">nā<unclear>ṃ</unclear> matam</rdg>
+    </rdgGrp>
+  </app>
+  <app loc="44,56">
+    <lem wit="#A #K #N #H">abhisamīkṣya</lem>
+    <rdg wit="#Lu1">
+      <unclear cert="low">abhīkṣya</unclear>
+    </rdg>
   </app>
   <app loc="74,83">
-    <rdgGrp type="lemma" select="#A #K">
+    <rdgGrp type="lemma" select="#A #K #Lu1">
       <lem>prakṣyati</lem>
       <rdg type="minor" wit="#K">prakṣyaty</rdg>
+      <rdg type="minor" wit="#Lu1">
+        <unclear cert="medium">prakṣyati</unclear>
+      </rdg>
     </rdgGrp>
     <rdgGrp select="#N #H">
       <rdg type="main">pratya</rdg>
@@ -8863,11 +8987,15 @@
   </app>
   <app loc="84,100">
     <lem wit="#K">asyopadiśyamānaṃ</lem>
-    <rdg wit="#A">asmai copadiśyamānaṃ</rdg>
+    <rdg wit="#A #Lu1">asmai copadiśyamānaṃ</rdg>
     <rdgGrp select="#N #H">
       <rdg type="main">kṣasyopadiśyamānaṃ</rdg>
       <rdg type="minor" wit="#H">kṣa<lb n="3"/><g ref="#newa-gap-filler"/>syopadiśyamānaṃ</rdg>
     </rdgGrp>
+  </app>
+  <app loc="105,108">
+    <lem wit="#A #K #N #H">apy</lem>
+    <rdg wit="#Lu1"/>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.13" source="alignments/SS.1.1.13.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -8885,7 +9013,16 @@
     <tag xmlns="http://www.tei-c.org/ns/1.0" subtype="ignore">surplus</tag>
     <tag xmlns="http://www.tei-c.org/ns/1.0" subtype="ignore">trailer</tag>
   </desc>
-</interp></standOff><standOff type="apparatus" corresp="#SS.1.1.14-15" source="alignments/SS.1.1.14-15.xml"><interp type="normalization">
+</interp>
+<listApp>
+  <app loc="0,11">
+    <rdgGrp type="lemma" select="#A #K #N #H">
+      <lem> sa uvācaivam</lem>
+      <rdg type="minor" wit="#K">sa uvācaiva<cb/>m</rdg>
+    </rdgGrp>
+    <rdg wit="#Lu1">sa <unclear cert="medium">ho</unclear>vācaivam</rdg>
+  </app>
+</listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.14-15" source="alignments/SS.1.1.14-15.xml"><interp type="normalization">
   <desc type="tagfilters">
     <tag xmlns="http://www.tei-c.org/ns/1.0" subtype="ignore">abbr</tag>
     <tag xmlns="http://www.tei-c.org/ns/1.0" subtype="ignore">corr</tag>
@@ -8905,15 +9042,18 @@
 <listApp>
   <app loc="0,3">
     <lem wit="#K #N #H"> iha</lem>
-    <rdg wit="#A">vatsa suśruta! iha</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">vatsa suśruta iha</rdg>
+      <rdg type="minor" wit="#A">vatsa suśruta! iha</rdg>
+    </rdgGrp>
   </app>
   <app loc="3,26">
-    <lem wit="#A #K #N">khalv āyurvedaprayojanaṃ</lem>
+    <lem wit="#A #K #Lu1 #N">khalv āyurvedaprayojanaṃ</lem>
     <rdg wit="#H">khalv āyurvvede prayojanaṃ</rdg>
   </app>
   <app loc="26,43">
     <lem wit="#K #N #H">vyādhyupasṛṣṭasya</lem>
-    <rdg wit="#A">vyādhyupasṛṣṭānāṃ</rdg>
+    <rdg wit="#A #Lu1">vyādhyupasṛṣṭānāṃ</rdg>
   </app>
   <app loc="59,74">
     <rdgGrp type="lemma" select="#K #N #H">
@@ -8921,10 +9061,15 @@
       <rdg type="minor" wit="#K">svasthara<lb n="2"/>kṣaṇañ</rdg>
     </rdgGrp>
     <rdg wit="#A">svasthasya rakṣaṇaṃ</rdg>
+    <rdg wit="#Lu1">svastharakṣa<unclear cert="medium">ṇāṃ</unclear></rdg>
   </app>
   <app loc="74,79">
     <lem wit="#K #N #H">cāyur</lem>
-    <rdg wit="#A">ca ||14|| ‘āyur</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">ca  āyur</rdg>
+      <rdg type="minor" wit="#A">ca ||14|| ‘āyur</rdg>
+      <rdg type="minor" wit="#Lu1">ca | āyur</rdg>
+    </rdgGrp>
   </app>
   <app loc="79,91">
     <rdgGrp type="lemma" select="#Kac #N #H">
@@ -8932,13 +9077,14 @@
       <rdg type="minor" wit="#Kac">asmin vida<unclear reason="smudged">nty </unclear></rdg>
       <rdg type="minor" wit="#H">asmin vida<lb n="4"/>nty</rdg>
     </rdgGrp>
-    <rdg wit="#A">asmin vidyate</rdg>
+    <rdg wit="#A #Lu1">asmin vidyate</rdg>
     <rdg wit="#Kpc">asmin viṃda<unclear reason="smudged">nty </unclear></rdg>
   </app>
   <app loc="96,101">
-    <rdgGrp type="lemma" select="#A #K">
+    <rdgGrp type="lemma" select="#A #K #Lu1">
       <lem>vāyur</lem>
       <rdg type="minor" wit="#A">vā''yur</rdg>
+      <rdg type="minor" wit="#Lu1">vāyu<lb n="10" break="no"/>r</rdg>
     </rdgGrp>
     <rdg wit="#N">vāyu</rdg>
     <rdg wit="#Hac">cā</rdg>
@@ -8951,14 +9097,16 @@
     </rdgGrp>
     <rdg wit="#A">vindanti’</rdg>
     <rdg wit="#K">vindyata</rdg>
+    <rdg wit="#Lu1">viṃdatī</rdg>
     <rdg wit="#Hac"/>
   </app>
   <app loc="108,111">
     <lem wit="#A #K #N #Hpc">ity</lem>
+    <rdg wit="#Lu1">ty</rdg>
     <rdg wit="#Hac"/>
   </app>
   <app loc="111,120">
-    <rdgGrp type="lemma" select="#A #K #N #Hpc">
+    <rdgGrp type="lemma" select="#A #K #Lu1 #N #Hpc">
       <lem>āyurvedaḥ</lem>
       <rdg type="minor" wit="#K #N">āyurvedas</rdg>
       <rdg type="minor" wit="#Hpc">āyurvvedas</rdg>
@@ -8988,12 +9136,15 @@
       <lem>āgamapratyakṣānumānopamānair</lem>
       <rdg type="minor" wit="#Kac">āgamapratyakṣā<cb/>numānopamānair</rdg>
     </rdgGrp>
-    <rdg wit="#A">ādyaṃ pratyakṣāgamānumānopamānair</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">ādyaṃ pratyakṣāgamānumānopamānair</rdg>
+      <rdg type="minor" wit="#Lu1">ādyaṃ pratyakṣā<unclear cert="medium">ga</unclear>mānumānopamānair</rdg>
+    </rdgGrp>
     <rdg wit="#Kpc">āgamapratyakṣā<cb/>nunāmānopamānair</rdg>
   </app>
   <app loc="60,75">
     <lem wit="#K #N #H">upadhārayadhvam</lem>
-    <rdg wit="#A">upadhāraya</rdg>
+    <rdg wit="#A #Lu1">upadhāraya</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.17" source="alignments/SS.1.1.17.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -9013,12 +9164,23 @@
   </desc>
 </interp>
 <listApp>
+  <app loc="0,7">
+    <lem wit="#A #K #N #H"> etad dhy</lem>
+    <rdg wit="#Lu1">eta</rdg>
+  </app>
+  <app loc="7,12">
+    <rdgGrp type="lemma" select="#A #K #N #H">
+      <lem>aṅgaṃ</lem>
+      <rdg type="minor" wit="#H">aṅgam</rdg>
+    </rdgGrp>
+    <rdg wit="#Lu1">c cāṃgaṃ</rdg>
+  </app>
   <app loc="21,30">
     <rdgGrp type="lemma" select="#K #N #H">
       <lem>pradhānaṃ</lem>
       <rdg type="minor" wit="#H">pradhānam</rdg>
     </rdgGrp>
-    <rdg wit="#A"/>
+    <rdg wit="#A #Lu1"/>
   </app>
   <app loc="30,97">
     <rdgGrp type="lemma" select="#K #H">
@@ -9027,46 +9189,50 @@
       <rdg type="minor" wit="#H">prāg abhihitatvād vraṇasaṃrohaṇakaratvā<lb n="5"/>d yajñaśiraḥpradhānasandhānāc ca</rdg>
     </rdgGrp>
     <rdg wit="#A">prāg abhighātavraṇasaṃrohād yajñaśiraḥsandhānāc ca</rdg>
+    <rdg wit="#Lu1ac"><unclear cert="medium">prā</unclear><lb n="11" break="no"/>g abhighātavraṇasaṃrohā<unclear cert="low">t tavadhya</unclear>śirasaṃdhānā</rdg>
+    <rdg wit="#Lu1pc"><unclear cert="medium">prā</unclear><lb n="11" break="no"/>g abhighātavraṇasaṃrohā<unclear cert="low">yajña</unclear><unclear cert="low">t tavadhya</unclear>śirasaṃdhānā</rdg>
     <rdg wit="#N">prāg abhidhānatvād vraṇasaṃrohaṇakaratvād yajña<lb n="2"/>śirapradhānasandhānāc ca</rdg>
   </app>
+  <app loc="98,107">
+    <lem wit="#A #K #N #H">śrūyate hi</lem>
+    <rdg wit="#Lu1">c chrūyate hi</rdg>
+  </app>
   <app loc="107,112">
-    <lem wit="#A #Kpc #N #H">yathā</lem>
+    <lem wit="#A #Kpc #Lu1ac #N #H">yathā</lem>
     <rdg wit="#Kac"/>
+    <rdg wit="#Lu1pc">
+      <unclear cert="low">purā</unclear>
+    </rdg>
   </app>
   <app loc="112,116">
     <lem wit="#K #N #H">purā</lem>
-    <rdg wit="#A"/>
+    <rdg wit="#A #Lu1ac"/>
+    <rdg wit="#Lu1pc">yathā</rdg>
   </app>
-  <app loc="123,128">
-    <lem wit="#K">śiraś</lem>
-    <rdg wit="#A">yajñasya śiraś chinnam iti, tato devā aśvināv abhigamyocuḥ- bhagavantau naḥ śreṣṭhatamau yuvāṃ bhaviṣyathaḥ, bhavadbhyāṃ yajñasya śiraḥ sandhātavyam iti | tāv ūcatur evam astv iti | atha tayor arthe devā indraṃ yajñabhāgena prāsādayan</rdg>
-    <rdg wit="#N">yajñasya śiraś chinnam aśvi</rdg>
-    <rdg wit="#Hac">śiraś chinnam</rdg>
-    <rdg wit="#Hpc">yajña śiraś chinnam</rdg>
-  </app>
-  <app loc="128,135">
-    <lem wit="#K">chinnam</lem>
-    <rdg wit="#A">tābhyāṃ</rdg>
-    <rdg wit="#N #H"/>
-  </app>
-  <app loc="135,144">
-    <rdgGrp type="lemma" select="#K #H">
-      <lem>aśvibhyāṃ</lem>
-      <rdg type="minor" wit="#H">aśvibhyām</rdg>
+  <app loc="123,144">
+    <rdgGrp type="lemma" select="#K #Hac">
+      <lem>śiraś chinnam aśvibhyāṃ</lem>
+      <rdg type="minor" wit="#Hac">śiraś chinnam aśvibhyām</rdg>
     </rdgGrp>
-    <rdg wit="#A">yajñasya</rdg>
-    <rdg wit="#N"><unclear reason="smudged">bhyā</unclear>ṃ</rdg>
+    <rdg wit="#A">yajñasya śiraś chinnam iti, tato devā aśvināv abhigamyocuḥ- bhagavantau naḥ śreṣṭhatamau yuvāṃ bhaviṣyathaḥ, bhavadbhyāṃ yajñasya śiraḥ sandhātavyam iti | tāv ūcatur evam astv iti | atha tayor arthe devā indraṃ yajñabhāgena prāsādayan | tābhyāṃ yajñasya</rdg>
+    <rdg wit="#Lu1ac"><unclear cert="medium">brahmaṇaḥ</unclear> śiraś chinnam iti | tato devā aśvināv abhi<lb n="12" break="no"/>gamyocur bhagavaṃt<unclear cert="low">au naḥ śreṣṭhatamau</unclear> yuvāṃ bhaviṣyatho <unclear cert="low">yajñasya</unclear> śiraḥ saṃdhātavyam iti | tāv ūcatur evam astv iti | atha tayor a<lb n="13" break="no"/>rthe devā iṃdraṃ yajñabhāgena prāsādayan | tābhyāṃ</rdg>
+    <rdg wit="#Lu1pc"><unclear cert="low">yajñasya</unclear> <unclear cert="medium">brahmaṇaḥ</unclear> śiraś chinnam iti | tato devā aśvināv abhi<lb n="12" break="no"/>gamyocur bhagavaṃt<unclear cert="low">au naḥ śreṣṭhatamau</unclear> yuvāṃ bhaviṣyatho <unclear cert="low">yajñasya</unclear> śiraḥ saṃdhātavyam iti | tāv ūcatur evam astv iti | atha tayor a<lb n="13" break="no"/>rthe devā iṃdraṃ yajñabhāgena prāsādayan | tābhyāṃ <unclear cert="low">yajñasya</unclear></rdg>
+    <rdg wit="#N">yajñasya śiraś chinnam aśvi<unclear reason="smudged">bhyā</unclear>ṃ</rdg>
+    <rdg wit="#Hpc">yajña śiraś chinnam aśvibhyām</rdg>
   </app>
   <app loc="144,149">
     <lem wit="#K #N #H">punaḥ</lem>
-    <rdg wit="#A">śiraḥ</rdg>
+    <rdg wit="#A #Lu1">śiraḥ</rdg>
   </app>
   <app loc="149,158">
     <lem wit="#K #N #H">sandhitam</lem>
-    <rdg wit="#A">saṃhitam”</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">saṃhitam</rdg>
+      <rdg type="minor" wit="#A">saṃhitam”</rdg>
+    </rdgGrp>
   </app>
   <app loc="158,161">
-    <lem wit="#A #N">iti</lem>
+    <lem wit="#A #Lu1 #N">iti</lem>
     <rdgGrp select="#K #H">
       <rdg type="main">ity</rdg>
       <rdg type="minor" wit="#K">i<lb n="3"/>ty</rdg>
@@ -9092,19 +9258,23 @@
 <listApp>
   <app loc="0,7">
     <lem wit="#K #N #H"> aṣṭānām</lem>
-    <rdg wit="#A">aṣṭāsv</rdg>
+    <rdg wit="#A #Lu1">aṣṭāsv</rdg>
   </app>
   <app loc="10,28">
     <rdgGrp type="lemma" select="#K #N #H">
       <lem>cāyurvedatantrāṇām</lem>
       <rdg type="minor" wit="#H">cāyurvvedatantrāṇām</rdg>
     </rdgGrp>
-    <rdg wit="#A">cāyurvedatantreṣv</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">cāyurvedatantreṣv</rdg>
+      <rdg type="minor" wit="#Lu1">cāyurvedataṃtreṣv</rdg>
+    </rdgGrp>
   </app>
   <app loc="41,108">
-    <rdgGrp type="lemma" select="#K #N #H">
+    <rdgGrp type="lemma" select="#K #Lu1 #N #H">
       <lem>āśu kriyākaraṇād yantraśastrakṣārāgnipraṇidhānāt sarvatantrasāmānyāc ca</lem>
       <rdg type="minor" wit="#K">āśu<!-- probable cancellation marks above a ka before kri--> kriyākaraṇād yantraśastrakṣārāgni<cb/>praṇidhānāt sarvatantrasāmānyāc ca</rdg>
+      <rdg type="minor" wit="#Lu1">āśukriyā<unclear cert="medium">ka</unclear> <note type="gloss" place="bottom" n="pdf2" xml:lang="sa-Latn">= devāsurasaṃgrāme 3 = <unclear cert="low">śalyapra</unclear> 4</note> <note place="bottom" n="pdf2" xml:lang="en">Pencil: "Acc. No. 35444" (uncertain), and two unread marks.</note> <pb n="pdf3" facs="MS%20Lucknow%20CSU%2035114%201-6.pdf#page=3"/> <note type="gloss" place="top" n="pdf3" xml:lang="sa-Latn">= <unclear cert="low">śānīnīśrātmā</unclear> 4</note> <note type="gloss" place="top" n="pdf3" xml:lang="sa-Latn">= śāstrasādhye vyādhau snehādi<unclear cert="low">pāna</unclear><gap reason="ink-blot" quantity="2" unit="akṣara"/>vidhyate snehādisādhye tu śastroktair <unclear cert="low">pratividhyate</unclear> asmin punaḥ śā<unclear cert="low">stroktena śastrakriyā alpatvārthaḥ</unclear> 1</note> <note type="gloss" place="top" n="pdf3" xml:lang="sa-Latn">= śālākyātantratulyatvād 1</note> <note type="gloss" place="top" n="pdf3" xml:lang="sa-Latn">= āśraya<unclear cert="low">ḥ</unclear> 4</note> <lb n="1"/>raṇād yaṃtraśastrakṣārāgnipraṇidhānāt sarvataṃtrasāmānyāc ca</rdg>
       <rdg type="minor" wit="#N">āśukriyākaraṇād yantraśastrakṣārāgnipraṇidhānāt sarvatantrasāmānyāc ca</rdg>
       <rdg type="minor" wit="#H">āśukriyā<lb n="6"/>karaṇād yantraśastrakṣārāgnipraṇidhānāt sarvvatantrasāmānyāc ca</rdg>
     </rdgGrp>
@@ -9129,29 +9299,32 @@
 </interp>
 <listApp>
   <app loc="0,7">
-    <lem wit="#A #K #H"> tad idaṃ</lem>
+    <lem wit="#A #K #Lu1 #H"> tad idaṃ</lem>
     <rdg wit="#N">tad ida</rdg>
   </app>
   <app loc="7,15">
-    <rdgGrp type="lemma" select="#A #K #H">
+    <rdgGrp type="lemma" select="#A #K #Lu1 #H">
       <lem>śāśvataṃ</lem>
       <rdg type="minor" wit="#H">śāśvatam</rdg>
     </rdgGrp>
     <rdg wit="#N">śāśvata</rdg>
   </app>
   <app loc="21,29">
-    <lem wit="#A #N">svargyaṃ</lem>
+    <lem wit="#A #Lu1 #N">svargyaṃ</lem>
     <rdg wit="#Kac">svar<unclear reason="smudged">ga</unclear>ya</rdg>
     <rdg wit="#Kpc">svar<unclear reason="smudged">ga</unclear></rdg>
     <rdg wit="#H">svargyāṃ yaṃ</rdg>
   </app>
   <app loc="29,37">
-    <lem wit="#A #K #N #Hpc">yaśasyam</lem>
+    <rdgGrp type="lemma" select="#A #K #Lu1 #N #Hpc">
+      <lem>yaśasyam</lem>
+      <rdg type="minor" wit="#Lu1">yaśasyaṃ</rdg>
+    </rdgGrp>
     <rdg wit="#Hac">śasyam</rdg>
   </app>
   <app loc="44,56">
     <lem wit="#K #N #H">vṛttikarañ ca</lem>
-    <rdg wit="#A">vṛttikaraṃ ceti</rdg>
+    <rdg wit="#A #Lu1">vṛttikaraṃ ceti</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.20" source="alignments/SS.1.1.20.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -9172,13 +9345,20 @@
 </interp>
 <listApp>
   <app loc="0,9">
-    <lem wit="#K"> tad brahmā</lem>
+    <rdgGrp type="lemma" select="#K #Lu1">
+      <lem> tad brahmā</lem>
+      <rdg type="minor" wit="#Lu1">
+        <unclear cert="medium">ta</unclear>
+        <lb n="2" break="no"/>
+        <unclear cert="medium">d brahmā</unclear>
+      </rdg>
+    </rdgGrp>
     <rdg wit="#A">brahmā</rdg>
     <rdg wit="#N">ta brahmā</rdg>
     <rdg wit="#H">tad brahmo</rdg>
   </app>
   <app loc="9,16">
-    <lem wit="#A #K #N">provāca</lem>
+    <lem wit="#A #K #Lu1 #N">provāca</lem>
     <rdg wit="#H">vāca</rdg>
   </app>
   <app loc="16,29">
@@ -9186,14 +9366,17 @@
       <lem>tat prajāpatir</lem>
       <rdg type="minor" wit="#K">tat prajāpa<cb/>tir</rdg>
     </rdgGrp>
-    <rdg wit="#A">tataḥ prajāpatir</rdg>
+    <rdg wit="#A #Lu1">tataḥ prajāpatir</rdg>
   </app>
   <app loc="29,37">
-    <lem wit="#A #K #H">adhijage</lem>
+    <lem wit="#A #K #Lu1 #H">adhijage</lem>
     <rdg wit="#N">adhija<unclear>ce</unclear></rdg>
   </app>
   <app loc="64,74">
-    <lem wit="#A #N">indrād ahaṃ</lem>
+    <rdgGrp type="lemma" select="#A #Lu1 #N">
+      <lem>indrād ahaṃ</lem>
+      <rdg type="minor" wit="#Lu1">iṃdrād ahaṃ</rdg>
+    </rdgGrp>
     <rdg wit="#K #H">indrād aḥaṃ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.21" source="alignments/SS.1.1.21.xml"><interp type="normalization">
@@ -9214,21 +9397,28 @@
   </desc>
 </interp>
 <listApp>
-  <app loc="0,12">
-    <lem wit="#A"> bhavati cātra</lem>
-    <rdg wit="#K">
-      <abbr>bha</abbr>
-      <ex>vati cātra</ex>
-    </rdg>
+  <app loc="0,7">
+    <lem wit="#A #Lu1"> bhavati</lem>
+    <rdgGrp select="#K #N #H">
+      <rdg type="main"/>
+      <rdg type="minor" wit="#K">
+        <abbr>bha</abbr>
+        <ex>vati cātra</ex>
+      </rdg>
+    </rdgGrp>
+  </app>
+  <app loc="7,12">
+    <lem wit="#A #Lu1">cātra</lem>
+    <rdg wit="#K"/>
     <rdg wit="#N #H">
       <expan>bha<ex>vati cātra</ex></expan>
     </rdg>
   </app>
   <app loc="55,62">
     <lem wit="#K #N">marāṇāṃ</lem>
-    <rdgGrp select="#A #H">
+    <rdgGrp select="#A #Lu1 #H">
       <rdg type="main">'marāṇām</rdg>
-      <rdg type="minor" wit="#H">'marāṇāṃ</rdg>
+      <rdg type="minor" wit="#Lu1 #H">'marāṇāṃ</rdg>
     </rdgGrp>
   </app>
   <app loc="63,69">
@@ -9236,7 +9426,11 @@
       <lem>śalyam</lem>
       <rdg type="minor" wit="#N #H"><caesura/> śalyam</rdg>
     </rdgGrp>
-    <rdg wit="#A"><caesura/> śalyāṅ</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main"> śalyāṅ</rdg>
+      <rdg type="minor" wit="#A"><caesura/> śalyāṅ</rdg>
+      <rdg type="minor" wit="#Lu1">śalyāṃ</rdg>
+    </rdgGrp>
     <rdg wit="#K"><caesura/> <gap quantity="1" reason="damaged" unit="akṣara"/><!-- missing śa--><cb/>lyam</rdg>
   </app>
   <app loc="69,86">
@@ -9244,15 +9438,18 @@
       <lem>mahac chāstravaraṃ</lem>
       <rdg type="minor" wit="#H">mahac chā<lb n="2"/>stravaraṃ</rdg>
     </rdgGrp>
-    <rdg wit="#A">gam aṅgair aparair</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">gam aṅgair aparair</rdg>
+      <rdg type="minor" wit="#Lu1">gam aṃgair aparair</rdg>
+    </rdgGrp>
     <rdg wit="#N">mahac chastravaraṃ</rdg>
   </app>
   <app loc="86,93">
     <lem wit="#K #N #H">gṛhītvā</lem>
-    <rdg wit="#A">upetaṃ</rdg>
+    <rdg wit="#A #Lu1">upetaṃ</rdg>
   </app>
   <app loc="99,106">
-    <rdgGrp type="lemma" select="#A #K">
+    <rdgGrp type="lemma" select="#A #K #Lu1">
       <lem>'smi gāṃ</lem>
       <rdg type="minor" wit="#K">smi gāṃ</rdg>
     </rdgGrp>
@@ -9282,21 +9479,25 @@
       <lem> tatrāsmiñ śāstre</lem>
       <rdg type="minor" wit="#H">tatrāsmiñ śā<!--Not sure about the ñśā-->stre</rdg>
     </rdgGrp>
-    <rdg wit="#A">asmiñ chāstre</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">asmiñ chāstre</rdg>
+      <rdg type="minor" wit="#Lu1">asmi<lb n="4" break="no"/>n śāstre</rdg>
+    </rdgGrp>
     <rdgGrp select="#K #N">
       <rdg type="main">tatrāsmin śāstre</rdg>
       <rdg type="minor" wit="#N">tatrāsmiñ chāstre</rdg>
     </rdgGrp>
   </app>
   <app loc="60,73">
-    <rdgGrp type="lemma" select="#A #K #H">
+    <rdgGrp type="lemma" select="#A #K #Lu1 #H">
       <lem>tasmin kriyā so</lem>
       <rdg type="minor" wit="#A">tasmin kriyā, so</rdg>
+      <rdg type="minor" wit="#Lu1">tasmin kriyā <unclear cert="medium">so</unclear></rdg>
     </rdgGrp>
     <rdg wit="#N">tasmiṃ kriyā so</rdg>
   </app>
   <app loc="73,84">
-    <lem wit="#A #K #H">'dhiṣṭhānaṃ</lem>
+    <lem wit="#A #K #Lu1 #H">'dhiṣṭhānaṃ</lem>
     <rdg wit="#N">dhiṣṭhānaṃ</rdg>
   </app>
   <app loc="85,114">
@@ -9306,24 +9507,33 @@
     </rdgGrp>
     <rdg wit="#A">kasmāt? lokasya dvaividhyāta ; loko hi</rdg>
     <rdg wit="#K">kasmāt lokadvaividhyāl loko hi</rdg>
+    <rdg wit="#Lu1">kasmā<unclear cert="medium">l loko</unclear> hi</rdg>
     <rdg wit="#N">kasmāl laukikavidhyāl loko hi</rdg>
   </app>
   <app loc="114,123">
-    <lem wit="#A">dvividhaḥ</lem>
+    <lem wit="#A #Lu1">dvividhaḥ</lem>
     <rdg wit="#K #N #H">dvividha</rdg>
   </app>
   <app loc="123,131">
-    <lem wit="#A">sthāvaro</lem>
+    <lem wit="#A #Lu1">sthāvaro</lem>
     <rdgGrp select="#K #H">
       <rdg type="main">n sthāvaro</rdg>
       <rdg type="minor" wit="#K">n sthāvaro<lb n="5"/></rdg>
     </rdgGrp>
     <rdg wit="#N">sthāvara</rdg>
   </app>
+  <app loc="155,164">
+    <rdgGrp type="lemma" select="#A #K #N #H">
+      <lem>evāgneyaḥ</lem>
+      <rdg type="minor" wit="#N">e<lb n="4"/>vāgneyaḥ</rdg>
+    </rdgGrp>
+    <rdg wit="#Lu1">evāgneya</rdg>
+  </app>
   <app loc="173,198">
-    <rdgGrp type="lemma" select="#A #K #H">
+    <rdgGrp type="lemma" select="#A #K #Lu1 #H">
       <lem>tadbhūyastvāt pañcātmako vā</lem>
       <rdg type="minor" wit="#A">tadbhūyastvāt ; pañcātmako vā</rdg>
+      <rdg type="minor" wit="#Lu1">tadbhūyastvāt <unclear reason="faded" cert="low">paṃcā</unclear>tmako vā</rdg>
     </rdgGrp>
     <rdg wit="#N">tadbhūyastvāt pañcātako vā</rdg>
   </app>
@@ -9331,6 +9541,7 @@
     <lem>saṃsvedajādrijajarāyujāṇḍajasaṃjñaḥ</lem>
     <rdg wit="#A">saṃsvedajajarāyujāṇḍajodbhijjasañjñaḥ</rdg>
     <rdg wit="#K">saṃsvedajādrijajarāyujāṇḍajasaṃjñās</rdg>
+    <rdg wit="#Lu1">saṃsvedajāṃḍajodbhijjarāyujasaṃjñaḥ</rdg>
     <rdg wit="#N">saṃsvedajādridajajarāyujāṇḍajasaṃ<gap extent="sūtra hole jñā" quantity="1" reason="damaged" unit="akṣara"/>s</rdg>
     <rdg wit="#H">saṃsvedajo hridajarāyujāṇḍajasaṃjñās</rdg>
   </app>
@@ -9341,11 +9552,16 @@
     </rdgGrp>
     <rdg wit="#A">tatra puruṣaḥ</rdg>
     <rdg wit="#K">tas<sic>mis</sic> puruṣaḥ</rdg>
+    <rdg wit="#Lu1">teṣu puruṣa<unclear cert="medium">ḥ</unclear></rdg>
     <rdg wit="#N">tasmiṃ puruṣaḥ</rdg>
   </app>
   <app loc="274,283">
     <lem wit="#K #N #H">pradhānas</lem>
-    <rdg wit="#A">pradhānaṃ</rdg>
+    <rdg wit="#A #Lu1">pradhānaṃ</rdg>
+  </app>
+  <app loc="283,297">
+    <lem wit="#A #K #N #H">tasyopakaraṇam</lem>
+    <rdg wit="#Lu1">tasyop<gap reason="faded" quantity="3" unit="akṣara"/>m</rdg>
   </app>
   <app loc="297,315">
     <rdgGrp type="lemma" select="#A #K #H">
@@ -9353,10 +9569,11 @@
       <rdg type="minor" wit="#A">anyat; tasmāt puruṣo</rdg>
       <rdg type="minor" wit="#K #H">anyat tasmāt puruṣo</rdg>
     </rdgGrp>
+    <rdg wit="#Lu1">anya<unclear cert="low">tvāt</unclear> tasmāt puruṣo</rdg>
     <rdg wit="#N">anyaṃ tasmāt puruṣo</rdg>
   </app>
   <app loc="315,326">
-    <rdgGrp type="lemma" select="#A #H">
+    <rdgGrp type="lemma" select="#A #Lu1 #H">
       <lem>'dhiṣṭhānaṃ</lem>
       <rdg type="minor" wit="#A">'dhiṣṭhānam</rdg>
     </rdgGrp>
@@ -9381,8 +9598,12 @@
   </desc>
 </interp>
 <listApp>
+  <app loc="0,16">
+    <lem wit="#A #K #N #H"> tad duḥkhasaṃyogā</lem>
+    <rdg wit="#Lu1">tad duḥkhasaṃyogā<gap reason="faded" quantity="1" unit="akṣara" cert="low"/></rdg>
+  </app>
   <app loc="24,27">
-    <lem wit="#K #N #H">ity</lem>
+    <lem wit="#K #Lu1 #N #H">ity</lem>
     <rdg wit="#A"/>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.24" source="alignments/SS.1.1.24.xml"><interp type="normalization">
@@ -9405,7 +9626,7 @@
 <listApp>
   <app loc="27,33">
     <lem wit="#K #N #H">mānasā</lem>
-    <rdg wit="#A">mānasāḥ</rdg>
+    <rdg wit="#A #Lu1">mānasāḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.25.1" source="alignments/SS.1.1.25.1.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -9426,14 +9647,14 @@
 </interp>
 <listApp>
   <app loc="0,4">
-    <rdgGrp type="lemma" select="#K #N #H">
+    <rdgGrp type="lemma" select="#K #Lu1 #N #H">
       <lem> teṣv</lem>
       <rdg type="minor" wit="#H">te<lb n="5"/>ṣv</rdg>
     </rdgGrp>
     <rdg wit="#A">teṣām</rdg>
   </app>
   <app loc="12,29">
-    <lem wit="#A #H">'bhighātanimittāḥ</lem>
+    <lem wit="#A #Lu1 #H">'bhighātanimittāḥ</lem>
     <rdg wit="#K">'bhighātanimittā</rdg>
     <rdg wit="#N">bhighātanimittā</rdg>
   </app>
@@ -9456,7 +9677,7 @@
 </interp>
 <listApp>
   <app loc="7,17">
-    <lem wit="#K #N #H">tv annamūlā</lem>
+    <lem wit="#K #Lu1 #N #H">tv annamūlā</lem>
     <rdg wit="#A">tv annapānamūlā</rdg>
   </app>
   <app loc="17,53">
@@ -9466,6 +9687,7 @@
       <rdg type="minor" wit="#N">vātapittakapha<lb n="5"/>śoṇitavaiṣamyanimittāḥ</rdg>
     </rdgGrp>
     <rdg wit="#A">vātapittakaphaśoṇitasannipātavaiṣamyanimittāḥ</rdg>
+    <rdg wit="#Lu1">vātapittakaphaśoṇitasa<lb n="8" break="no"/>nnipātanimittāḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.25.3" source="alignments/SS.1.1.25.3.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -9492,6 +9714,7 @@
     </rdgGrp>
     <rdg wit="#A">krodhaśokabhayaharṣaviṣāderṣyābhyasūyādainyamātsaryakāmalobhaprabhṛtaya</rdg>
     <rdg wit="#K">krodhāśokadainyaharṣakāmaviṣāderṣyāsūyāmātsaryalobhādaya</rdg>
+    <rdg wit="#Lu1">kāmalobhamoh<unclear cert="low">abhaya</unclear>māna<unclear cert="medium">dainya</unclear><unclear cert="low">paiśunya</unclear>viṣāderṣyāsūyāmātsaryaprabhṛtayaḥ</rdg>
   </app>
   <app loc="65,83">
     <rdgGrp type="lemma" select="#K #N #H">
@@ -9499,6 +9722,7 @@
       <rdg type="minor" wit="#K">icchādveṣanimittāḥ<cb/></rdg>
     </rdgGrp>
     <rdg wit="#A">icchādveṣabhedair bhavanti</rdg>
+    <rdg wit="#Lu1"/>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.25.4" source="alignments/SS.1.1.25.4.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -9518,8 +9742,12 @@
   </desc>
 </interp>
 <listApp>
+  <app loc="0,13">
+    <lem wit="#A #K #N #H"> svābhāvikās tu</lem>
+    <rdg wit="#Lu1">svā<gap reason="ink-blot" quantity="1" unit="akṣara"/>bhāvikās tu</rdg>
+  </app>
   <app loc="13,47">
-    <lem wit="#K #H">kṣutpipāsājarāmṛtyunidrāprakṛtayaḥ</lem>
+    <lem wit="#K #Lu1 #H">kṣutpipāsājarāmṛtyunidrāprakṛtayaḥ</lem>
     <rdg wit="#A">kṣutpipāsājarāmṛtyunidrāprakṛ(bhṛ)tayaḥ</rdg>
     <rdg wit="#N">kṣutpipāsājarāmṛtyunidrāprabhṛtayaḥ</rdg>
   </app>
@@ -9542,17 +9770,17 @@
 </interp>
 <listApp>
   <app loc="0,5">
-    <lem wit="#A #K #H"> ta ete</lem>
+    <lem wit="#A #K #Lu1 #H"> ta ete</lem>
     <rdg wit="#N">ete</rdg>
   </app>
   <app loc="5,25">
     <lem wit="#N #H">manaḥśarīrādhiṣṭhānā</lem>
-    <rdg wit="#A">manaḥśarīrādhiṣṭhānāḥ</rdg>
+    <rdg wit="#A #Lu1">manaḥśarīrādhiṣṭhānāḥ</rdg>
     <rdg wit="#K">manaḥśarīrādhi<gap quantity="2" reason="damaged" unit="akṣara"/><lb n="7"/></rdg>
   </app>
   <app loc="25,33">
     <lem wit="#K #N #H">bhavanti</lem>
-    <rdg wit="#A"/>
+    <rdg wit="#A #Lu1"/>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.27" source="alignments/SS.1.1.27.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -9579,10 +9807,14 @@
       <rdg type="minor" wit="#N">lekhanabṛ<unclear>mha</unclear>na saṃśodhanasaṃśamanāhārācārāḥ</rdg>
     </rdgGrp>
     <rdg wit="#A">saṃśodhanasaṃśamanāhārācārāḥ</rdg>
+    <rdg wit="#Lu1">lekhanabṛṃhaṇasaṃśodhanasaṃśamanāhārācārāḥ</rdg>
     <rdg wit="#H">lekhanabṛmhanasaṃśodhanasaṃśamanāhārācārāḥ</rdg>
   </app>
   <app loc="74,82">
-    <lem wit="#K #N #H">bhavanti</lem>
+    <rdgGrp type="lemma" select="#K #Lu1 #N #H">
+      <lem>bhavanti</lem>
+      <rdg type="minor" wit="#Lu1">bhavaṃti</rdg>
+    </rdgGrp>
     <rdg wit="#A"/>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.28" source="alignments/SS.1.1.28.xml"><interp type="normalization">
@@ -9604,33 +9836,34 @@
 </interp>
 <listApp>
   <app loc="8,13">
-    <lem wit="#A #K #H">punar</lem>
+    <rdgGrp type="lemma" select="#A #K #Lu1 #H">
+      <lem>punar</lem>
+      <rdg type="minor" wit="#Lu1"><unclear reason="red-smear" cert="medium">pu</unclear>nar</rdg>
+    </rdgGrp>
     <rdg wit="#N">puna</rdg>
   </app>
-  <app loc="54,67">
-    <rdgGrp type="lemma" select="#A">
-      <lem>āyattaḥ | rasāḥ</lem>
-      <rdg type="minor" wit="#A">āyattaḥ; rasāḥ</rdg>
-    </rdgGrp>
-    <rdg wit="#K #N #H">āyattarasāḥ</rdg>
+  <app loc="54,61">
+    <lem wit="#A #Lu1">āyattaḥ</lem>
+    <rdg wit="#K #N #H">āyatta</rdg>
   </app>
   <app loc="72,86">
     <rdgGrp type="lemma" select="#K">
       <lem>dravyāśrayinaḥ</lem>
       <rdg type="minor" wit="#K">dravyāśrayina<cb/>ḥ</rdg>
     </rdgGrp>
-    <rdg wit="#A">dravyāśrayāḥ</rdg>
+    <rdg wit="#A #Lu1">dravyāśrayāḥ</rdg>
     <rdg wit="#N">davyāśrayinā</rdg>
     <rdg wit="#H">ddravyāśrayiṇaḥ</rdg>
   </app>
   <app loc="100,111">
     <lem wit="#K #N">oṣadhyaḥ | tā</lem>
     <rdg wit="#A">oṣadhayaḥ | tās tu</rdg>
+    <rdg wit="#Lu1">oṣadhayas tā</rdg>
     <rdg wit="#H">auṣadhyaḥ | tā</rdg>
   </app>
   <app loc="111,119">
     <lem wit="#K #N">dvividhā</lem>
-    <rdg wit="#A #H">dvividhāḥ</rdg>
+    <rdg wit="#A #Lu1 #H">dvividhāḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.29" source="alignments/SS.1.1.29.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -9652,20 +9885,26 @@
 <listApp>
   <app loc="40,47">
     <lem wit="#K #H">oṣadhyo</lem>
-    <rdg wit="#A"/>
+    <rdg wit="#A #Lu1"/>
     <rdg wit="#N">auṣadhyo</rdg>
   </app>
   <app loc="47,54">
     <lem wit="#K #N #H">vīrudha</lem>
-    <rdg wit="#A">vīrudha, oṣadhaya</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">vīrudha oṣadhaya</rdg>
+      <rdg type="minor" wit="#A">vīrudha, oṣadhaya</rdg>
+    </rdgGrp>
   </app>
   <app loc="62,68">
     <lem wit="#K #N #H">apuṣpā</lem>
-    <rdg wit="#A">apuṣpāḥ</rdg>
+    <rdg wit="#A #Lu1">apuṣpāḥ</rdg>
   </app>
   <app loc="68,79">
     <lem wit="#K #H">phalavantyo</lem>
-    <rdg wit="#A">phalavanto</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">phalavanto</rdg>
+      <rdg type="minor" wit="#Lu1">phalavaṃto</rdg>
+    </rdgGrp>
     <rdg wit="#N"><gap ana="gap in the writing with a cross" extent="1" unit="char" quantity="1"/>lavantyo</rdg>
   </app>
   <app loc="92,106">
@@ -9673,30 +9912,39 @@
       <lem>puṣpaphalo ye tā</lem>
       <rdg type="minor" wit="#K">puṣpapha<cb/>lo ye tā</rdg>
     </rdgGrp>
-    <rdg wit="#A">puṣpaphalavanto</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">puṣpaphalavanto</rdg>
+      <rdg type="minor" wit="#Lu1">
+        <unclear reason="red-smear" cert="medium">puṣpaphalavaṃto </unclear>
+      </rdg>
+    </rdgGrp>
     <rdg wit="#N">puṣpaphalo yye tā</rdg>
   </app>
   <app loc="113,129">
     <lem wit="#K #N #H">phalapākaniṣṭhās</lem>
-    <rdg wit="#A">pratānavatyaḥ stambinyaś ca vīrudhaḥ, phalapākaniṣṭhā</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">pratānavatyaḥ stambinyaś ca vīrudhaḥ phalapākaniṣṭhā</rdg>
+      <rdg type="minor" wit="#A">pratānavatyaḥ stambinyaś ca vīrudhaḥ, phalapākaniṣṭhā</rdg>
+      <rdg type="minor" wit="#Lu1">pratānavatyaḥ staṃbinyaś ca vīrudhaḥ | phalapākaniṣṭhā</rdg>
+    </rdgGrp>
   </app>
   <app loc="129,139">
     <rdgGrp type="lemma" select="#K #H">
       <lem>tv oṣadhyaḥ</lem>
       <rdg type="minor" wit="#H">tv oṣadhya<lb n="3"/>ḥ</rdg>
     </rdgGrp>
-    <rdg wit="#A">oṣa</rdg>
+    <rdg wit="#A #Lu1">oṣa</rdg>
     <rdg wit="#N">tv auṣadhyaḥ</rdg>
   </app>
   <app loc="140,152">
     <lem wit="#H">pratānavatyo</lem>
-    <rdg wit="#A">dha</rdg>
+    <rdg wit="#A #Lu1">dha</rdg>
     <rdg wit="#K">pratānava<gap quantity="1" reason="damaged" unit="akṣara"/></rdg>
     <rdg wit="#N">pratānavantyo</rdg>
   </app>
   <app loc="152,159">
     <lem wit="#K #H">vīrudha</lem>
-    <rdg wit="#A">ya</rdg>
+    <rdg wit="#A #Lu1">ya</rdg>
     <rdg wit="#N">virudha</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.30" source="alignments/SS.1.1.30.xml"><interp type="normalization">
@@ -9719,10 +9967,19 @@
 <listApp>
   <app loc="0,8">
     <lem wit="#K #H"> jaṅgamāḥ</lem>
-    <rdg wit="#A #N">jaṅgamā</rdg>
+    <rdgGrp select="#A #N #Lu1">
+      <rdg type="main">jaṅgamā</rdg>
+      <rdg type="minor" wit="#Lu1">jaṃ<pb n="pdf4" facs="MS%20Lucknow%20CSU%2035114%201-6.pdf#page=4"/> <note place="top" n="pdf4" xml:lang="sa-Latn">maṇi 4</note> <note place="top" n="pdf4" xml:lang="sa-Latn">× 4 · <unclear cert="medium">ta ete</unclear> 5</note> <note type="gloss" place="top" n="pdf4" xml:lang="sa-Latn">= suvarṇasya pārthivatvaṃ gurutvakāṭhinyasthairyādihetu<unclear cert="low">tvāt</unclear> 43</note> <note place="top" n="pdf4" xml:lang="sa-Latn"><unclear cert="low">dū</unclear> 2</note> <note place="top" n="pdf4" xml:lang="sa-Latn">× 4 su 3</note><lb n="1" break="no"/>gamā</rdg>
+    </rdgGrp>
+  </app>
+  <app loc="8,16">
+    <lem wit="#A #K #N #H">khalv api</lem>
+    <rdg wit="#Lu1">
+      <unclear cert="low">api</unclear>
+    </rdg>
   </app>
   <app loc="16,27">
-    <rdgGrp type="lemma" select="#A #N">
+    <rdgGrp type="lemma" select="#A #Lu1 #N">
       <lem>caturvidhāḥ</lem>
       <rdg type="minor" wit="#N">caturvvidhā</rdg>
     </rdgGrp>
@@ -9733,16 +9990,22 @@
   </app>
   <app loc="28,57">
     <lem wit="#H">jarāyujāṇḍajasaṃsvedajodbhidā</lem>
-    <rdg wit="#A">jarāyujāṇḍajasvedajodbhi</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">jarāyujāṇḍajasvedajodbhi</rdg>
+      <rdg type="minor" wit="#Lu1">jarāyujāṃḍaja<unclear cert="medium">svedajo</unclear>dbhi</rdg>
+    </rdgGrp>
     <rdg wit="#K">jarāyujā<cb/><gap quantity="1" reason="damaged" unit="akṣara"/><!-- missing ṇḍa-->jasa<gap quantity="1" reason="damaged" unit="akṣara"/>svedajodbhidāḥ</rdg>
     <rdg wit="#N">jarāyujāṇḍajasasvedajodbhidāḥ</rdg>
   </app>
   <app loc="57,60">
     <lem wit="#K #N #H">iti</lem>
-    <rdg wit="#A">jjāḥ</rdg>
+    <rdg wit="#A #Lu1">jjāḥ</rdg>
   </app>
   <app loc="61,66">
-    <lem wit="#K #N #H">teṣām</lem>
+    <rdgGrp type="lemma" select="#K #Lu1 #N #H">
+      <lem>teṣām</lem>
+      <rdg type="minor" wit="#Lu1">teṣāṃ</rdg>
+    </rdgGrp>
     <rdg wit="#A">tatra</rdg>
   </app>
   <app loc="96,115">
@@ -9750,7 +10013,10 @@
       <lem>khagasarīsṛpasarpās</lem>
       <rdg type="minor" wit="#H">khagasarīsṛpasarppās</rdg>
     </rdgGrp>
-    <rdg wit="#A">khagasarpasarīsṛpaprabhṛtayo</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">khagasarpasarīsṛpaprabhṛtayo</rdg>
+      <rdg type="minor" wit="#Lu1">khagasarpasarīsṛpapra<lb n="2" break="no"/>bhṛtayo</rdg>
+    </rdgGrp>
     <rdg wit="#Kac"><gap quantity="5" reason="damaged" unit="akṣara"/><lb n="2"/>sṛpa s</rdg>
     <rdg wit="#Kpc"><gap quantity="5" reason="damaged" unit="akṣara"/><lb n="2"/>sṛpa sarpā s</rdg>
   </app>
@@ -9759,17 +10025,25 @@
       <lem>tv aṇḍajāḥ</lem>
       <rdg type="minor" wit="#H">tv aṇḍa<lb n="4"/>jāḥ</rdg>
     </rdgGrp>
-    <rdg wit="#A">'ṇḍajāḥ</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">'ṇḍajāḥ</rdg>
+      <rdg type="minor" wit="#Lu1">'ṃḍajāḥ</rdg>
+    </rdgGrp>
   </app>
   <app loc="125,154">
     <lem wit="#K">kṛmikunthapipīlikāprabhṛtayaḥ</lem>
-    <rdg wit="#A">kṛmikīṭapipīlikāprabhṛtayaḥ</rdg>
+    <rdg wit="#A #Lu1">kṛmikīṭapipīlikāprabhṛtayaḥ</rdg>
     <rdg wit="#N">kṛmikuṭṭhapipīlikāprabhṛtayaḥ</rdg>
     <rdg wit="#H">krimiku<unclear>ṣṭha</unclear>pipīlikāprabhṛtayaḥ</rdg>
   </app>
   <app loc="154,165">
     <lem wit="#K #N #H">saṃsvedajāḥ</lem>
-    <rdg wit="#A">svedajāḥ</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">svedajāḥ</rdg>
+      <rdg type="minor" wit="#Lu1">
+        <unclear reason="red-smear" cert="medium">svedajāḥ</unclear>
+      </rdg>
+    </rdgGrp>
   </app>
   <app loc="166,195">
     <rdgGrp type="lemma" select="#K #N #H">
@@ -9777,10 +10051,12 @@
       <rdg type="minor" wit="#K">indragopakamaṇḍūka<cb/>prabhṛtayaś</rdg>
     </rdgGrp>
     <rdg wit="#A">indragopamaṇḍūkaprabhṛtaya</rdg>
+    <rdg wit="#Lu1ac">iṃdragopakamaṃkaprabhṛtaya</rdg>
+    <rdg wit="#Lu1pc">iṃdragopakamaṃḍūkaprabhṛtaya</rdg>
   </app>
   <app loc="195,204">
     <lem wit="#K #N #H">codbhidāḥ</lem>
-    <rdg wit="#A">udbhijjāḥ</rdg>
+    <rdg wit="#A #Lu1">udbhijjāḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.31" source="alignments/SS.1.1.31.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -9805,7 +10081,10 @@
       <lem>tvakpatrapuṣpaphalamūlakandakṣīraniryāsasārasnehasvarasāḥ</lem>
       <rdg type="minor" wit="#H">tvakpatrapuṣpaphalamūlakandakṣīraniryāsasārasnehasva<lb n="5"/>rasāḥ</rdg>
     </rdgGrp>
-    <rdg wit="#A">tvakpatrapuṣpaphalamūlakandaniryāsasvarasādayaḥ</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">tvakpatrapuṣpaphalamūlakandaniryāsasvarasādayaḥ</rdg>
+      <rdg type="minor" wit="#Lu1">tvakpatrapu<lb n="3" break="no"/>ṣpaphalamūlakaṃda<unclear reason="red-smear" cert="medium">niryāsa</unclear>svarasādayaḥ</rdg>
+    </rdgGrp>
     <rdg wit="#N">tvakpatrapuṣpaphalamūlakandakṣīraniryāsasārasnehasvarasā</rdg>
   </app>
   <app loc="103,129">
@@ -9813,7 +10092,7 @@
       <lem>carmaromanakharudhirādayaḥ</lem>
       <rdg type="minor" wit="#H">carmmaromanakharudhirādayaḥ</rdg>
     </rdgGrp>
-    <rdg wit="#A">carmanakharomarudhirādayaḥ</rdg>
+    <rdg wit="#A #Lu1">carmanakharomarudhirādayaḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.32" source="alignments/SS.1.1.32.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -9838,7 +10117,7 @@
       <lem> pārthivas tu</lem>
       <rdg type="minor" wit="#K">pā<unclear reason="damaged">rthi</unclear>vas tu</rdg>
     </rdgGrp>
-    <rdg wit="#A">pārthivāḥ</rdg>
+    <rdg wit="#A #Lu1">pārthivāḥ</rdg>
   </app>
   <app loc="11,29">
     <rdgGrp type="lemma" select="#K #N #H">
@@ -9846,6 +10125,8 @@
       <rdg type="minor" wit="#K #N #H">suvarṇṇarajatādayaḥ</rdg>
     </rdgGrp>
     <rdg wit="#A">suvarṇarajatamaṇimuktāmanaḥśilāmṛtkapālādayaḥ</rdg>
+    <rdg wit="#Lu1ac">suvarṇaraja<unclear reason="ink-blot" cert="medium">ta</unclear> <lb n="4"/><gap reason="stain" quantity="1" unit="akṣara"/>muktāmanaḥśilāharitāla<unclear cert="medium">mṛt</unclear>kapālādayaḥ</rdg>
+    <rdg wit="#Lu1pc">suvarṇaraja<unclear reason="ink-blot" cert="medium">ta</unclear>maṇi <lb n="4"/><gap reason="stain" quantity="1" unit="akṣara"/>muktāmanaḥśilāharitāla<unclear cert="medium">mṛt</unclear>kapālādayaḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.33" source="alignments/SS.1.1.33.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -9870,7 +10151,7 @@
       <lem> kālakṛtās tu</lem>
       <rdg type="minor" wit="#K">kālakṛtās tu<lb n="3"/></rdg>
     </rdgGrp>
-    <rdg wit="#A">kālakṛtāḥ</rdg>
+    <rdg wit="#A #Lu1">kālakṛtāḥ</rdg>
   </app>
   <app loc="11,59">
     <rdgGrp type="lemma" select="#K #N #H">
@@ -9878,15 +10159,18 @@
       <rdg type="minor" wit="#H">pravātanivātātapacchāyātamojyotsnāśītoṣṇavarṣā<lb n="6"/>su</rdg>
     </rdgGrp>
     <rdg wit="#A">pravātanivātātapacchāyājyotsnātamaḥśītoṣṇavarṣā</rdg>
+    <rdg wit="#Lu1ac">pravātanitātapacchāyājyotsnātamaḥśītoṣṇavarṣā</rdg>
+    <rdg wit="#Lu1pc">pravātanivātātapacchāyājyotsnātamaḥśītoṣṇavarṣādu</rdg>
   </app>
   <app loc="59,68">
     <lem wit="#K #H">samplavāḥ</lem>
-    <rdg wit="#A"/>
+    <rdg wit="#A #Lu1ac"/>
+    <rdg wit="#Lu1pc">rdi</rdg>
     <rdg wit="#N">sasamplavāḥ</rdg>
   </app>
   <app loc="69,82">
     <lem wit="#K #N #H">kālaviśeṣās tu</lem>
-    <rdg wit="#A"/>
+    <rdg wit="#A #Lu1"/>
   </app>
   <app loc="82,150">
     <rdgGrp type="lemma" select="#K #N #H">
@@ -9895,6 +10179,8 @@
       <rdg type="minor" wit="#N #H">nimeṣakāṣṭhākalāmuhūrttāhorātrapakṣamāsartvayana samvatsarayugaviśeṣāḥ</rdg>
     </rdgGrp>
     <rdg wit="#A">horātrapakṣamāsartvayanādayaḥ saṃvatsaraviśeṣāḥ</rdg>
+    <rdg wit="#Lu1ac">ho<lb n="5" break="no"/>rātrapakṣamāsartvayana<unclear cert="low">sya</unclear>tsaṃvatsaraviśeṣāḥ</rdg>
+    <rdg wit="#Lu1pc">naho<lb n="5" break="no"/>rātrapakṣamāsartvayana<unclear cert="low">sya</unclear>tsaṃvatsarayugaviśeṣāḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.34" source="alignments/SS.1.1.34.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -9915,7 +10201,7 @@
 </interp>
 <listApp>
   <app loc="0,10">
-    <lem wit="#K #N #H"> svabhāvata</lem>
+    <lem wit="#K #Lu1 #N #H"> svabhāvata</lem>
     <rdg wit="#A">ta ete svabhāvata</rdg>
   </app>
   <app loc="20,55">
@@ -9923,7 +10209,10 @@
       <lem>sañcayaprakopopaśamapratīkārahetavo</lem>
       <rdg type="minor" wit="#K">sañcayaprakopo<cb/>paśamapratīkārahetavo</rdg>
     </rdgGrp>
-    <rdg wit="#A">sañcayaprakopapraśamapratīkārahetavaḥ</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">sañcayaprakopapraśamapratīkārahetavaḥ</rdg>
+      <rdg type="minor" wit="#Lu1">saṃcayaprakopapraśamapratīkārahetavaḥ</rdg>
+    </rdgGrp>
     <rdg wit="#N">sañcayaprakopaśamapratīkārahetavo</rdg>
   </app>
   <app loc="55,63">
@@ -9931,7 +10220,7 @@
       <lem>bhavanti</lem>
       <rdg type="minor" wit="#N">bhavanti |<lb n="2"/></rdg>
     </rdgGrp>
-    <rdg wit="#A"/>
+    <rdg wit="#A #Lu1"/>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.35" source="alignments/SS.1.1.35.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -9951,10 +10240,30 @@
   </desc>
 </interp>
 <listApp>
-  <app loc="0,23">
-    <lem> bhavanti cātra | śārīrāṇāṃ</lem>
-    <rdg wit="#A">bhavanti cātra ślokāḥ- <caesura/> śārīrāṇāṃ</rdg>
-    <rdg wit="#K"><abbr>bha</abbr><ex>vanti cātra</ex>|| śārīrāṇāṃ</rdg>
+  <app loc="0,8">
+    <rdgGrp type="lemma" select="#A #Lu1">
+      <lem> bhavanti</lem>
+      <rdg type="minor" wit="#Lu1">bhavaṃti</rdg>
+    </rdgGrp>
+    <rdgGrp select="#K #N #H">
+      <rdg type="main"/>
+      <rdg type="minor" wit="#K">
+        <abbr>bha</abbr>
+        <ex>vanti cātra</ex>
+      </rdg>
+    </rdgGrp>
+  </app>
+  <app loc="8,13">
+    <lem wit="#A #Lu1">cātra</lem>
+    <rdg wit="#K #N #H"/>
+  </app>
+  <app loc="14,23">
+    <rdgGrp type="lemma" select="#K">
+      <lem>śārīrāṇāṃ</lem>
+      <rdg type="minor" wit="#K">|| śārīrāṇāṃ</rdg>
+    </rdgGrp>
+    <rdg wit="#A">ślokāḥ- <caesura/> śārīrāṇāṃ</rdg>
+    <rdg wit="#Lu1">śārīrāṇāṃ <gap reason="illegible" quantity="1" unit="akṣara" cert="low"/></rdg>
     <rdgGrp select="#N #H">
       <rdg type="main">bha  śārīrāṇāṃ</rdg>
       <rdg type="minor" wit="#N"><expan>bha<ex>vanti cātra</ex></expan> <caesura/> śārīrāṇāṃ</rdg>
@@ -9962,18 +10271,18 @@
     </rdgGrp>
   </app>
   <app loc="35,41">
-    <lem wit="#A #K #H">vargaś</lem>
+    <lem wit="#A #K #Lu1 #H">vargaś</lem>
     <rdg wit="#N">vargeś</rdg>
   </app>
   <app loc="41,52">
-    <rdgGrp type="lemma" select="#A #N #H">
+    <rdgGrp type="lemma" select="#A #Lu1 #N #H">
       <lem>caturvidhaḥ</lem>
       <rdg type="minor" wit="#N #H">caturvvidhaḥ</rdg>
     </rdgGrp>
     <rdg wit="#K">catuvidhaḥ</rdg>
   </app>
   <app loc="77,82">
-    <lem wit="#A #K #H">uktaś</lem>
+    <lem wit="#A #K #Lu1 #H">uktaś</lem>
     <rdg wit="#N">ukta</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.36" source="alignments/SS.1.1.36.xml"><interp type="normalization">
@@ -9996,11 +10305,14 @@
 <listApp>
   <app loc="26,37">
     <lem wit="#K #N #H">nipatanti ha</lem>
-    <rdg wit="#A">nipatanti hi</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">nipatanti hi</rdg>
+      <rdg type="minor" wit="#Lu1">nipataṃti <unclear cert="medium">hi</unclear></rdg>
+    </rdgGrp>
   </app>
   <app loc="48,56">
     <lem wit="#K #N #H">śarīre ca</lem>
-    <rdg wit="#A">śarīre 'nye</rdg>
+    <rdg wit="#A #Lu1">śarīre 'nye</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.37" source="alignments/SS.1.1.37.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -10038,18 +10350,24 @@
 <listApp>
   <app loc="41,49">
     <lem wit="#K #N #H">samāsena</lem>
-    <rdg wit="#A"/>
+    <rdg wit="#A #Lu1"/>
   </app>
   <app loc="59,69">
     <lem wit="#K #N #H">vyākhyātam</lem>
-    <rdg wit="#A">samāsena vyākhyātam</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">samāsena vyākhyātam</rdg>
+      <rdg type="minor" wit="#Lu1">samāsena vyā<lb n="9" break="no"/>khyātaṃ</rdg>
+    </rdgGrp>
   </app>
   <app loc="69,76">
     <lem wit="#K #N #H">bhavati</lem>
-    <rdg wit="#A"/>
+    <rdg wit="#A #Lu1"/>
   </app>
   <app loc="132,158">
-    <lem wit="#A #K">tadaṅgapratyaṅgavikalpāś ca</lem>
+    <rdgGrp type="lemma" select="#A #K #Lu1">
+      <lem>tadaṅgapratyaṅgavikalpāś ca</lem>
+      <rdg type="minor" wit="#Lu1">tadaṃgapratyaṃgavikalpāś ca</rdg>
+    </rdgGrp>
     <rdg wit="#N">tadagadgapratyaṅgavikalpāś ca</rdg>
     <rdg wit="#Hac">tada<lb n="4"/>ṅgāpratyaṅgā vikalpāś ca</rdg>
     <rdg wit="#Hpc">tada<lb n="4"/>ṅgapratyaṅgā vikalpāś ca</rdg>
@@ -10057,6 +10375,8 @@
   <app loc="158,198">
     <lem wit="#K #N #H">tvaṅmāṃsāsirāsnāyvasthisandhiprabhṛtayaḥ</lem>
     <rdg wit="#A">tvaṅmāṃsāsthisirāsnāyuprabhṛtayaḥ</rdg>
+    <rdg wit="#Lu1ac">tvaṅmāṃsirāsnāyuprabhṛ<lb n="10" break="no"/>tayaḥ</rdg>
+    <rdg wit="#Lu1pc">tvaṅmāṃ<gap reason="illegible" quantity="1" unit="akṣara"/>sirāsnāyuprabhṛ<lb n="10" break="no"/>tayaḥ</rdg>
   </app>
   <app loc="199,263">
     <rdgGrp type="lemma" select="#K #H">
@@ -10064,6 +10384,7 @@
       <rdg type="minor" wit="#K">vyādhigrahaṇād vātapittakaphaśoṇi<cb/>tasannipātāgantusvabhāvanimittāḥ</rdg>
     </rdgGrp>
     <rdg wit="#A">vyādhigrahaṇād vātapittakaphaśoṇitasannipātavaiṣamyanimittāḥ</rdg>
+    <rdg wit="#Lu1">vyādhigrahaṇād vātapittakaphaśoṇitasannipātāgaṃtunimittāḥ</rdg>
     <rdg wit="#N">vyādhigrāhaṇād vātapittakaphaśoṇitasannipātāgantusvabhāvanimittāḥ</rdg>
   </app>
   <app loc="279,288">
@@ -10072,19 +10393,21 @@
       <rdg type="minor" wit="#N">vyākhyā<lb n="4"/>tā</rdg>
       <rdg type="minor" wit="#H">vyākhyā<lb n="5"/>tā</rdg>
     </rdgGrp>
-    <rdg wit="#A">vyākhyātāḥ</rdg>
+    <rdg wit="#A #Lu1">vyākhyātāḥ</rdg>
   </app>
   <app loc="288,296">
     <lem wit="#K #H">bhavanti</lem>
-    <rdg wit="#A"/>
-    <rdg wit="#N">bhavasvanti</rdg>
+    <rdg wit="#A #Lu1"/>
+    <rdg wit="#N">bhavasvan</rdg>
   </app>
   <app loc="297,339">
-    <rdgGrp type="lemma" select="#K #N">
+    <rdgGrp type="lemma" select="#K">
       <lem>oṣadhagrahaṇād dravyarasaguṇavīryavipākānām</lem>
       <rdg type="minor" wit="#K">oṣadhagrahaṇād dra<lb n="6"/>vyarasaguṇavīryavipākānām</rdg>
     </rdgGrp>
     <rdg wit="#A">auṣadhagrahaṇād dravyarasaguṇavīryavipākānām</rdg>
+    <rdg wit="#Lu1">auṣadhagrahaṇād <lb n="11"/>dravyaguṇarasavīryavipākānām</rdg>
+    <rdg wit="#N">ti | oṣadhagrahaṇād dravyarasaguṇavīryavipākānām</rdg>
     <rdg wit="#H">oṣadhagrahaṇād dravyarasaguṇavīryavipāko nām</rdg>
   </app>
   <app loc="346,368">
@@ -10092,27 +10415,30 @@
       <lem>kriyāgrahaṇāt snehādīni</lem>
       <rdg type="minor" wit="#N">kriyāgrahaṇāt | snehādīni</rdg>
     </rdgGrp>
+    <rdg wit="#Lu1">kriyāgrahaṇāc chedyādīni</rdg>
     <rdg wit="#Hac">kriyāgrahaṇāt snehā</rdg>
   </app>
   <app loc="368,381">
     <lem wit="#A #K #N #Hpc">cchedyādīni ca</lem>
+    <rdg wit="#Lu1">snehādīni ca</rdg>
     <rdg wit="#Hac">dīni ca</rdg>
   </app>
   <app loc="388,398">
     <lem wit="#K #N #H">upadiṣṭāni</lem>
-    <rdg wit="#A">vyā</rdg>
+    <rdg wit="#A #Lu1">vyā</rdg>
   </app>
   <app loc="398,406">
     <lem wit="#K #N #H">bhavanti</lem>
-    <rdg wit="#A">khyātāni</rdg>
+    <rdg wit="#A #Lu1">khyātāni</rdg>
   </app>
   <app loc="424,427">
     <lem wit="#K #N #H">eva</lem>
-    <rdg wit="#A"/>
+    <rdg wit="#A #Lu1"/>
   </app>
   <app loc="427,441">
     <lem wit="#K">kriyākālādeśaḥ</lem>
     <rdg wit="#A">kriyākālānām ādeśaḥ</rdg>
+    <rdg wit="#Lu1">kriyākālānām ādeśo bhavati</rdg>
     <rdg wit="#N">kriyākālanirdeśaḥ</rdg>
     <rdg wit="#H">kriyākā<lb n="6"/>la<sic ana="dittography">kāla</sic>deśaḥ</rdg>
   </app>
@@ -10135,7 +10461,7 @@
 </interp>
 <listApp>
   <app loc="0,12">
-    <lem wit="#A"> bhavati cātra</lem>
+    <lem wit="#A #Lu1"> bhavati cātra</lem>
     <rdg wit="#K"/>
     <rdg wit="#N #H">
       <expan>bha<ex>vati cātra</ex></expan>
@@ -10143,19 +10469,20 @@
   </app>
   <app loc="41,49">
     <lem>prakītam</lem>
-    <rdgGrp select="#A #K #N #H">
+    <rdgGrp select="#A #K #Lu1 #H #N">
       <rdg type="main">prakīrtitam</rdg>
       <rdg type="minor" wit="#K">prakīrti<cb/>tam</rdg>
+      <rdg type="minor" wit="#Lu1 #H">prakīrtitaṃ</rdg>
       <rdg type="minor" wit="#N">prakīrttitaṃ</rdg>
-      <rdg type="minor" wit="#H">prakīrtitaṃ</rdg>
     </rdgGrp>
   </app>
   <app loc="74,81">
-    <rdgGrp type="lemma" select="#A #Kpc #N #H">
+    <rdgGrp type="lemma" select="#A #Kpc #Lu1 #N #H">
       <lem>vyākhyā</lem>
       <rdg type="minor" wit="#Kpc">
         <unclear reason="smudged">vyākhyā</unclear>
       </rdg>
+      <rdg type="minor" wit="#Lu1"><note type="gloss" place="right" n="pdf4" xml:lang="sa-Latn"><unclear cert="low">…tvarthaḥ</unclear> 6</note> <note type="gloss" place="bottom" n="pdf4" xml:lang="sa-Latn">= <unclear cert="low">khaḍgādi… ghātajānāṃ rogāṇāṃ ca vātādi…</unclear></note> <note type="gloss" place="bottom" n="pdf4" xml:lang="sa-Latn">= <unclear cert="low">mastakavibhuka</unclear> 4</note> <pb n="pdf5" facs="MS%20Lucknow%20CSU%2035114%201-6.pdf#page=5"/> <note place="top" n="pdf5" xml:lang="sa-Latn"><unclear cert="medium">ya</unclear> 6</note> <note place="top" n="pdf5" xml:lang="sa-Latn"><unclear cert="low">dū</unclear> 1</note> <lb n="1"/>vyākhyā</rdg>
     </rdgGrp>
     <rdg wit="#Kac"/>
   </app>
@@ -10177,42 +10504,31 @@
   </desc>
 </interp>
 <listApp>
-  <app loc="0,5">
-    <lem wit="#A #H"> tac ca</lem>
-    <rdg wit="#K #N">ta</rdg>
-  </app>
   <app loc="5,11">
-    <lem wit="#H">viṃśam</lem>
-    <rdg wit="#A">saviṃśam</rdg>
-    <rdg wit="#K #N">c ca viṃśam</rdg>
+    <lem wit="#K #N #H">viṃśam</lem>
+    <rdg wit="#A #Lu1">saviṃśam</rdg>
   </app>
   <app loc="38,42">
     <lem wit="#K #N #H">ceti</lem>
-    <rdg wit="#A"/>
+    <rdg wit="#A #Lu1"/>
   </app>
   <app loc="43,48">
-    <lem wit="#A #K #N">tatra</lem>
+    <lem wit="#A #K #Lu1 #N">tatra</lem>
     <rdg wit="#H">atra</rdg>
   </app>
   <app loc="48,87">
     <lem wit="#N #H">ślokasthānanidānaśārīracikitsitakalpeṣv</lem>
     <rdg wit="#A">sūtranidānaśārīracikitsitakalpeṣv</rdg>
-    <rdg wit="#K">ślokasthānanidānaśārī</rdg>
+    <rdg wit="#K">ślokasthānanidānaśārī <gap quantity="1" reason="damaged" unit="akṣara"/></rdg>
+    <rdg wit="#Lu1"><unclear reason="red-smear" cert="medium">sūtra</unclear>sthānanidānaśārīracikitsitakalpeṣv</rdg>
   </app>
-  <app loc="87,111">
-    <lem>arthavaśād vibhajya uttare</lem>
-    <rdg wit="#A">arthavaśāt saṃvibhajyottare</rdg>
-    <rdg wit="#K">
-      <gap quantity="11" reason="damaged" unit="akṣara"/>
-    </rdg>
-    <rdg wit="#N">arthavaśā</rdg>
-    <rdg wit="#H">arthavasād vibhajya uttare</rdg>
-  </app>
-  <app loc="111,120">
-    <lem wit="#H">vakṣyāmaḥ</lem>
-    <rdg wit="#A">tantre śeṣān arthān vakṣyāmaḥ</rdg>
-    <rdg wit="#K"><gap quantity="1" reason="damaged" unit="akṣara"/><!-- missing racikitsitakalpeṣv arthavasād v-->ibhajya uttare vakṣyāma<cb/>ḥ</rdg>
-    <rdg wit="#N">d vibhajyottare vakṣyāmaḥ</rdg>
+  <app loc="87,120">
+    <lem>arthavaśād vibhajya uttare vakṣyāmaḥ</lem>
+    <rdg wit="#A">arthavaśāt saṃvibhajyottare tantre śeṣān arthān vakṣyāmaḥ</rdg>
+    <rdg wit="#K"><gap quantity="11" reason="damaged" unit="akṣara"/><!-- missing racikitsitakalpeṣv arthavasād v-->ibhajya uttare vakṣyāma<cb/>ḥ</rdg>
+    <rdg wit="#Lu1">arthavaśāt saṃ<lb n="2" break="no"/>vibhajyottara<unclear cert="medium">taṃtre</unclear> śeṣān arthān vyākhyā<unclear cert="low">syā</unclear>maḥ</rdg>
+    <rdg wit="#N">arthavaśād vibhajyottare vakṣyāmaḥ</rdg>
+    <rdg wit="#H">arthavasād vibhajya uttare vakṣyāmaḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.41" source="alignments/SS.1.1.41.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -10232,8 +10548,13 @@
   </desc>
 </interp>
 <listApp>
-  <app loc="0,12">
-    <lem wit="#A"> bhavati cātra</lem>
+  <app loc="0,7">
+    <lem wit="#A"> bhavati</lem>
+    <rdg wit="#K #N #H"/>
+    <rdg wit="#Lu1"><gap reason="ink-blot" quantity="1" unit="akṣara" cert="low"/>bhavati</rdg>
+  </app>
+  <app loc="7,12">
+    <lem wit="#A #Lu1">cātra</lem>
     <rdg wit="#K"/>
     <rdg wit="#N #H">
       <expan>bha<ex>vati cātra</ex></expan>
@@ -10245,12 +10566,17 @@
       <rdg type="minor" wit="#K #H"><caesura/> paṭhet tu yaḥ</rdg>
       <rdg type="minor" wit="#N"><caesura/> pa<unclear reason="scribe may have marked the 'e' in -ṭhe- twice, once before the akṣara and then above">ṭhe</unclear>t tu yaḥ</rdg>
     </rdgGrp>
-    <rdg wit="#A"><caesura/> paṭhed dhi yaḥ</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main"> paṭhed dhi yaḥ</rdg>
+      <rdg type="minor" wit="#A"><caesura/> paṭhed dhi yaḥ</rdg>
+      <rdg type="minor" wit="#Lu1">paṭhed <unclear cert="medium">dhi</unclear> yaḥ</rdg>
+    </rdgGrp>
   </app>
   <app loc="125,132">
     <lem>iyād iti</lem>
     <rdg wit="#A">vrajet</rdg>
     <rdg wit="#K #N #H">iyād</rdg>
+    <rdg wit="#Lu1">vrajed iti</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.1.trailer" source="alignments/SS.1.1.trailer.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -10295,7 +10621,7 @@
 </interp>
 <listApp>
   <app loc="31,44">
-    <rdgGrp type="lemma" select="#A #N #H">
+    <rdgGrp type="lemma" select="#A #Lu1 #N #H">
       <lem>vyākhyāsyāmaḥ</lem>
       <rdg type="minor" wit="#N">
         <abbr type="suspension">vyā</abbr>
@@ -10346,14 +10672,17 @@
 </interp>
 <listApp>
   <app loc="34,106">
-    <lem>anvayavayaḥ śauryaśaucācāravinaya śaktibalamedhādhṛti smṛtipratipattiyuktaṃ</lem>
-    <rdg wit="#A">anvayavayaḥśīlaśauryaśaucācāravinayaśaktibalamedhādhṛtismṛtimatipratipattiyuktaṃ</rdg>
+    <lem>anvayavayaḥśauryaśaucācāravinayaśaktibalamedhādhṛtismṛtipratipattiyuktaṃ</lem>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">anvayavayaḥśīlaśauryaśaucācāravinayaśaktibalamedhādhṛtismṛtimatipratipattiyuktaṃ</rdg>
+      <rdg type="minor" wit="#Lu1">anvayavayaḥśīlaśauryaśaucācāravinayaśaktibalamedhādhṛtismṛtimatipratipa<lb n="5" break="no"/>ttiyuktaṃ</rdg>
+    </rdgGrp>
     <rdg wit="#K">anvayaḥ | vayaḥ<gap quantity="5" reason="damaged" unit="char"/>ravinayaśakti<cb/>valamedhādhṛtismṛtipratipattiyuktaṃ</rdg>
     <rdg wit="#N">anvayaḥ| vayaḥśauryaśaucācāravi<cb/>nayaśaktivalamedhādhṛtismṛtipratipattiyuktan</rdg>
     <rdg wit="#H">anva<lb n="3"/>yaḥ| vayasauryaśaucācāravinayaśaktibalamedhādhṛtismṛtipratipattiyuktaṃ</rdg>
   </app>
   <app loc="180,186">
-    <rdgGrp type="lemma" select="#K #N #H">
+    <rdgGrp type="lemma" select="#K #Lu1 #N #H">
       <lem>śiṣyam</lem>
       <rdg type="minor" wit="#H">śiṣya<lb n="4"/>m</rdg>
     </rdgGrp>
@@ -10365,18 +10694,23 @@
       <rdg type="minor" wit="#N #H">upanayet| sa hi</rdg>
     </rdgGrp>
     <rdg wit="#A">upanaye</rdg>
+    <rdg wit="#Lu1">upa</rdg>
   </app>
   <app loc="199,206">
     <lem wit="#K #N #H">guṇavān</lem>
-    <rdg wit="#A"/>
+    <rdg wit="#A #Lu1"/>
   </app>
   <app loc="206,212">
     <lem wit="#K #N #H">tasmai</lem>
     <rdg wit="#A">t | a</rdg>
+    <rdg wit="#Lu1">
+      <gap reason="damage" quantity="1" unit="akṣara"/>
+    </rdg>
   </app>
   <app loc="212,217">
     <lem wit="#K #N #H">deyam</lem>
     <rdg wit="#A"/>
+    <rdg wit="#Lu1"><gap reason="damage" quantity="2" unit="akṣara"/>ye</rdg>
   </app>
   <app loc="217,220">
     <rdgGrp type="lemma" select="#K #N #H">
@@ -10384,6 +10718,7 @@
       <rdg type="minor" wit="#N">ato||<cb/></rdg>
     </rdgGrp>
     <rdg wit="#A">to</rdg>
+    <rdg wit="#Lu1">d <unclear cert="low">ato</unclear></rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.2.4" source="alignments/SS.1.2.4.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -10405,30 +10740,30 @@
 <listApp>
   <app loc="0,6">
     <lem wit="#K #N #H"> śūdram</lem>
-    <rdg wit="#A"/>
+    <rdg wit="#A #Lu1"/>
   </app>
   <app loc="6,9">
     <lem wit="#K #N #H">api</lem>
-    <rdg wit="#A"/>
+    <rdg wit="#A #Lu1"/>
   </app>
   <app loc="9,19">
     <lem wit="#K #N #H">guṇavantam</lem>
-    <rdg wit="#A"/>
+    <rdg wit="#A #Lu1"/>
   </app>
   <app loc="19,29">
     <lem wit="#K #N #H">anupanītam</lem>
-    <rdg wit="#A"/>
+    <rdg wit="#A #Lu1"/>
   </app>
   <app loc="29,42">
     <lem wit="#K #N #H">adhyāpayed ity</lem>
-    <rdg wit="#A"/>
+    <rdg wit="#A #Lu1"/>
   </app>
   <app loc="42,45">
     <lem wit="#K #N #H">eke</lem>
-    <rdg wit="#A"/>
+    <rdg wit="#A #Lu1"/>
   </app>
   <app loc="79,108">
-    <rdgGrp type="lemma" select="#A #K">
+    <rdgGrp type="lemma" select="#A #K #Lu1">
       <lem>tithikaraṇamuhūrttanakṣatreṣu</lem>
       <rdg type="minor" wit="#A">tithikaraṇamuhūrtanakṣatreṣu</rdg>
     </rdgGrp>
@@ -10437,11 +10772,12 @@
   </app>
   <app loc="128,132">
     <lem wit="#K #N #H">deśe</lem>
-    <rdg wit="#A">same deśe</rdg>
+    <rdg wit="#A #Lu1">same deśe</rdg>
   </app>
   <app loc="132,145">
     <lem wit="#K">gocarmamātraṃ</lem>
     <rdg wit="#A">caturhastaṃ caturasraṃ</rdg>
+    <rdg wit="#Lu1">ca<lb n="7" break="no"/>turasraṃ</rdg>
     <rdg wit="#N">go ca<unclear>rma</unclear> mātraṃ</rdg>
     <rdg wit="#H">go ca <unclear>sma</unclear> mātraṃ</rdg>
   </app>
@@ -10450,8 +10786,9 @@
       <lem>darbhasaṃstaraṇam</lem>
       <rdg type="minor" wit="#K #N">darbha saṃstaraṇam</rdg>
     </rdgGrp>
-    <rdg wit="#A">gomayena, darbhaiḥ saṃstīrya ratnapuṣpalājabhaktair devatāḥ pūjayitvā viprān bhiṣajaś ca</rdg>
-    <rdg wit="#H">darbha saṃstarahitaṃ kṛtvā puṣpair ś ca pūja</rdg>
+    <rdg wit="#A">gomayena, darbhaiḥ saṃstīrya</rdg>
+    <rdg wit="#Lu1">gomayena <unclear cert="medium">darbhasaṃstarasthi</unclear></rdg>
+    <rdg wit="#H">darbha saṃstara</rdg>
   </app>
   <app loc="180,186">
     <rdgGrp type="lemma" select="#K #N">
@@ -10459,68 +10796,54 @@
       <rdg type="minor" wit="#K">a<cb n="2"/>hitaṃ</rdg>
       <rdg type="minor" wit="#N">ahitaṃ<cb/></rdg>
     </rdgGrp>
-    <rdg wit="#A">tatrolli</rdg>
+    <rdg wit="#A">ratna</rdg>
+    <rdg wit="#Lu1"><unclear cert="medium">taṃ</unclear> ratna</rdg>
     <rdg wit="#H"/>
   </app>
   <app loc="186,191">
-    <lem wit="#K #N">kṛtvā</lem>
-    <rdg wit="#A">khyābhyu</rdg>
+    <lem wit="#K">kṛtvā</lem>
+    <rdg wit="#A">puṣpalājabhaktair devatāḥ</rdg>
+    <rdg wit="#Lu1">puṣpalājabhaktair devatā<unclear cert="low">ḥ</unclear></rdg>
+    <rdg wit="#N">kṛ</rdg>
     <rdg wit="#H"/>
   </app>
-  <app loc="191,198">
-    <lem wit="#K">puṣpair</lem>
-    <rdg wit="#A">kṣya ca</rdg>
-    <rdg wit="#N">puṣpai</rdg>
-    <rdg wit="#H"/>
+  <app loc="191,205">
+    <lem>puṣpair dhūpair</lem>
+    <rdg wit="#A">pūjayitvā</rdg>
+    <rdg wit="#K">puṣpair gandhair</rdg>
+    <rdg wit="#Lu1 #N #H"/>
   </app>
-  <app loc="198,212">
-    <rdgGrp type="lemma" select="#N">
-      <lem>dhūpair janvair</lem>
-      <rdg type="minor" wit="#N">
-        <unclear>dhūpair janvair </unclear>
-      </rdg>
-    </rdgGrp>
-    <rdg wit="#A">dakṣiṇato</rdg>
-    <rdg wit="#K #H"/>
+  <app loc="205,220">
+    <lem>janvair bhankais</lem>
+    <rdg wit="#A #Lu1">viprān bhiṣajaś</rdg>
+    <rdg wit="#K #N #H"/>
   </app>
-  <app loc="212,222">
-    <rdgGrp type="lemma" select="#N">
-      <lem>bhankais ca</lem>
-      <rdg type="minor" wit="#N"><unclear/>bha<unclear>nkais</unclear> ca</rdg>
-    </rdgGrp>
-    <rdg wit="#A">brahmāṇaṃ</rdg>
-    <rdg wit="#K">gan</rdg>
-    <rdg wit="#H"/>
-  </app>
-  <app loc="222,231">
-    <rdgGrp type="lemma" select="#N">
-      <lem>pūjayitvā</lem>
-      <rdg type="minor" wit="#N"><metamark n="038.jpg top, last line"/> pūjayitvā</rdg>
-    </rdgGrp>
-    <rdg wit="#A">sthāpayitvā'gnim</rdg>
-    <rdg wit="#K">dhair</rdg>
-    <rdg wit="#H">yitvā<lb n="6"/></rdg>
+  <app loc="220,231">
+    <lem>ca pūjayitvā</lem>
+    <rdg wit="#A">ca, tatrollikhyābhyukṣya ca dakṣiṇato brahmāṇaṃ sthāpayitvā'</rdg>
+    <rdg wit="#K">dhū</rdg>
+    <rdg wit="#Lu1">cā<unclear cert="low">rcya</unclear> tatrollikhyā<lb n="8" break="no"/>bhyukṣya dakṣiṇato brahmāṇaṃ sthāpayitvā</rdg>
+    <rdg wit="#N">tvā puṣpai <unclear>dhūpair janvair </unclear>bha<unclear>nkais</unclear> ca  pūjayitvā</rdg>
+    <rdg wit="#H">hitaṃ</rdg>
   </app>
   <app loc="231,252">
-    <rdgGrp type="lemma" select="#N #H">
-      <lem>palāśodumvarabilvānāṃ</lem>
-      <rdg type="minor" wit="#H">palāśodumbarabilvānāṃ</rdg>
-    </rdgGrp>
-    <rdg wit="#A">upasamādhāya, khadirapalāśadevadārubilvānāṃ</rdg>
-    <rdg wit="#K">dhūpair bhakṣyaiś ca pūjayitvā palāśodumvarabilvānāṃ</rdg>
+    <lem wit="#N">palāśodumvarabilvānāṃ</lem>
+    <rdg wit="#A">gnim upasamādhāya, khadirapalāśadevadārubilvānāṃ</rdg>
+    <rdg wit="#K">pair bhakṣyaiś ca pūjayitvā palāśodumvarabilvānāṃ</rdg>
+    <rdg wit="#Lu1">gnim upasamādhāya khadirapalāśadevadāruvilvānāṃ</rdg>
+    <rdg wit="#H">kṛtvā puṣpair ś ca pūjayitvā<lb n="6"/> palāśodumbarabilvānāṃ</rdg>
   </app>
   <app loc="252,261">
-    <rdgGrp type="lemma" select="#A #K #H">
+    <rdgGrp type="lemma" select="#A #K #Lu1 #H">
       <lem>samidbhir</lem>
-      <rdg type="minor" wit="#A">samidbhiś</rdg>
+      <rdg type="minor" wit="#A #Lu1">samidbhiś</rdg>
     </rdgGrp>
-    <rdg wit="#N">sami</rdg>
+    <rdg wit="#N">samidbhi</rdg>
   </app>
   <app loc="261,267">
-    <lem wit="#H">ghṛtam</lem>
-    <rdg wit="#A">caturṇāṃ vā kṣīrivṛkṣāṇāṃ (nyagrodhodumbarāśvatthamadhūkānāṃ) dadhimadhughṛtā</rdg>
-    <rdg wit="#K">ghṛtam a<lb n="3"/>thaktāni</rdg>
-    <rdg wit="#N">dbhi ghṛtam</rdg>
+    <lem wit="#K #N #H">ghṛtam</lem>
+    <rdg wit="#A">caturṇāṃ vā kṣīrivṛkṣāṇāṃ (nyagrodhodumbarāśvatthamadhūkānāṃ) dadhimadhughṛ</rdg>
+    <rdg wit="#Lu1">caturṇāṃ vā kṣīravṛkṣāṇāṃ <lb n="9"/><unclear cert="low">nyagro</unclear>dhoḍuṃbarāśvatthamadhūkānāṃ dadhimadhughṛ</rdg>
   </app>
   <app loc="267,275">
     <rdgGrp type="lemma" select="#N #H">
@@ -10528,19 +10851,25 @@
       <rdg type="minor" wit="#N">aktābhi<pb ana="A 1267_11_03.jpg lower" facs="4" n="3r"/><lb n="1"/>r</rdg>
       <rdg type="minor" wit="#H">a<unclear extent="1" unit="char"/>ktābhir</rdg>
     </rdgGrp>
-    <rdg wit="#A">ktābhir</rdg>
-    <rdg wit="#K"/>
+    <rdg wit="#A #Lu1">tāktābhir</rdg>
+    <rdg wit="#K">a<lb n="3"/>thaktāni</rdg>
   </app>
   <app loc="275,293">
-    <lem wit="#N">dārvīhaumikenāgnim</lem>
+    <rdgGrp type="lemma" select="#N #H">
+      <lem>dārvīhaumikenāgnim</lem>
+      <rdg type="minor" wit="#H">ddārvīhaumikenāgnim</rdg>
+    </rdgGrp>
     <rdg wit="#A">dārvīhaumikena vidhinā sapraṇavābhir mahāvyāhṛti</rdg>
     <rdg wit="#K">dārvihaumikenāgnim</rdg>
-    <rdg wit="#H">ddārvīhaumikenāgnim upasa</rdg>
+    <rdg wit="#Lu1">dārvīhaumikena vidhinā <gap reason="faded" quantity="2" unit="akṣara"/><unclear cert="low">juhuyā</unclear>t | mahāvyāhṛtis</rdg>
   </app>
   <app loc="293,309">
-    <lem wit="#K #N">upasamādhāyājyañ</lem>
+    <rdgGrp type="lemma" select="#K #N #H">
+      <lem>upasamādhāyājyañ</lem>
+      <rdg type="minor" wit="#H">upasamādhāyājyaṃ</rdg>
+    </rdgGrp>
     <rdg wit="#A">bhiḥ sruveṇājyāhutīr</rdg>
-    <rdg wit="#H">mādhāyājyaṃ</rdg>
+    <rdg wit="#Lu1"/>
   </app>
   <app loc="309,329">
     <rdgGrp type="lemma" select="#K #N">
@@ -10548,6 +10877,7 @@
       <rdg type="minor" wit="#K">juhuyāt pratidevatam</rdg>
     </rdgGrp>
     <rdg wit="#A">juhuyāt, tataḥ pratidaivatam</rdg>
+    <rdg wit="#Lu1">tataḥ pratidaivata<lb n="10" break="no"/>m</rdg>
     <rdg wit="#H">juhuyāt | pratidaivatam</rdg>
   </app>
   <app loc="329,337">
@@ -10555,19 +10885,23 @@
       <lem>ṛṣibhyaḥ</lem>
       <rdg type="minor" wit="#K">ṛṣibhyaḥ<cb n="1"/></rdg>
     </rdgGrp>
-    <rdg wit="#A">ṛṣīṃś</rdg>
+    <rdg wit="#A #Lu1">ṛṣīṃś</rdg>
     <rdg wit="#H">ṛṣībhyaḥ</rdg>
   </app>
   <app loc="337,343">
     <lem wit="#K #N #H">śiṣyaṃ</lem>
-    <rdg wit="#A">ca</rdg>
+    <rdg wit="#A #Lu1">ca</rdg>
   </app>
   <app loc="354,361">
     <rdgGrp type="lemma" select="#K #N #H">
       <lem>kārayet</lem>
       <rdg type="minor" wit="#N">kā<cb/>rayet</rdg>
     </rdgGrp>
-    <rdg wit="#A">kuryāt , śiṣyam api kārayet</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">kuryāt  śiṣyam api kārayet</rdg>
+      <rdg type="minor" wit="#A">kuryāt , śiṣyam api kārayet</rdg>
+      <rdg type="minor" wit="#Lu1">kuryāt | śiṣyam api kārayet</rdg>
+    </rdgGrp>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.2.5" source="alignments/SS.1.2.5.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -10588,16 +10922,17 @@
 </interp>
 <listApp>
   <app loc="0,9">
-    <lem wit="#A #K #H"> brāhmaṇas</lem>
+    <lem wit="#A #K #Lu1 #H"> brāhmaṇas</lem>
     <rdg wit="#N">brāhmaṇaṃ</rdg>
   </app>
   <app loc="17,24">
     <lem wit="#K #N #H">rājanyo</lem>
     <rdg wit="#A">varṇānām upanayanaṃ kartum arhati, (rājanyo</rdg>
+    <rdg wit="#Lu1">api varṇānām upanayanaṃ <unclear cert="low">kuryāt</unclear> | rājanyo</rdg>
   </app>
   <app loc="24,32">
     <lem wit="#N">dvayasyā</lem>
-    <rdg wit="#A #K #H">dvayasya</rdg>
+    <rdg wit="#A #K #Lu1 #H">dvayasya</rdg>
   </app>
   <app loc="38,50">
     <rdgGrp type="lemma" select="#K #N">
@@ -10605,6 +10940,7 @@
       <rdg type="minor" wit="#K">vaiśyasyaiva</rdg>
     </rdgGrp>
     <rdg wit="#A">vaiśyasyaiveti;) śūdram api kulaguṇasampannaṃ mantravarjam anupanītam adhyāpayed ity eke</rdg>
+    <rdg wit="#Lu1">vaiśyasyaiveti</rdg>
     <rdg wit="#H">vai<unclear>śya</unclear>syaiva</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.2.6" source="alignments/SS.1.2.6.xml"><interp type="normalization">
@@ -10627,12 +10963,16 @@
 <listApp>
   <app loc="4,9">
     <lem wit="#K #H">'gniṃ</lem>
-    <rdg wit="#A">'gniṃ triḥ</rdg>
+    <rdg wit="#A #Lu1">'gniṃ triḥ</rdg>
     <rdg wit="#N">gniṃ</rdg>
   </app>
   <app loc="34,119">
-    <lem>brūyāt | kāmakrodhalobhamohamānāhaṃkārerṣyāmātsarya pārūṣyapaiśunyānṛtālasyāsyayaśasyāni</lem>
-    <rdg wit="#A">brūyāt- kāmakrodhalobhamohamānāhaṅkārerṣyāpāruṣyapaiśunyānṛtālasyāyaśasyāni</rdg>
+    <lem>brūyāt | kāmakrodhalobhamohamānāhaṃkārerṣyāmātsaryapārūṣyapaiśunyānṛtālasyāsyayaśasyāni</lem>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">brūyāt kāmakrodhalobhamohamānāhaṅkārerṣyāpāruṣyapaiśunyānṛtālasyāyaśasyāni</rdg>
+      <rdg type="minor" wit="#A">brūyāt- kāmakrodhalobhamohamānāhaṅkārerṣyāpāruṣyapaiśunyānṛtālasyāyaśasyāni</rdg>
+      <rdg type="minor" wit="#Lu1">brūyāt | kāmakro<lb n="12" break="no"/>dhalobhamohamānāhaṃkārerṣyāpāruṣyapaiśunyānṛtālasyāyaśasyāni</rdg>
+    </rdgGrp>
     <rdg wit="#K">brūyāt | kāmakrodhalobhamohamānāhaṅk<sic>a</sic>rerṣyāmātsaryaparu<sic>ṣa</sic>paiśunyānṛ<lb n="4"/>tālasyātyayaśasyāni</rdg>
     <rdg wit="#N"><unclear>vrū</unclear>yāt| kā<cb/>makrodhalobhamohamānāhaṃkārerṣyāmātsarya<unclear>rūṣa</unclear>paiśunyānṛtālasyāsyayaśasyāni</rdg>
     <rdg wit="#H">brūyāt| kāmakrodhalobhamohamānāhaṃkārerṣyāmātsa<unclear>rya</unclear>pāruṣyapaiśunyānṛtālasyā<lb n="2"/>yaśasyāni</rdg>
@@ -10642,16 +10982,16 @@
       <lem>kāṣāyavāsasā</lem>
       <rdg type="minor" wit="#N">kā<lb n="2"/>ṣāyavāsasā</rdg>
     </rdgGrp>
-    <rdg wit="#A"/>
+    <rdg wit="#A #Lu1"/>
     <rdg wit="#H">kaṣāyavāsasā</rdg>
   </app>
   <app loc="136,150">
-    <lem wit="#A #K #N">nīcanakharomṇā</lem>
+    <lem wit="#A #K #Lu1 #N">nīcanakharomṇā</lem>
     <rdg wit="#H">nīcanakharomnāṃ</rdg>
   </app>
   <app loc="150,159">
     <lem wit="#K #N">trirātraṃ</lem>
-    <rdg wit="#A"/>
+    <rdg wit="#A #Lu1"/>
     <rdg wit="#H">trivāraṃ</rdg>
   </app>
   <app loc="165,196">
@@ -10661,6 +11001,11 @@
       <rdg type="minor" wit="#H">satyabrahmaca<unclear>ryā</unclear>bhivādanapareṇa</rdg>
     </rdgGrp>
     <rdg wit="#A">kaṣāyavāsasā satyavratabrahmacaryābhivādanatatpareṇāvaśyaṃ</rdg>
+    <rdg wit="#Lu1">kaṣāyavāsasā satyabra<pb n="pdf6" facs="MS%20Lucknow%20CSU%2035114%201-6.pdf#page=6"/> <note place="top" n="pdf6" xml:lang="sa-Latn">× ātmīya / <unclear cert="medium">loka</unclear> 6</note> <note type="gloss" place="top" n="pdf6" xml:lang="sa-Latn">= <unclear cert="low">aṣṭamyādyavasthāna</unclear> 6 × <gap reason="ink-blot" quantity="1" unit="akṣara"/>vasāna 1</note> <note type="gloss" place="top" n="pdf6" xml:lang="sa-Latn">× <unclear cert="low">ye</unclear> 6 = kṛṣṇapakṣāvasāne 5</note> <note type="gloss" place="top" n="pdf6" xml:lang="sa-Latn">= kṛṣṇapakṣāṣṭamī<unclear cert="low">ye yau</unclear> dvau divasau caturdaśīpratipadau 5</note><lb n="1" break="no"/>hmacaryābhivādanatatpareṇāvaśyaṃ</rdg>
+  </app>
+  <app loc="196,207">
+    <lem wit="#A #K #Lu1pc #N #H">bhavitavyaṃ</lem>
+    <rdg wit="#Lu1ac"/>
   </app>
   <app loc="208,261">
     <rdgGrp type="lemma" select="#N">
@@ -10669,27 +11014,40 @@
     </rdgGrp>
     <rdg wit="#A">madanumatasthānagamanaśayanāsanabhojanādhyayanapareṇa</rdg>
     <rdg wit="#K">mamānumatasthānagamanaśayanāsanabhojanādhyāyanapareṇa</rdg>
+    <rdg wit="#Lu1">mad anumatasthānagamanaśayanāsanabhojanādhyāyanapareṇa</rdg>
     <rdg wit="#H">mamānumate sthānagamanaśayanāśana<lb n="3"/>bhojanādhyayanapareṇa</rdg>
   </app>
   <app loc="296,303">
     <lem wit="#K">'nyathā</lem>
-    <rdg wit="#A">'nyathā te</rdg>
+    <rdg wit="#A #Lu1">'nyathā te</rdg>
     <rdg wit="#N #H">nyathā</rdg>
+  </app>
+  <app loc="323,330">
+    <rdgGrp type="lemma" select="#A #K #N #H">
+      <lem>bhavaty</lem>
+      <rdg type="minor" wit="#A #H">bhavati</rdg>
+      <rdg type="minor" wit="#N">bhava<cb n="2"/>ty</rdg>
+    </rdgGrp>
+    <rdg wit="#Lu1">
+      <unclear cert="low">'sa</unclear>
+    </rdg>
   </app>
   <app loc="330,338">
     <lem wit="#A #N #H">aphalā ca</lem>
     <rdg wit="#K">aphalā</rdg>
+    <rdg wit="#Lu1"><unclear cert="low">phalā</unclear> ca</rdg>
   </app>
   <app loc="347,356">
     <rdgGrp type="lemma" select="#A #K #N">
       <lem>prākāśyaṃ</lem>
       <rdg type="minor" wit="#K">prākāśyam</rdg>
     </rdgGrp>
+    <rdg wit="#Lu1">prakāś<unclear cert="medium">yaṃ</unclear></rdg>
     <rdg wit="#H">prākāsyaṃ</rdg>
   </app>
   <app loc="356,365">
     <lem wit="#K #N #H">prāpnuyāt</lem>
-    <rdg wit="#A">prāpnoti</rdg>
+    <rdg wit="#A #Lu1">prāpnoti</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.2.7" source="alignments/SS.1.2.7.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -10710,7 +11068,7 @@
 </interp>
 <listApp>
   <app loc="11,27">
-    <rdgGrp type="lemma" select="#A #K #N">
+    <rdgGrp type="lemma" select="#A #K #Lu1 #N">
       <lem>samyag varttamāne</lem>
       <rdg type="minor" wit="#A">samyag vartamāne</rdg>
     </rdgGrp>
@@ -10721,18 +11079,24 @@
       <lem>ananyathādarśā</lem>
       <rdg type="minor" wit="#N">ananyathāda<unclear>rśā</unclear></rdg>
     </rdgGrp>
-    <rdg wit="#A">anyathādarśī</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">anyathādarśī</rdg>
+      <rdg type="minor" wit="#Lu1">anya<lb n="3" break="no"/>thādarśī</rdg>
+    </rdgGrp>
     <rdg wit="#K">ananyathādarśī</rdg>
   </app>
   <app loc="45,56">
     <lem wit="#Kpc #H">syāt tadaiva</lem>
-    <rdg wit="#A">syām</rdg>
+    <rdg wit="#A #Lu1">syām</rdg>
     <rdg wit="#Kac">syāt tadai</rdg>
     <rdg wit="#N">syāt tad eva<lb n="3"/></rdg>
   </app>
   <app loc="56,83">
     <lem wit="#N">nāsaubhāgyavidyāphalabhāk ca</lem>
-    <rdg wit="#A">enobhāg bha</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">enobhā</rdg>
+      <rdg type="minor" wit="#Lu1">eno<unclear cert="medium">bhā</unclear></rdg>
+    </rdgGrp>
     <rdg wit="#K #H">na saubhāgyavidyāphalabhāk ca</rdg>
   </app>
   <app loc="83,91">
@@ -10740,7 +11104,10 @@
       <lem>bhaveyaṃ</lem>
       <rdg type="minor" wit="#K">bhaveyaṃ<cb/></rdg>
     </rdgGrp>
-    <rdg wit="#A">veyam aphalavidyaś ca</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">g bhaveyam aphalavidyaś ca</rdg>
+      <rdg type="minor" wit="#Lu1"><unclear cert="medium">g bhaveyam</unclear> aphalavidyaś ca</rdg>
+    </rdgGrp>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.2.7.a" source="alignments/SS.1.2.7.a.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -10798,7 +11165,7 @@
       <lem> tasmād dvijadaridrasādhvanāthābhyupagatapāśaṇḍasthitānām</lem>
       <rdg type="minor" wit="#N">tasmād dvi<cb/>jadaridrasādhvanāthābhyupagatapāśaṇḍasthitānām</rdg>
     </rdgGrp>
-    <rdg wit="#A">dvijagurudaridramitrapravrajitopanatasādhvanāthābhyupagatānāṃ</rdg>
+    <rdg wit="#A #Lu1">dvijagurudaridramitrapravrajitopanatasādhvanāthābhyupagatānāṃ</rdg>
     <rdg wit="#K">tasmād dvijadaridrasādhvanāthābhyupagatapāṣaṇḍasthitānām</rdg>
     <rdg wit="#H">tasmā dvijadaridrasādhva<lb n="5"/>nāthābhyupagata<unclear>pāṣaṇḍ</unclear>sthitānām</rdg>
   </app>
@@ -10808,16 +11175,27 @@
       <rdg type="minor" wit="#K">ātmabā<cb n="2"/>ndhavānām</rdg>
       <rdg type="minor" wit="#N">ātmavāndhavānām</rdg>
     </rdgGrp>
-    <rdg wit="#A">cātmabāndhavānām</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">cātmabāndhavānām</rdg>
+      <rdg type="minor" wit="#Lu1">cātmabāṃdhavānā<lb n="4" break="no"/>m</rdg>
+    </rdgGrp>
   </app>
   <app loc="70,85">
     <lem wit="#N">ivātmabheṣajaiḥ</lem>
     <rdg wit="#A">iva svabhaiṣajaiḥ</rdg>
     <rdg wit="#K #H">iva ātmabheṣajaiḥ</rdg>
+    <rdg wit="#Lu1">iva svair bheṣajaiḥ</rdg>
+  </app>
+  <app loc="86,100">
+    <rdgGrp type="lemma" select="#A #K #N #H">
+      <lem>pratikartavyam</lem>
+      <rdg type="minor" wit="#K">pratikarttavyam</rdg>
+    </rdgGrp>
+    <rdg wit="#Lu1">pratikarma karttavyam</rdg>
   </app>
   <app loc="104,109">
     <lem wit="#A #K #N">sādhu</lem>
-    <rdg wit="#H">sādhur</rdg>
+    <rdg wit="#Lu1 #H">sādhur</rdg>
   </app>
   <app loc="117,154">
     <lem wit="#N">vyādhaśākunikapatitapāpakarttṝṇāñ ca na</lem>
@@ -10826,17 +11204,23 @@
       <rdg type="main">vyādhasākunikapatitayāpakarttṝṇāñ ca na</rdg>
       <rdg type="minor" wit="#K">vyādhasākunikapatitayāpakar<unclear reason="illegible">ttṝ</unclear><lb n="6"/>ṇāñ ca na</rdg>
     </rdgGrp>
+    <rdg wit="#Lu1ac">vyādhaśākunikapatitapāpakāriṇāṃ na</rdg>
+    <rdg wit="#Lu1pc">vyādhaśākunikapatita<unclear cert="low">pāpī</unclear>pāpakāriṇāṃ na</rdg>
   </app>
   <app loc="173,178">
-    <lem wit="#A #K #N">vidyā</lem>
+    <lem wit="#A #K #Lu1 #N">vidyā</lem>
     <rdg wit="#H">vidyā<unclear>ṃ</unclear></rdg>
+  </app>
+  <app loc="178,187">
+    <lem wit="#A #K #N #H">prakāśate</lem>
+    <rdg wit="#Lu1">prakāśyate</rdg>
   </app>
   <app loc="188,210">
     <rdgGrp type="lemma" select="#N">
       <lem>mitradharmakāmayaśāṃsi</lem>
       <rdg type="minor" wit="#N">mitradharmakāmaya<lb n="4"/>śāṃ<unclear>si </unclear></rdg>
     </rdgGrp>
-    <rdg wit="#A">mitrayaśodharmārthakāmāṃś</rdg>
+    <rdg wit="#A #Lu1">mitrayaśodharmārthakā</rdg>
     <rdgGrp select="#K #H">
       <rdg type="main">mitradharmakāmayaśansi</rdg>
       <rdg type="minor" wit="#H">mittradharmmakāmayaśansi</rdg>
@@ -10847,7 +11231,7 @@
       <lem>cāvāpnoti</lem>
       <rdg type="minor" wit="#N"><unclear>cā</unclear>vāpnoti</rdg>
     </rdgGrp>
-    <rdg wit="#A">ca prāpnoti</rdg>
+    <rdg wit="#A #Lu1">māṃś ca prāpnoti</rdg>
     <rdg wit="#Kac">vāpnoti</rdg>
     <rdg wit="#Hac">vāprāpnoti</rdg>
     <rdg wit="#Hpc">cāvāprāpnoti</rdg>
@@ -10873,19 +11257,20 @@
   <app loc="0,25">
     <lem> bhavataś cātra || kṛṣṇāṣṭamī</lem>
     <rdg wit="#A">bhavataś cātra <caesura/> kṛṣṇe 'ṣṭamī</rdg>
-    <rdgGrp select="#K #N">
+    <rdgGrp select="#K #Lu1 #N">
       <rdg type="main">   kṛṣṇāṣṭamī</rdg>
       <rdg type="minor" wit="#K"><abbr>bha</abbr><ex>vanti cātra</ex> || <cb n="1"/> kṛṣṇāṣṭamī</rdg>
+      <rdg type="minor" wit="#Lu1">kṛṣṇāṣṭamī</rdg>
       <rdg type="minor" wit="#N"><abbr>bha</abbr><ex>vataś cātra</ex> || kṛṣṇāṣṭamī</rdg>
     </rdgGrp>
     <rdg wit="#H"><abbr>bha</abbr><ex>vati cātra</ex> || kṛ<unclear>ṣtta</unclear>ṣūmīn</rdg>
   </app>
   <app loc="25,35">
-    <lem wit="#A #H">tannidhane</lem>
+    <lem wit="#A #Lu1 #H">tannidhane</lem>
     <rdg wit="#K #N">ttannidhane</rdg>
   </app>
   <app loc="35,43">
-    <lem wit="#A #K #N">'hanī dve</lem>
+    <lem wit="#A #K #Lu1 #N">'hanī dve</lem>
     <rdg wit="#H">hanī dve <caesura/> <gap n="1" unit="char" quantity="1"/></rdg>
   </app>
   <app loc="43,52">
@@ -10894,20 +11279,30 @@
       <rdg type="minor" wit="#K"><caesura/> śuklādaye</rdg>
       <rdg type="minor" wit="#N"><caesura/> śuklādaye'</rdg>
     </rdgGrp>
-    <rdg wit="#A"><caesura/> śukle ta</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main"> śukle ta</rdg>
+      <rdg type="minor" wit="#A"><caesura/> śukle ta</rdg>
+      <rdg type="minor" wit="#Lu1">śukle ta</rdg>
+    </rdgGrp>
     <rdg wit="#H">śukle <unclear>da</unclear>ye</rdg>
   </app>
   <app loc="52,55">
     <lem wit="#K">'py</lem>
-    <rdg wit="#A">thā'py</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main">thā'py</rdg>
+      <rdg type="minor" wit="#Lu1">thāpy</rdg>
+    </rdgGrp>
     <rdg wit="#N #H">py</rdg>
   </app>
   <app loc="59,63">
-    <lem wit="#H">ahar</lem>
+    <lem wit="#Lu1 #H">ahar</lem>
     <rdg wit="#A #K #N">aha</rdg>
   </app>
   <app loc="63,74">
-    <lem wit="#Hac">dvisandhyaṃ</lem>
+    <rdgGrp type="lemma" select="#Lu1 #Hac">
+      <lem>dvisandhyaṃ</lem>
+      <rdg type="minor" wit="#Lu1">dvisaṃdhyaṃ</rdg>
+    </rdgGrp>
     <rdgGrp select="#A #K #N">
       <rdg type="main">rdvisandhyam</rdg>
       <rdg type="minor" wit="#K #N">rdvisandhyaṃ</rdg>
@@ -10936,6 +11331,7 @@
     <lem wit="#N"> śmaśānayānādhvatanāhaveṣu</lem>
     <rdg wit="#A #H">śmaśānayānādyatanāhaveṣu</rdg>
     <rdg wit="#K">śmaśānayānā<unclear>dhya</unclear>tanāhaveṣu</rdg>
+    <rdg wit="#Lu1">śmaśānayānā<unclear cert="medium">ya</unclear>tanāhaveṣu</rdg>
   </app>
   <app loc="25,51">
     <rdgGrp type="lemma" select="#K">
@@ -10943,23 +11339,25 @@
       <rdg type="minor" wit="#K"><caesura/> tathotsavotpātikadarśaneṣu</rdg>
     </rdgGrp>
     <rdg wit="#A"><caesura/> mahotsavautpātikadarśaneṣu</rdg>
+    <rdg wit="#Lu1">mahotsavotpātikadarśaneṣu</rdg>
     <rdg wit="#N"><caesura/> tathautsavaotpātikadarśaneṣu</rdg>
     <rdg wit="#H"><caesura/> tathotsavotyātikadarśaneṣu</rdg>
   </app>
   <app loc="52,61">
-    <rdgGrp type="lemma" select="#A #K #N">
+    <rdgGrp type="lemma" select="#A #K #Lu1 #N">
       <lem>nādhyeyam</lem>
       <rdg type="minor" wit="#A #K"><caesura/> nādhyeyam</rdg>
+      <rdg type="minor" wit="#Lu1">nādhyeya<lb n="7" break="no"/>m</rdg>
       <rdg type="minor" wit="#N"><caesura/> nādhyeya<cb n="2"/>m</rdg>
     </rdgGrp>
     <rdg wit="#H"><caesura/> nādhyoyam</rdg>
   </app>
   <app loc="61,69">
-    <lem wit="#A #N #H">anyeṣu ca</lem>
+    <lem wit="#A #Lu1 #N #H">anyeṣu ca</lem>
     <rdg wit="#K">anye</rdg>
   </app>
   <app loc="69,73">
-    <lem wit="#A #N #H">yeṣu</lem>
+    <lem wit="#A #Lu1 #N #H">yeṣu</lem>
     <rdg wit="#K">ṣu</rdg>
   </app>
   <app loc="73,88">
@@ -10967,9 +11365,10 @@
       <lem>viprāṇṇ ādhīyate</lem>
       <rdg type="minor" wit="#N">viprāṇ <caesura/> ṇādhīyate</rdg>
     </rdgGrp>
-    <rdgGrp select="#A #H">
+    <rdgGrp select="#A #Lu1 #H">
       <rdg type="main">viprā  nādhīyate</rdg>
       <rdg type="minor" wit="#A">viprā <caesura/> nādhīyate</rdg>
+      <rdg type="minor" wit="#Lu1">viprā nādhīyate</rdg>
       <rdg type="minor" wit="#H">viprā <caesura/> <unclear>nā</unclear>dhīyate</rdg>
     </rdgGrp>
     <rdg wit="#K">viprā <damage n="3" unit="char"/> <caesura/> <lb n="7"/>yate</rdg>
@@ -10996,6 +11395,7 @@
     <lem wit="#N #H"> iti</lem>
     <rdg wit="#A">iti suśrutasaṃhitāyāṃ sūtrasthāne śiṣyopanayanīyo nāma dvitīyo 'dhyāyaḥ</rdg>
     <rdg wit="#K">iti || ❈</rdg>
+    <rdg wit="#Lu1">|| iti sūtrasthāne dvitīyo 'dhyāyaḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.3.1" source="alignments/SS.1.3.1.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -11016,9 +11416,10 @@
 </interp>
 <listApp>
   <app loc="6,28">
-    <rdgGrp type="lemma" select="#A #H">
+    <rdgGrp type="lemma" select="#A #Lu1 #H">
       <lem>'dhyayanasampradānīyaṃ</lem>
       <rdg type="minor" wit="#A">'dhyayanasaṃpradānīyam</rdg>
+      <rdg type="minor" wit="#Lu1">'dhyayanasaṃpradā<lb n="8" break="no"/>nīyam</rdg>
       <rdg type="minor" wit="#H">'dhyayanasaṃpradānīyaṃ</rdg>
     </rdgGrp>
     <rdgGrp select="#K #N">
@@ -11029,7 +11430,7 @@
   </app>
   <app loc="28,41">
     <lem wit="#H">vyākhyāsyāmaḥ</lem>
-    <rdg wit="#A">adhyāyaṃ vyākhyāsyāmaḥ</rdg>
+    <rdg wit="#A #Lu1">adhyāyaṃ vyākhyāsyāmaḥ</rdg>
     <rdg wit="#K #N"/>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.3.2" source="alignments/SS.1.3.2.xml"><interp type="normalization">
@@ -11075,16 +11476,16 @@
 <listApp>
   <app loc="48,52">
     <lem wit="#K #N #H">ceti</lem>
-    <rdg wit="#A"/>
+    <rdg wit="#A #Lu1"/>
   </app>
   <app loc="59,70">
     <lem wit="#K">ślokasthāne</lem>
-    <rdg wit="#A">sūtrasthānam</rdg>
+    <rdg wit="#A #Lu1">sūtrasthānam</rdg>
     <rdg wit="#N">ślokasthane hy</rdg>
     <rdg wit="#H"><gap n="2" unit="akṣara" quantity="1"/>sthā<lb n="3"/>ne</rdg>
   </app>
   <app loc="70,78">
-    <rdgGrp type="lemma" select="#A #K">
+    <rdgGrp type="lemma" select="#A #K #Lu1">
       <lem>adhyāyāḥ</lem>
       <rdg type="minor" wit="#K"><unclear>a</unclear>dhyāyāḥ</rdg>
     </rdgGrp>
@@ -11092,17 +11493,18 @@
     <rdg wit="#H">dhyāyāḥ</rdg>
   </app>
   <app loc="78,99">
-    <rdgGrp type="lemma" select="#A #K #N">
+    <rdgGrp type="lemma" select="#A #K #Lu1 #N">
       <lem>ṣaṭcatvāriṃśat | ṣoḍaśa</lem>
       <rdg type="minor" wit="#A">ṣaṭcatvāriṃśat, ṣoḍaśa</rdg>
       <rdg type="minor" wit="#K">ṣaṭcatvāriṃśat |<pb facs="3v"/> ṣoḍaśa</rdg>
+      <rdg type="minor" wit="#Lu1">ṣaṭcatvāriṃśat || <lb n="9"/>ṣoḍaśa</rdg>
       <rdg type="minor" wit="#N">ṣaṭca<cb/>tvāriṃśat | ṣoḍaśa</rdg>
     </rdgGrp>
     <rdg wit="#H">ṣaṭcatvāriṃśat | ṣoḍśa</rdg>
   </app>
   <app loc="121,142">
     <lem wit="#K">catvāriśac cikitsitāni</lem>
-    <rdg wit="#A #H">catvāriṃśac cikitsitāni</rdg>
+    <rdg wit="#A #Lu1 #H">catvāriṃśac cikitsitāni</rdg>
     <rdg wit="#N">catvāriṃśa cikitsitāni</rdg>
   </app>
   <app loc="156,164">
@@ -11110,12 +11512,16 @@
       <lem>bhavanti</lem>
       <rdg type="minor" wit="#K">bhavaṃti</rdg>
     </rdgGrp>
-    <rdg wit="#A">ta</rdg>
+    <rdg wit="#A">tad uttaraṃ</rdg>
+    <rdg wit="#Lu1">tad uttaraṃ <unclear cert="low">paṃ</unclear></rdg>
     <rdg wit="#H"><gap extent="1" unit="line" quantity="1"/> bhavanti</rdg>
   </app>
   <app loc="164,169">
     <lem wit="#K #N">cātra</lem>
-    <rdg wit="#A">d uttaraṃ ṣaṭṣaṣṭiḥ</rdg>
+    <rdg wit="#A">ṣaṭṣaṣṭiḥ</rdg>
+    <rdg wit="#Lu1">
+      <unclear cert="low">caṣaṣṭhiḥ</unclear>
+    </rdg>
     <rdg wit="#H">cātra ślokāḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.3.4" source="alignments/SS.1.3.4.xml"><interp type="normalization">
@@ -11136,23 +11542,32 @@
   </desc>
 </interp>
 <listApp>
+  <app loc="11,21">
+    <rdgGrp type="lemma" select="#A #K #N #H">
+      <lem>śiṣyanayas</lem>
+      <rdg type="minor" wit="#H">śiṣyanaya<lb n="4"/>s</rdg>
+    </rdgGrp>
+    <rdg wit="#Lu1">śiṣyopana<lb n="10" break="no"/>yanas</rdg>
+  </app>
   <app loc="42,62">
-    <rdgGrp type="lemma" select="#K #H">
+    <rdgGrp type="lemma" select="#K #Lu1 #H">
       <lem>prabhāṣaṇāgraharaṇaḥ</lem>
       <rdg type="minor" wit="#K">
         <caesura/>
         <unclear reason="torn">prabhāṣaṇāgraharaṇaḥ | </unclear>
       </rdg>
+      <rdg type="minor" wit="#Lu1">prabhāṣaṇāgraharaṇa</rdg>
       <rdg type="minor" wit="#H"><caesura/> prabhāṣaṇāgraharaṇaḥ</rdg>
     </rdgGrp>
     <rdg wit="#A"><caesura/> prabhāṣaṇāgraharaṇāv</rdg>
     <rdg wit="#N"><caesura/> prabhāṣaṇāgraha||<cb/>||ṇaḥ</rdg>
   </app>
   <app loc="63,74">
-    <rdgGrp type="lemma" select="#A #K #N">
+    <rdgGrp type="lemma" select="#A #K #Lu1 #N">
       <lem>ṛtucaryātha</lem>
       <rdg type="minor" wit="#A">ṛtucaryā'tha</rdg>
       <rdg type="minor" wit="#K"><unclear reason="torn">ṛ</unclear>tucaryātha</rdg>
+      <rdg type="minor" wit="#Lu1">ṛtucaryā<unclear cert="low">tha </unclear></rdg>
     </rdgGrp>
     <rdg wit="#H">caryātha</rdg>
   </app>
@@ -11177,14 +11592,18 @@
   <app loc="50,70">
     <lem>jalaukākhyāvadhyāyau</lem>
     <rdg wit="#A">jalaukākhyo hy adhyāyo</rdg>
-    <rdg wit="#K">jalaukā<cb/>khyāv adhyāyau</rdg>
+    <rdgGrp select="#K #Lu1">
+      <rdg type="main">jalaukākhyāv adhyāyau</rdg>
+      <rdg type="minor" wit="#K">jalaukā<cb/>khyāv adhyāyau</rdg>
+    </rdgGrp>
     <rdg wit="#N">jalaukākhyānadhyāyo</rdg>
     <rdg wit="#H">jalaukākhyāv adhyāyo</rdg>
   </app>
   <app loc="70,84">
-    <rdgGrp type="lemma" select="#A #K #H">
+    <rdgGrp type="lemma" select="#A #K #Lu1 #H">
       <lem>raktavarṇṇanaṃ</lem>
       <rdg type="minor" wit="#A">raktavarṇanam</rdg>
+      <rdg type="minor" wit="#Lu1">raktavarṇanaṃ</rdg>
       <rdg type="minor" wit="#H">raktavarṇṇa<lb n="5"/>nam</rdg>
     </rdgGrp>
     <rdg wit="#N">raktavarṇṇa<cb/>kam</rdg>
@@ -11209,6 +11628,7 @@
 <listApp>
   <app loc="0,19">
     <lem wit="#A #K #H"> doṣadhātumalādyānāṃ</lem>
+    <rdg wit="#Lu1">doṣadhātumalā<unclear cert="medium">khyā</unclear>nāṃ</rdg>
     <rdg wit="#N">doṣadhātumalādyānā</rdg>
   </app>
   <app loc="38,50">
@@ -11216,12 +11636,17 @@
       <lem>karṇṇavyatha</lem>
       <rdg type="minor" wit="#K"><caesura/> karṇṇavyatha</rdg>
     </rdgGrp>
-    <rdg wit="#A"><caesura/> karṇavyadhā</rdg>
+    <rdgGrp select="#A #Lu1">
+      <rdg type="main"> karṇavyadhā</rdg>
+      <rdg type="minor" wit="#A"><caesura/> karṇavyadhā</rdg>
+      <rdg type="minor" wit="#Lu1">karṇavyadh<unclear cert="medium">ā</unclear></rdg>
+    </rdgGrp>
     <rdg wit="#N #H"><caesura/> karṇṇavyadha</rdg>
   </app>
   <app loc="50,64">
     <lem wit="#K">āmapakvam ālepo</lem>
     <rdg wit="#A">mapakvaiṣāv ālepo</rdg>
+    <rdg wit="#Lu1"><unclear cert="medium">mapakvai</unclear>ṣ<unclear cert="low">aṇīyā</unclear>lepo</rdg>
     <rdg wit="#N #H">āmapakvamālayo</rdg>
   </app>
   <app loc="64,76">
@@ -11230,6 +11655,7 @@
       <rdg type="minor" wit="#N">vraṇitāsanam</rdg>
     </rdgGrp>
     <rdg wit="#A">vraṇyupāsanam</rdg>
+    <rdg wit="#Lu1">vraṇito<lb n="12" break="no"/>pāsanaṃ</rdg>
     <rdg wit="#H">vraṇitāsanaḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.3.7" source="alignments/SS.1.3.7.xml"><interp type="normalization">
@@ -11256,14 +11682,22 @@
       <rdg type="minor" wit="#K">hi<cb/>tāhito</rdg>
       <rdg type="minor" wit="#N">hitāhito<cb/></rdg>
     </rdgGrp>
+    <rdg wit="#Lu1">hitāhitīyo</rdg>
     <rdg wit="#H">hitāhitau</rdg>
+  </app>
+  <app loc="19,35">
+    <lem wit="#A #K #N #H">vraṇāsrāvaś ca yaḥ</lem>
+    <rdg wit="#Lu1">vraṇā<unclear cert="low">srāvas tatha</unclear></rdg>
   </app>
   <app loc="35,41">
     <lem wit="#K #N #H">smṛtaḥ</lem>
     <rdg wit="#A">pṛtha</rdg>
+    <rdg wit="#Lu1">
+      <gap reason="illegible" quantity="2" unit="akṣara"/>
+    </rdg>
   </app>
   <app loc="42,58">
-    <rdgGrp type="lemma" select="#K #N #H">
+    <rdgGrp type="lemma" select="#K #Lu1 #N #H">
       <lem>kṛtyākṛtyavidhir</lem>
       <rdg type="minor" wit="#K #N"><caesura/> kṛtyākṛtyavidhir</rdg>
       <rdg type="minor" wit="#H"><caesura/> kṛtyākṛtyavi<lb n="6"/>dhir</rdg>
@@ -11271,7 +11705,7 @@
     <rdg wit="#A">k | <caesura/> kṛtyākṛtyavidhir</rdg>
   </app>
   <app loc="75,78">
-    <lem wit="#A #K #H">eva</lem>
+    <lem wit="#A #K #Lu1 #H">eva</lem>
     <rdg wit="#N">evra</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.3.8" source="alignments/SS.1.3.8.xml"><interp type="normalization">
@@ -11290,7 +11724,38 @@
     <tag xmlns="http://www.tei-c.org/ns/1.0" subtype="ignore">surplus</tag>
     <tag xmlns="http://www.tei-c.org/ns/1.0" subtype="ignore">trailer</tag>
   </desc>
-</interp></standOff><standOff type="apparatus" corresp="#SS.1.3.9" source="alignments/SS.1.3.9.xml"><interp type="normalization">
+</interp>
+<listApp>
+  <app loc="22,38">
+    <lem wit="#A #K #N #H">pranaṣṭajñānikas</lem>
+    <rdg wit="#Lu1"/>
+  </app>
+  <app loc="38,43">
+    <lem wit="#A #K #N #H">tathā</lem>
+    <rdg wit="#Lu1"/>
+  </app>
+  <app loc="44,56">
+    <rdgGrp type="lemma" select="#A #K #N #H">
+      <lem>śalyoddhṛtir</lem>
+      <rdg type="minor" wit="#A #K #N #H"><caesura/> śalyoddhṛtir</rdg>
+    </rdgGrp>
+    <rdg wit="#Lu1"/>
+  </app>
+  <app loc="56,67">
+    <rdgGrp type="lemma" select="#A #K #N #H">
+      <lem>vraṇajñānaṃ</lem>
+      <rdg type="minor" wit="#H">vvraṇajñānaṃ</rdg>
+    </rdgGrp>
+    <rdg wit="#Lu1"/>
+  </app>
+  <app loc="67,87">
+    <rdgGrp type="lemma" select="#A #K #N #H">
+      <lem>dūtasvapnanidarśanaṃ</lem>
+      <rdg type="minor" wit="#A #H">dūtasvapnanidarśanam</rdg>
+    </rdgGrp>
+    <rdg wit="#Lu1"/>
+  </app>
+</listApp></standOff><standOff type="apparatus" corresp="#SS.1.3.9" source="alignments/SS.1.3.9.xml"><interp type="normalization">
   <desc type="tagfilters">
     <tag xmlns="http://www.tei-c.org/ns/1.0" subtype="ignore">abbr</tag>
     <tag xmlns="http://www.tei-c.org/ns/1.0" subtype="ignore">corr</tag>
@@ -16523,21 +16988,21 @@
 <listApp>
   <app loc="25,32">
     <lem wit="#K #N #H">hemante</lem>
-    <rdg wit="#A">upaśamo hemante</rdg>
+    <rdg wit="#A"/>
   </app>
   <app loc="32,42">
     <rdgGrp type="lemma" select="#K #N #H">
       <lem>vyupaśamaḥ</lem>
       <rdg type="minor" wit="#N">vyu<unclear reason="damaged">pa</unclear>samaḥ</rdg>
     </rdgGrp>
-    <rdg wit="#A"/>
+    <rdg wit="#A">upaśamo</rdg>
   </app>
   <app loc="43,55">
-    <rdgGrp type="lemma" select="#A #K #N">
+    <rdgGrp type="lemma" select="#K #N">
       <lem>ślaiṣmikāṇān</lem>
-      <rdg type="minor" wit="#A">ślaiṣmikāṇāṃ</rdg>
       <rdg type="minor" wit="#N">ślaiṣmikānāṃ</rdg>
     </rdgGrp>
+    <rdg wit="#A">hemante, ślaiṣmikāṇāṃ</rdg>
     <rdg wit="#H">ślaiṣmikānāṃ</rdg>
   </app>
   <app loc="78,89">
@@ -16555,13 +17020,9 @@
     </rdgGrp>
     <rdg wit="#A">ete</rdg>
   </app>
-  <app loc="94,114">
-    <lem wit="#A #K #N">sañcayaprakopopaśamā</lem>
-    <rdg wit="#H">sañcayaprakopopaśam</rdg>
-  </app>
-  <app loc="114,124">
-    <lem wit="#A #K #N">vyākhyātāḥ</lem>
-    <rdg wit="#H">ākhyātāḥ</rdg>
+  <app loc="110,124">
+    <lem wit="#A #K #N" subtype="suffix">śamā vyākhyātāḥ</lem>
+    <rdg wit="#H">śamākhyātāḥ</rdg>
   </app>
 </listApp></standOff><standOff type="apparatus" corresp="#SS.1.6.14" source="alignments/SS.1.6.14.xml"><interp type="normalization">
   <desc type="tagfilters">
@@ -16854,17 +17315,16 @@
       <lem>'tra</lem>
       <rdg type="minor" wit="#N">'<cb n="3"/>tra</rdg>
     </rdgGrp>
-    <rdg wit="#A">tra, sthā</rdg>
+    <rdg wit="#A">tra, sthāna</rdg>
   </app>
   <app loc="8,132">
-    <lem>parityāgaśāntiprāyaścitta balimaṅgalajapa homopahārejyāñjalinamaskāratapo niyamadayādāna dīkṣābhyupagamadevatābrāhmaṇa guruparair</lem>
-    <rdg wit="#A">naparityāgaśāntikarmaprāyaścittamaṅgalajapahomopahārejyāñjalinamaskārataponiyamadayādānadīkṣābhyupagamadevatābrāhmaṇaguruparair</rdg>
-    <rdgGrp select="#K #H">
-      <rdg type="main">parityāgaśāntiprāyaścittabalimaṅgalajapahomopahārejyāñjalinamaskārataponiyamadayādānadīkṣābhyupagamadevatābrāhmaṇaguruparair</rdg>
+    <rdgGrp type="lemma" select="#K #N #H">
+      <lem>parityāgaśāntiprāyaścittabalimaṅgalajapahomopahārejyāñjalinamaskārataponiyamadayādānadīkṣābhyupagamadevatābrāhmaṇaguruparair</lem>
       <rdg type="minor" wit="#K">parityāgaśāntiprāyaścittabalimaṅgala<cb/>japahomopahārejyāñjalinamaskārataponiyamadayādānadīkṣābhyupagamadevatābrāhmaṇaguruparair</rdg>
+      <rdg type="minor" wit="#N">parityāgaśāntiprāyascittavalimaṅgalajapa<unclear>ho</unclear>mopahārejyāñjalinamaskārataponiyama<unclear>da</unclear>yā<pb ana="A 1267_11_07.jpg upper" facs="8" n="7v"/>dānadīkṣābhyupagamadevatābrāhmaṇaguruparair</rdg>
       <rdg type="minor" wit="#H">parityāgaśāntiprāyaścittabalimaṅgalajapahomopahārejyāñjalinamaskārataponiyamadayādānadīkṣābhyupaga<lb n="2"/>madevatābrāhmaṇaguruparair</rdg>
     </rdgGrp>
-    <rdg wit="#N">parityāgaśāntiprāyascittavalimaṅgalajapa<unclear>ho</unclear>mopahārejyāñjalinamaskārataponiyama<unclear>da</unclear>yā<pb ana="A 1267_11_07.jpg upper" facs="8" n="7v"/>dānadīkṣābhyupagamadevatābrāhmaṇaguruparair</rdg>
+    <rdg wit="#A">parityāgaśāntikarmaprāyaścittamaṅgalajapahomopahārejyāñjalinamaskārataponiyamadayādānadīkṣābhyupagamadevatābrāhmaṇaguruparair</rdg>
   </app>
   <app loc="147,152">
     <lem wit="#A #K">sādhu</lem>
@@ -18665,7 +19125,7 @@
     <rdg wit="#A"/>
   </app>
   <app loc="37,228">
-    <lem>maṇḍalāgrārdhamaṇḍalāgrakarapatra vṛddhipatranakhaśastra mudrikotpalapatrakādhyardhadhārasūcī kuśapatrāṭāmukhaśarārīmukhāntarmukha trikurcakakuṭhārikāvrīhimukhārā vetasapatrabaḍiśadantaśaṅkveṣaṇya</lem>
+    <lem>maṇḍalāgrārdhamaṇḍalāgrakarapatravṛddhipatranakhaśastramudrikotpalapatrakādhyardhadhārasūcīkuśapatrāṭāmukhaśarārīmukhāntarmukhatrikurcakakuṭhārikāvrīhimukhārāvetasapatrabaḍiśadantaśaṅkveṣaṇya</lem>
     <rdg wit="#A">maṇḍalāgrakara<pb facs="122" n="36a"/>patravṛddhipatranakhaśastramudrikotpalapatrakārdhadhārasūcīkuśapatrāṭīmukha- śarārimukhāntarmukhatrikūrcakakuṭhārikāvrīhimukhārāvetasapatrakabaḍiśadantaśaṅkveṣaṇya</rdg>
     <rdgGrp select="#K #N">
       <rdg type="main">maṇḍalāgrārdhamaṇḍalāgrakarapatravṛddhipatranakhaśastramudrikotpalapatrakādhyardhadhārasūcīkuśapatrāṭāmukhaśarārīmukhāntarmukhatrikurcakakuṭhārikāvrīhimukhārāvetrasapatrabaḍiśadantaśaṅkveṣaṇya</rdg>
@@ -18718,7 +19178,7 @@
   </app>
   <app loc="70,126">
     <rdgGrp type="lemma" select="#K #H">
-      <lem>vṛddhipatranakhaśastra mudrikotpalapatrakādhyardhadhārāṇi</lem>
+      <lem>vṛddhipatranakhaśastramudrikotpalapatrakādhyardhadhārāṇi</lem>
       <rdg type="minor" wit="#K">vṛddhipatranakhaśastramudrikotpala<cb n="1"/>patrakādhyardhadhārāṇi</rdg>
       <rdg type="minor" wit="#H">vṛddhipatranakhaśastramudrikotpa<g ref="#newa-gap-filler"/><lb n="6"/>lapatrakādhyarddhadhārāṇi</rdg>
     </rdgGrp>
@@ -19057,10 +19517,7 @@
     <rdg wit="#A"/>
   </app>
   <app loc="48,67">
-    <rdgGrp type="lemma" select="#K #N">
-      <lem>sūkṣma ḍorāvabaddhaṃ</lem>
-      <rdg type="minor" wit="#K #N">sūkṣmaḍorāvabaddhaṃ</rdg>
-    </rdgGrp>
+    <lem wit="#K #N">sūkṣmaḍorāvabaddhaṃ</lem>
     <rdg wit="#A"/>
     <rdg wit="#H">sūkṣmatorāvabaddhaṃ</rdg>
   </app>
@@ -19456,7 +19913,7 @@
   </app>
   <app loc="11,63">
     <rdgGrp type="lemma" select="#K #H">
-      <lem>tvakkṣārasphaṭikakāca kuravindajalaukāgninakhapatrāṇi</lem>
+      <lem>tvakkṣārasphaṭikakācakuravindajalaukāgninakhapatrāṇi</lem>
       <rdg type="minor" wit="#K">tvakkṣārasphaṭikakācakuravi<cb n="1"/>ndajalaukāgninakhapatrāṇi</rdg>
       <rdg type="minor" wit="#H">tvak_kṣārasphaṭikakācakuravindajalaukāgninakhapatrāṇi</rdg>
     </rdgGrp>
@@ -20763,7 +21220,7 @@
     <rdg wit="#A">tamā bhavanti | tad yathā</rdg>
   </app>
   <app loc="49,146">
-    <lem>śrotriyanṛpatistrībālavṛddhabhīrudurbala vaidyavidagdhavyādhiguhaka daridrakṛpaṇakrodhanānātmavatāt</lem>
+    <lem>śrotriyanṛpatistrībālavṛddhabhīrudurbalavaidyavidagdhavyādhiguhakadaridrakṛpaṇakrodhanānātmavatāt</lem>
     <rdg wit="#A">śrotriyanṛpatistrībālavṛddhabhīrurājasevakakitavadurbalavaidyavidagdhavyādhigopakadaridrakṛpaṇakrodhanānām anātmavatām anāthānāṃ ca; evaṃ nirūpya cikitsāṃ kurvan dharmārthakāmayaśāṃsi prāpnoti</rdg>
     <rdg wit="#K">śrotriyanṛpatistrībālavṛddhabhīrudurbalavaidyavidagdhavyādhigṛhakadaridrakṛpaṇakrodhanānātmavatāt</rdg>
     <rdg wit="#N">srotriyanṛpatistrībālavṛddhabhīrudurbbalavaidyaviṃdag<unclear>dha</unclear>vyādhigūhakadaridrakṛpaṇakrodha<unclear>nātma</unclear>vatāṃ</rdg>
@@ -21136,7 +21593,7 @@
 <listApp>
   <app loc="20,133">
     <rdgGrp type="lemma" select="#K #H">
-      <lem>kuṣṭhakiṭibhadardru maṇḍalakilāsabhagandarārśorbuda duṣṭavraṇanāḍīcarma kīlatilakālakanacchavyaṅga bāhyakrimiviṣādiṣu</lem>
+      <lem>kuṣṭhakiṭibhadardrumaṇḍalakilāsabhagandarārśorbudaduṣṭavraṇanāḍīcarmakīlatilakālakanacchavyaṅgabāhyakrimiviṣādiṣu</lem>
       <rdg type="minor" wit="#K">kuṣṭhakiṭibhadardrumaṇḍalakilāsabhagandarā<cb n="2"/>rśorbudaduṣṭavraṇanāḍīcarmakīlatilakālakanacchavyaṅgabāhyakrimiviṣādiṣu</rdg>
       <rdg type="minor" wit="#H">kuṣṭhakiṭibhadar<unclear>dru</unclear><lb n="2"/>maṇḍalakilāsabhagandarārśorbbudaduṣ<unclear>ṭa</unclear>vraṇanāḍīcarmakīla<cb/>tilakālakanacchavyaṅgabāhyakrimiviṣādiṣu</rdg>
     </rdgGrp>
@@ -22872,7 +23329,7 @@
   </app>
   <app loc="34,104">
     <rdgGrp type="lemma" select="#K">
-      <lem>pippalyajāśakṛdgodantaśaraśalākā jamvvoṣṭhetaralohakṣaudraguḍasnehādīni</lem>
+      <lem>pippalyajāśakṛdgodantaśaraśalākājamvvoṣṭhetaralohakṣaudraguḍasnehādīni</lem>
       <rdg type="minor" wit="#K">pippalyajāśakṛdgodantaśaraśalākājamvvoṣṭhetaralohakṣaudraguḍa<cb n="1"/>snehādīni</rdg>
     </rdgGrp>
     <rdg wit="#A">tad yathā- pippalyajāśakṛdgodantaśaraśalākājāmbavauṣṭhetaralauhāḥ kṣaudraguḍasnehāś ca</rdg>
@@ -23478,7 +23935,7 @@
   </app>
   <app loc="71,112">
     <rdgGrp type="lemma" select="#H">
-      <lem>bālavṛddhabhīrudurbalamanekavyādhi pīḍitam</lem>
+      <lem>bālavṛddhabhīrudurbalamanekavyādhipīḍitam</lem>
       <rdg type="minor" wit="#H">bālavṛddhabhīru durbbalamanekavyādhipīḍitam</rdg>
     </rdgGrp>
     <rdg wit="#A">durbalaṃ bālaṃ vṛddhaṃ bhīrum anekavraṇapīḍitam</rdg>
@@ -25242,9 +25699,8 @@
 <listApp>
   <app loc="0,40">
     <rdgGrp type="lemma" select="#N #H">
-      <lem> nṛpāḍhyasukumārabālasthavira bhīrunārīṇām</lem>
+      <lem> nṛpāḍhyasukumārabālasthavirabhīrunārīṇām</lem>
       <rdg type="minor" wit="#N">nṛpāḍhyasukumārabālasthavirabhīruṇārīṇāṃ</rdg>
-      <rdg type="minor" wit="#H">nṛpāḍhyasukumārabālasthavirabhīrunārīṇām</rdg>
     </rdgGrp>
     <rdg wit="#A">nṛpāḍhyabālasthavirabhīrudurbalanārīsukumārāṇām</rdg>
   </app>
@@ -25894,7 +26350,7 @@
     <rdg wit="#A">ambhasu ca</rdg>
   </app>
   <app loc="70,113">
-    <lem>padmotpalakumudasaugandhika śaivālakothajātā</lem>
+    <lem>padmotpalakumudasaugandhikaśaivālakothajātā</lem>
     <rdg wit="#A">padmotpalanalinakumudasaugandhikakuvalayapuṇḍarīkaśaivalakothajātā</rdg>
     <rdg wit="#N">padmopalakumudasaugandhi<cb n="3"/>kaśaivālakothajātā</rdg>
     <rdg wit="#H">padmotpalakumudasaugandhikaśevālakothajātā</rdg>
@@ -28107,7 +28563,7 @@
 <listApp>
   <app loc="0,57">
     <rdgGrp type="lemma" select="#K #N">
-      <lem> hṛdayabastigudanābhi kakṣyavaṅkṣaṇākṣikūṭapāṇi pādatalāṃś ca</lem>
+      <lem> hṛdayabastigudanābhikakṣyavaṅkṣaṇākṣikūṭapāṇipādatalāṃś ca</lem>
       <rdg type="minor" wit="#K">hṛdayabastigudanābhikakṣyava<unclear>ṅkṣa</unclear>ṇākṣikūṭapāṇipādatalāṃś ca</rdg>
       <rdg type="minor" wit="#N">hṛdayabastigudanābhikakṣyavaṅkṣaṇākṣikūṭa<g ref="#danda-with-slash"/><milestone facs="A 1267_11_12.jpg lower" unit="digital_image"/><pb n="12r" facs="13"/><lb n="1"/>pāṇipādatalāṃś ca</rdg>
     </rdgGrp>
@@ -31696,17 +32152,13 @@
     <lem wit="#N #H">ajñena</lem>
     <rdg wit="#A"/>
   </app>
-  <app loc="35,40">
-    <lem wit="#N #H">jvara</lem>
-    <rdg wit="#A">jvaro</rdg>
-  </app>
-  <app loc="40,106">
-    <lem>dāhaśvayathuvedanāgranthi manyāstambhāpatānakaśirograhakarṇṇaśūlāni</lem>
-    <rdg wit="#A">dāhaḥ śvayathur vedanā ca bhavati marmarikāyāṃ vedanā jvaro granthayaś ca lohitikāyāṃ manyāstambhāpatānakaśirograhakarṇaśūlāni</rdg>
+  <app loc="35,106">
+    <lem>jvaradāhaśvayathuvedanāgranthimanyāstambhāpatānakaśirograhakarṇṇaśūlāni</lem>
+    <rdg wit="#A">jvaro dāhaḥ śvayathur vedanā ca bhavati marmarikāyāṃ vedanā jvaro granthayaś ca lohitikāyāṃ manyāstambhāpatānakaśirograhakarṇaśūlāni</rdg>
     <rdgGrp select="#N #H">
-      <rdg type="main">dāhaśvayathurvedanāgranthimanyāstambhāpatānakaśirograhakarṇṇaśūlāni</rdg>
-      <rdg type="minor" wit="#N">dāhaśvaya<unclear>thu</unclear>rvedanāgranthimanyāstambhā<unclear>patā</unclear><pb n="14r" facs="15"/><milestone facs="14r" unit="folio"/>nakaśirograhakarṇṇaśūlāni</rdg>
-      <rdg type="minor" wit="#H">dāhaśvayathurvvedanāgranthimanyāstambhāpatānakaśirograhakarṇṇaśūlāni</rdg>
+      <rdg type="main">jvaradāhaśvayathurvedanāgranthimanyāstambhāpatānakaśirograhakarṇṇaśūlāni</rdg>
+      <rdg type="minor" wit="#N">jvaradāhaśvaya<unclear>thu</unclear>rvedanāgranthimanyāstambhā<unclear>patā</unclear><pb n="14r" facs="15"/><milestone facs="14r" unit="folio"/>nakaśirograhakarṇṇaśūlāni</rdg>
+      <rdg type="minor" wit="#H">jvaradāhaśvayathurvvedanāgranthimanyāstambhāpatānakaśirograhakarṇṇaśūlāni</rdg>
     </rdgGrp>
   </app>
   <app loc="106,114">
@@ -31745,7 +32197,7 @@
   </app>
   <app loc="51,92">
     <rdgGrp type="lemma" select="#H">
-      <lem>yava madhukamañjiṣṭhāgandharvva hastamūlair</lem>
+      <lem>yavamadhukamañjiṣṭhāgandharvvahastamūlair</lem>
       <rdg type="minor" wit="#H">yavamadhukamañjiṣṭhāgandharvvahastamūlai<lb n="2"/>r</rdg>
     </rdgGrp>
     <rdg wit="#A">śu madhukairaṇḍamūlamañjiṣṭhāyavatilakalkair</rdg>
@@ -31976,10 +32428,7 @@
     <rdg wit="#N">valūrakarṇṇakaḥ</rdg>
   </app>
   <app loc="419,438">
-    <rdgGrp type="lemma" select="#A">
-      <lem>bāhya dīrghaikapālir</lem>
-      <rdg type="minor" wit="#A">bāhyadīrghaikapālir</rdg>
-    </rdgGrp>
+    <lem wit="#A">bāhyadīrghaikapālir</lem>
     <rdgGrp select="#N #H">
       <rdg type="main">bāhyaikadīrghaikapālir</rdg>
       <rdg type="minor" wit="#H">bāhyaikadīrghaikapāli<lb n="6"/><pb ana="dscn3007 fol 031.jpg lower" facs="33" n="32r"/><lb n="1"/>r</rdg>
